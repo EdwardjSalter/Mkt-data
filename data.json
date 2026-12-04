@@ -1,1 +1,98 @@
-{"updated":0,"rows":[],"errors":[]}
+{
+ "updated": 1796376572,
+ "rows": [
+  {
+   "symbol": "NQ=F",
+   "name": "Nasdaq 100",
+   "group": "Indices",
+   "error": true
+  },
+  {
+   "symbol": "ES=F",
+   "name": "S&P 500",
+   "group": "Indices",
+   "error": true
+  },
+  {
+   "symbol": "^FTSE",
+   "name": "FTSE 100",
+   "group": "Indices",
+   "error": true
+  },
+  {
+   "symbol": "^STOXX50E",
+   "name": "Euro Stoxx 50",
+   "group": "Indices",
+   "error": true
+  },
+  {
+   "symbol": "^GDAXI",
+   "name": "DAX",
+   "group": "Indices",
+   "error": true
+  },
+  {
+   "symbol": "CL=F",
+   "name": "Crude (WTI)",
+   "group": "Commodities & crypto",
+   "error": true
+  },
+  {
+   "symbol": "GC=F",
+   "name": "Gold",
+   "group": "Commodities & crypto",
+   "error": true
+  },
+  {
+   "symbol": "SI=F",
+   "name": "Silver",
+   "group": "Commodities & crypto",
+   "error": true
+  },
+  {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "group": "Commodities & crypto",
+   "error": true
+  },
+  {
+   "symbol": "SMH",
+   "name": "SMH",
+   "group": "Stocks",
+   "error": true
+  },
+  {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "group": "Stocks",
+   "error": true
+  },
+  {
+   "symbol": "ANT",
+   "name": "Anthropic",
+   "group": "Stocks",
+   "error": true
+  },
+  {
+   "symbol": "MAU.TO",
+   "name": "Montage",
+   "group": "Stocks",
+   "error": true
+  }
+ ],
+ "errors": [
+  "NQ=F: HTTP Error 429: Too Many Requests",
+  "ES=F: HTTP Error 429: Too Many Requests",
+  "^FTSE: HTTP Error 429: Too Many Requests",
+  "^STOXX50E: HTTP Error 429: Too Many Requests",
+  "^GDAXI: HTTP Error 429: Too Many Requests",
+  "CL=F: HTTP Error 429: Too Many Requests",
+  "GC=F: HTTP Error 429: Too Many Requests",
+  "SI=F: HTTP Error 429: Too Many Requests",
+  "BTC-USD: HTTP Error 429: Too Many Requests",
+  "SMH: HTTP Error 429: Too Many Requests",
+  "NVDA: HTTP Error 429: Too Many Requests",
+  "ANT: HTTP Error 429: Too Many Requests",
+  "MAU.TO: HTTP Error 429: Too Many Requests"
+ ]
+}
