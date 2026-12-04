@@ -59,7 +59,7 @@ const url = sy => 'https://www.tradingview-widget.com/embed-widget/market-overvi
   tabs: [{title: 'Markets', symbols: sy.map(([s, d]) => ({s, d}))}]}));
 const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],['COINBASE:BTCUSD','Bitcoin']];
 const STK = [['NASDAQ:SMH','SMH','Semiconductor ETF'],['NASDAQ:NVDA','NVDA','Nvidia'],['NASDAQ:ANT','ANT','Anthropic'],['TSX:MAU','MAU','Montage Gold (Toronto)']];
-const ROW = 56;
+const ROW = 58;
 const idx = document.getElementById('idx');
 idx.src = url(IDX); idx.style.height = (IDX.length * ROW + 24) + 'px';
 const stk = document.getElementById('stk');
