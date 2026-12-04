@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Markets">
+<meta name="theme-color" content="#0f1217">
+<title>Markets</title>
+<style>
+:root{--bg:#fff;--ink:#10131a;--mute:#646b78;--line:#e6e8ec;--up:#0a7d43;--dn:#c1121f;--upb:#e3f4ea;--dnb:#fbe5e7;--pre:#8a5a00;--preb:#fff1cc}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1217;--ink:#e8eaee;--mute:#9aa1ad;--line:#23272f;--up:#4cd38a;--dn:#ff6b75;--upb:#123222;--dnb:#3a161a;--pre:#ffcf66;--preb:#3a2e0e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.35 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:14px 12px 8px}
+h1{font-size:20px;margin:0}
+#upd{color:var(--mute);font-size:12px;text-align:right}
+#upd.stale{color:var(--dn)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 3px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-size:11px;color:var(--mute);font-weight:600;position:sticky;top:0;background:var(--bg)}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--bg);z-index:1;max-width:86px;overflow:hidden;text-overflow:ellipsis;padding-left:8px}
+tr.grp td{font-size:11px;font-weight:700;color:var(--mute);text-transform:uppercase;padding-top:14px}
+td.nm b{font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis}
+td.nm small{color:var(--mute);font-size:11px}
+td.up{color:var(--up)}td.dn{color:var(--dn)}
+td.day{font-weight:700;padding-inline:4px}
+.note .tag{display:inline-block;margin:0 2px 0 0}
+td.day.up{background:var(--upb)}td.day.dn{background:var(--dnb)}
+.tag{display:block;width:max-content;margin-left:auto;font-size:9px;font-weight:700;border-radius:3px;padding:0 3px;margin-bottom:1px}
+.tag.pre{background:var(--preb);color:var(--pre)}
+.tag.cl{background:var(--line);color:var(--mute)}
+sup{color:var(--mute);font-size:9px}
+.note{color:var(--mute);font-size:12px;padding:8px 12px 0}
+h2{font-size:15px;margin:22px 12px 6px}
+#tv{padding:0 6px}
+</style>
+</head>
+<body>
+<header><h1>Markets</h1><div id="upd">Loading…</div></header>
+<div class="scroll"><table>
+<thead><tr><th>Name</th><th>Price</th><th>Day</th><th>1W</th><th>1M</th><th>6M</th><th>1Y</th><th>YTD</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p class="note"><span class="tag pre">PRE</span> pre-market price, % vs last close. <span class="tag cl">CLOSED</span> last session's move. <sup>L</sup> since listing. 1W to YTD are % changes. Updates every few minutes from Yahoo Finance; US indices, oil, gold and silver use futures.</p>
+<h2>Live daily % (streaming)</h2>
+<div id="tv" class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtP = p => p == null ? '–' : p.toLocaleString('en-GB', {minimumFractionDigits: p < 1000 ? 2 : 0, maximumFractionDigits: p < 1000 ? 2 : 0});
+const cell = (o, cls = '') => {
+  const v = o && typeof o === 'object' ? o.pct : o;
+  if (v == null) return `<td class="${cls}">–</td>`;
+  const s = cls ? (v > 0 ? '+' : '') + v.toFixed(2) + '%' : (Math.abs(v) >= 100 ? v.toFixed(0) : v.toFixed(1));
+  const L = o && o.since_listing ? '<sup>L</sup>' : '';
+  return `<td class="${cls} ${v > 0 ? 'up' : v < 0 ? 'dn' : ''}">${esc(s)}${L}</td>`;
+};
+function render(d) {
+  let g = '', h = '';
+  for (const r of d.rows) {
+    if (r.group !== g) { g = r.group; h += `<tr class="grp"><td colspan="8">${esc(g)}</td></tr>`; }
+    if (r.error) { h += `<tr><td class="nm"><b>${esc(r.name)}</b></td><td colspan="7" style="text-align:left;color:var(--mute)">no data this update</td></tr>`; continue; }
+    const tag = r.state === 'pre' ? '<span class="tag pre">PRE</span>' : r.state === 'closed' ? '<span class="tag cl">CLOSED</span>' : '';
+    const dayCell = cell(r.day, 'day').replace('">', '">' + tag);
+    const sub = [r.currency, r.note].filter(Boolean).join(' · ');
+    h += `<tr><td class="nm"><b>${esc(r.name)}</b><small>${esc(sub)}</small></td><td>${esc(fmtP(r.price))}</td>${dayCell}${cell(r['1w'])}${cell(r['1m'])}${cell(r['6m'])}${cell(r['1y'])}${cell(r.ytd)}</tr>`;
+  }
+  $('#rows').innerHTML = h;
+  window._updated = d.updated;
+  stamp();
+}
+function stamp() {
+  if (!window._updated) return;
+  const mins = Math.round((Date.now() / 1000 - window._updated) / 60);
+  const t = new Date(window._updated * 1000).toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'});
+  $('#upd').textContent = `Updated ${t} (${mins < 1 ? 'just now' : mins + ' min ago'})`;
+  $('#upd').classList.toggle('stale', mins > 30);
+}
+async function load() {
+  try {
+    const r = await fetch('data.json?t=' + Date.now(), {cache: 'no-store'});
+    render(await r.json());
+  } catch (e) { $('#upd').textContent = 'Could not load prices, retrying…'; }
+}
+load();
+setInterval(load, 60000);
+setInterval(stamp, 15000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+
+const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+const s = document.createElement('script');
+s.src = 'https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js';
+s.async = true;
+const sy = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],['COINBASE:BTCUSD','Bitcoin'],['NASDAQ:SMH','SMH'],['NASDAQ:NVDA','Nvidia'],['NASDAQ:ANT','Anthropic'],['TSX:MAU','Montage Gold']];
+s.textContent = JSON.stringify({colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: 860, isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false, tabs: [{title: 'Markets', symbols: sy.map(([s, d]) => ({s, d}))}]});
+$('#tv').appendChild(s);
+}
+</script>
+</body>
+</html>
