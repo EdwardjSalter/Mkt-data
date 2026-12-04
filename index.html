@@ -35,20 +35,57 @@ sup{color:var(--mute);font-size:9px}
 .note{color:var(--mute);font-size:12px;padding:8px 12px 0}
 h2{font-size:15px;margin:22px 12px 6px}
 #tv{padding:0 6px}
+#idx,#stk{display:block;width:100%;border:0}
+h2{font-size:15px;margin:18px 12px 4px;color:var(--ink)}
+#sess{color:var(--mute);font-weight:400}
+.row{display:flex;justify-content:space-between;align-items:center;padding:8px 24px;border-bottom:1px solid var(--line);min-height:52px}
+.row b{display:block;font-weight:500;font-size:15px}.row small{color:var(--mute);font-size:12px}
+.blank{color:var(--mute);font-size:15px}
+.note{color:var(--mute);font-size:12px;padding:8px 24px 0;margin:0}
 </style>
 </head>
 <body>
-<header><h1>Markets</h1></header>
-<div id="tv" class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+<header><h1>Markets</h1><span id="clock"></span></header>
+<iframe id="idx" title="Indices, commodities and crypto"></iframe>
+<h2>US &amp; Canada stocks <span id="sess"></span></h2>
+<div id="stocks"></div>
+<iframe id="stk" title="Stocks" hidden></iframe>
 <script>
 {
 const dark = matchMedia('(prefers-color-scheme: dark)').matches;
-const s = document.createElement('script');
-s.src = 'https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js';
-s.async = true;
-const sy = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],['COINBASE:BTCUSD','Bitcoin']];
-s.textContent = JSON.stringify({colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: 640, isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false, tabs: [{title: 'Markets', symbols: sy.map(([s, d]) => ({s, d}))}]});
-document.querySelector('#tv').appendChild(s);
+const url = sy => 'https://www.tradingview-widget.com/embed-widget/market-overview/?locale=en#' + encodeURIComponent(JSON.stringify({
+  colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: '100%',
+  isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false,
+  tabs: [{title: 'Markets', symbols: sy.map(([s, d]) => ({s, d}))}]}));
+const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],['COINBASE:BTCUSD','Bitcoin']];
+const STK = [['NASDAQ:SMH','SMH','Semiconductor ETF'],['NASDAQ:NVDA','NVDA','Nvidia'],['NASDAQ:ANT','ANT','Anthropic'],['TSX:MAU','MAU','Montage Gold (Toronto)']];
+const ROW = 56;
+const idx = document.getElementById('idx');
+idx.src = url(IDX); idx.style.height = (IDX.length * ROW + 24) + 'px';
+const stk = document.getElementById('stk');
+stk.style.height = (STK.length * ROW + 24) + 'px';
+
+// US and Toronto regular session: 9:30-16:00 New York time, Mon-Fri
+function usOpen() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {timeZone: 'America/New_York', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  const m = +p.hour * 60 + +p.minute;
+  return !['Sat', 'Sun'].includes(p.weekday) && m >= 570 && m < 960;
+}
+function update() {
+  const open = usOpen();
+  document.getElementById('sess').textContent = open ? '· open' : '· closed';
+  if (open) {
+    if (stk.hidden) { stk.src = url(STK.map(([s, d]) => [s, d])); stk.hidden = false; }
+    document.getElementById('stocks').innerHTML = '';
+  } else {
+    stk.hidden = true; stk.removeAttribute('src');
+    document.getElementById('stocks').innerHTML = STK.map(([, t, n]) =>
+      `<div class="row"><div><b>${t}</b><small>${n}</small></div><div class="blank">–</div></div>`).join('') +
+      '<p class="note">Daily change shows from the 2:30 pm (UK) open.</p>';
+  }
+}
+update();
+setInterval(update, 60000);
 }
 </script>
 </body>
