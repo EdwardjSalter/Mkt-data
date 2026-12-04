@@ -84,7 +84,9 @@ def one(sym, name, group, note):
     else:
         if state == "pre":
             state = "closed"  # e.g. Toronto: no pre-market trades
-        live, day = last_close, pct(last_close, prev)
+        live = last_close
+        # closed with no pre-market: leave today's change blank rather than repeat yesterday's
+        day = pct(last_close, prev) if state == "open" else None
     # period changes compare the latest price (pre-market if trading) to older daily closes
     year = dt.datetime.fromtimestamp(now, dt.timezone.utc).year
     def ago(days):
