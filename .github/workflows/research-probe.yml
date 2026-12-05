@@ -1,0 +1,15 @@
+name: Research - probe Dukascopy speed
+on:
+  push:
+    branches: [claude/project-thread-aqvfto]
+    paths: [".github/workflows/research-probe.yml"]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          for d in 2024/00/02 2024/00/03 2019/05/03; do
+            curl -s -o /tmp/x.bi5 -w "$d %{http_code} %{size_download}B %{time_total}s\n" -A research-script https://datafeed.dukascopy.com/datafeed/USA500IDXUSD/$d/BID_candles_min_1.bi5
+          done
+          curl -s -o /dev/null -w "ticks %{http_code} %{size_download}B %{time_total}s\n" -A research-script https://datafeed.dukascopy.com/datafeed/USA500IDXUSD/2024/00/02/14h_ticks.bi5
