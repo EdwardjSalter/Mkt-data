@@ -1,0 +1,31 @@
+name: Research - download Dukascopy minute data
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-aqvfto]
+    paths: [".github/workflows/research-dukascopy.yml", "research/scripts/dukascopy_fetch.py"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      max-parallel: 1
+      matrix:
+        sym: [USA500IDXUSD, USATECHIDXUSD]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - run: mkdir -p research/data && python research/scripts/dukascopy_fetch.py ${{ matrix.sym }} 2016-01-01 2026-12-04 research/data/${{ matrix.sym }}_m1.npz
+      - name: Commit data
+        run: |
+          git config user.name "research-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/data
+          git commit -m "Add ${{ matrix.sym }} 1-minute data"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
