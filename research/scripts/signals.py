@@ -7,24 +7,10 @@ sell-off and a big rally, versus the base rate across all days.
 import sys
 import numpy as np, pandas as pd
 
-def daily(path):
-    from big_days import load
-    import pandas_market_calendars as mcal
-    df = load(path)
-    s = mcal.get_calendar("NYSE").schedule(df.index[0].date().isoformat(), df.index[-1].date().isoformat())
-    out = []
-    for d, (op, cl) in s[["market_open", "market_close"]].iterrows():
-        sess = df.loc[op:cl - pd.Timedelta(minutes=1)]
-        if len(sess) < 30 or (cl - sess.index[-1]) > pd.Timedelta(minutes=10) or (sess.index[0] - op) > pd.Timedelta(minutes=10):
-            continue
-        out.append({"date": d.date(), "open": sess["o"].iloc[0], "high": sess["h"].max(), "low": sess["l"].min(),
-                    "close": sess["c"].iloc[-1]})
-    return pd.DataFrame(out).set_index("date")
-
-def table(d, thresh=0.02):
-    d = d.copy()
-    d["ret"] = d.close.pct_change()
-    d["gap"] = d.open / d.close.shift() - 1
+def table(res, thresh=0.02):
+    """res: the per-day table from big_days.analyse (prev_close, open, high, low, close per day)."""
+    d = res.set_index("date").copy()
+    d["gap"] = d["overnight"]
     d["intraday"] = d.close / d.open - 1
     d["range"] = d.high / d.low - 1
     d["big"] = d.ret.abs() >= thresh
@@ -34,7 +20,8 @@ def table(d, thresh=0.02):
     d["wd"] = pd.to_datetime(d.index).dayofweek
     nxt = lambda c: c.shift(-1)
     d["nbig"], d["nbigdn"], d["nbigup"] = nxt(d.big), nxt(d.bigdn), nxt(d.bigup)
-    return d.iloc[1:-1].dropna(subset=["ret"])
+    d["nbig_oc"] = nxt(d.session.abs() >= thresh)
+    return d.iloc[:-1]
 
 def conditions(d):
     pos = (d.close - d.low) / (d.high - d.low)
@@ -76,7 +63,8 @@ def run(d):
         m = m.fillna(False).astype(bool)
         x = d[m]
         rows.append({"Condition (the day before)": name, "Cases": len(x),
-                     "Next day big %": 100 * x.nbig.mean(), "Big sell-off %": 100 * x.nbigdn.mean(), "Big rally %": 100 * x.nbigup.mean()})
+                     "Next day big %": 100 * x.nbig.mean(), "Big sell-off %": 100 * x.nbigdn.mean(), "Big rally %": 100 * x.nbigup.mean(),
+                     "Next day big open-to-close %": 100 * x.nbig_oc.mean()})
     return pd.DataFrame(rows)
 
 def same_day(d):

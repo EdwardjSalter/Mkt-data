@@ -22,11 +22,6 @@ BUCKETS = ["US after-hours (close to 23:00 UK)", "Weekend reopen (Sun evening UK
            "Europe morning (07:00 to 12:00 UK)", "US pre-open (12:00 UK to US open)", "US open, first 30 min",
            "US 30 to 60 min", "US midday (to 1 hour before close)", "US last hour"]
 
-def load(path):
-    z = np.load(path)
-    df = pd.DataFrame({k: z[k] / 1000.0 for k in "ohlc"}, index=pd.to_datetime(z["t"], unit="s", utc=True))
-    return df[~df.index.duplicated()].sort_index()
-
 def bucket(ts, prev_close, open_, close):
     uk, pcuk, opuk = ts.tz_convert(UK), prev_close.tz_convert(UK), open_.tz_convert(UK)
     if ts < open_:
@@ -57,39 +52,45 @@ def shares(w, ref_px, end_px, sess):
         if len(seg): prevp = seg.iloc[-1]
     return out
 
-def analyse(path):
-    df = load(path)
-    sched = mcal.get_calendar("NYSE").schedule(df.index[0].date().isoformat(), df.index[-1].date().isoformat())
-    rows, prev = [], None
-    for d, (op, cl) in sched[["market_open", "market_close"]].iterrows():
-        sess = df.loc[op:cl - pd.Timedelta(minutes=1)]
-        ok = len(sess) > 30 and (cl - sess.index[-1]) <= pd.Timedelta(minutes=10) and (sess.index[0] - op) <= pd.Timedelta(minutes=10)
-        if not ok:
-            prev = None; continue
-        px, opx = sess["c"].iloc[-1], sess["o"].iloc[0]
-        if prev is not None:
-            pcl, ppx = prev
-            w = df.loc[pcl:cl - pd.Timedelta(minutes=1)].iloc[1:]
-            r, on, oc = px / ppx - 1, opx / ppx - 1, px / opx - 1
-            row = {"date": d.date(), "wd": WD[d.weekday()], "ret": r, "overnight": on, "session": oc,
-                   "big_cc": abs(r) >= THRESH, "big_oc": abs(oc) >= THRESH,
-                   "open_uk": op.tz_convert(UK).strftime("%H:%M")}
-            if row["big_cc"]:
-                t0, ext = turn(w, pcl, ppx, r < 0)
-                lab = w.index.map(lambda t: bucket(t, pcl, op, cl))
-                row.update(cc_start_uk=t0.tz_convert(UK).strftime("%a %H:%M"),
-                           cc_bucket=BUCKETS[0] if t0 == pcl else bucket(t0, pcl, op, cl),
-                           cc_counter=ext / ppx - 1, cc_share=shares(w, ppx, px, lab))
-            if row["big_oc"]:
-                t0, ext = turn(sess.iloc[1:], op, opx, oc < 0)
-                row.update(oc_start_uk=t0.tz_convert(UK).strftime("%a %H:%M"),
-                           oc_bucket=bucket(t0, pcl, op, cl), oc_start_min=(t0 - op) / pd.Timedelta(minutes=1),
-                           oc_counter=ext / opx - 1)
-            rows.append(row)
-        prev = (sess.index[-1], px)
+def analyse(series):
+    """series: dict of bar frames from data.load_futures / data.load_cfd."""
+    from data import days, session_close
+    rows, prev_cl = [], None
+    for d, op, cl, s in days(series):
+        pc = prev_cl; prev_cl = cl
+        if pc is None or (cl - pc) > pd.Timedelta(days=5):
+            continue
+        pcl, ppx = session_close(s, pc)
+        ecl, px = session_close(s, cl)
+        sess = s.loc[op:cl - pd.Timedelta(minutes=1)]
+        if pcl is None or ecl is None or len(sess) < 30 or (sess.index[0] - op) > pd.Timedelta(minutes=5):
+            continue
+        w = s.loc[pcl:cl - pd.Timedelta(minutes=1)].iloc[1:]
+        opx = sess["o"].iloc[0]
+        r, on, oc = px / ppx - 1, opx / ppx - 1, px / opx - 1
+        pre = w.loc[:op - pd.Timedelta(minutes=1)]
+        row = {"date": d.date(), "wd": WD[d.weekday()], "ret": r, "overnight": on, "session": oc,
+               "big_cc": abs(r) >= THRESH, "big_oc": abs(oc) >= THRESH, "open_uk": op.tz_convert(UK).strftime("%H:%M"),
+               "prev_close": ppx, "open": opx, "close": px, "high": sess["h"].max(), "low": sess["l"].min(),
+               "on_high": pre["h"].max() if len(pre) else opx, "on_low": pre["l"].min() if len(pre) else opx}
+        if row["big_cc"]:
+            t0, ext = turn(w, pcl, ppx, r < 0)
+            lab = np.array([bucket(t, pcl, op, cl) for t in w.index])
+            row.update(cc_start_uk=t0.tz_convert(UK).strftime("%a %H:%M"), cc_start_hour=t0.tz_convert(UK).hour,
+                       cc_bucket=BUCKETS[0] if t0 == pcl else bucket(t0, pcl, op, cl),
+                       cc_counter=ext / ppx - 1, cc_share=shares(w, ppx, px, lab))
+        if row["big_oc"]:
+            t0, ext = turn(sess.iloc[1:], op, opx, oc < 0)
+            row.update(oc_start_uk=t0.tz_convert(UK).strftime("%a %H:%M"), oc_start_hour=t0.tz_convert(UK).hour,
+                       oc_bucket=bucket(t0, pcl, op, cl), oc_start_min=(t0 - op) / pd.Timedelta(minutes=1),
+                       oc_counter=ext / opx - 1)
+        rows.append(row)
     return pd.DataFrame(rows)
 
 if __name__ == "__main__":
-    res = analyse(sys.argv[1])
+    from data import load_futures, load_cfd
+    src = sys.argv[1]
+    series = load_cfd(src) if src.endswith(".npz") else load_futures(src.split(":")[1], src.split(":")[0])
+    res = analyse(series)
     res.to_pickle(sys.argv[2])
     print(len(res), "days;", res.big_cc.sum(), "big close-to-close;", res.big_oc.sum(), "big open-to-close")
