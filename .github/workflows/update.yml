@@ -1,7 +1,10 @@
 name: Update prices
 on:
+  schedule:
+    - cron: "*/5 * * * *"
   workflow_dispatch:
   push:
+    branches: [main]
     paths: ["scripts/**", ".github/workflows/**"]
 permissions:
   contents: write
@@ -17,12 +20,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install --quiet websockets
       - run: python scripts/fetch.py data.json
-      - name: Commit data.json
+        env:
+          FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
+      - name: Commit prices
         run: |
           git config user.name "price-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json
+          git add data.json history.json
           git diff --cached --quiet || git commit -m "Update prices"
           git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" || true
           git push

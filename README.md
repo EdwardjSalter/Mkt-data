@@ -1,9 +1,10 @@
 # Mkt data
 
-Phone-friendly market table: day, 1W, 1M, 6M, 1Y and YTD % change for indices, commodities, crypto and a few stocks, with US pre-market shown before the open.
+Phone-friendly market table: day, 1W, 1M, 6M, 1Y and YTD % change, with US pre-market shown as "Pre-open" before the open.
 
-- `scripts/fetch.py` pulls prices from Yahoo Finance and writes `data.json`.
-- `.github/workflows/update.yml` runs it every 5 minutes and commits the result.
-- `index.html` is the page (served by GitHub Pages) and also embeds a live TradingView list.
+- `scripts/fetch.py` pulls quotes from Finnhub (free plan) and writes `data.json`. Indices and commodities use US-listed ETFs (QQQ, SPY, EWU, FEZ, EWG, USO, GLD, SLV) because the free plan has no indices, futures or Toronto listings. Pre-market prices come from Finnhub's trade websocket.
+- `history.json` holds daily closes for the 1W–YTD columns (seeded once, then extended by each run).
+- `.github/workflows/update.yml` runs every 5 minutes on `main` and commits both files. It needs the `FINNHUB_KEY` Actions secret.
+- `index.html` is the page (GitHub Pages), with a live TradingView index list underneath.
 
-To change the tickers, edit the `TICKERS` list in `scripts/fetch.py`.
+To change the rows, edit `ROWS` in `scripts/fetch.py` (new symbols need history added to `history.json` for the longer periods).
