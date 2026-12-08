@@ -22,8 +22,7 @@ for root in ["ES", "NQ"]:
     if cost > 40:
         sys.exit(f"{root} cost ${cost:.2f} is above the $40 safety limit; stopping.")
     store = client.timeseries.get_range(**kw)
-    df = store.to_df(map_symbols=False)  # keeps instrument_id; symbol column maps to the continuous name
-    store_sym = client.symbology.resolve(dataset="GLBX.MDP3", symbols=syms, stype_in="continuous", stype_out="instrument_id", start_date=START, end_date=END)
+    df = store.to_df(map_symbols=False)  # keeps instrument_id per row; front contract worked out later from volume
     OUT.mkdir(exist_ok=True)
     df.to_parquet(OUT / f"{root}_m1.parquet")
     print(root, len(df), "rows", df.index.min(), "to", df.index.max(), flush=True)
