@@ -1,52 +1,76 @@
-"""Pull prices from Yahoo Finance and write data.json for the page."""
-import json, time, calendar, datetime as dt, urllib.request, urllib.parse, sys
+"""Pull prices from Finnhub and write data.json for the page.
 
-TICKERS = [
-    # (yahoo symbol, display name, group, note)
-    ("NQ=F", "Nasdaq 100", "Indices", "futures"),
-    ("ES=F", "S&P 500", "Indices", "futures"),
-    ("^FTSE", "FTSE 100", "Indices", ""),
-    ("^STOXX50E", "Euro Stoxx 50", "Indices", ""),
-    ("^GDAXI", "DAX", "Indices", ""),
-    ("CL=F", "Crude (WTI)", "Commodities & crypto", "futures"),
-    ("GC=F", "Gold", "Commodities & crypto", "futures"),
-    ("SI=F", "Silver", "Commodities & crypto", "futures"),
-    ("BTC-USD", "Bitcoin", "Commodities & crypto", ""),
-    ("SMH", "SMH", "Stocks", "semis ETF"),
-    ("NVDA", "Nvidia", "Stocks", ""),
-    ("ANT", "Anthropic", "Stocks", ""),
-    ("MAU.TO", "Montage", "Stocks", "Toronto"),
+Finnhub's free plan covers US stocks/ETFs and crypto only, so indices and
+commodities use US-listed ETFs as stand-ins (see ROWS). It has no price
+history on the free plan either, so history.json keeps daily closes: it was
+seeded once and this script adds each day's close as it goes.
+
+Needs the FINNHUB_KEY environment variable (a GitHub Actions secret).
+"""
+import asyncio, json, os, sys, time, datetime as dt, urllib.request, urllib.parse
+from zoneinfo import ZoneInfo
+
+# (Finnhub symbol or None, display name, what it is)
+ROWS = [
+    ("QQQ", "Nasdaq 100", "QQQ ETF"),
+    ("SPY", "S&P 500", "SPY ETF"),
+    ("EWU", "FTSE 100", "EWU ETF, USD"),
+    ("BINANCE:BTCUSDT", "Bitcoin", "USD"),
+    ("FEZ", "Euro Stoxx 50", "FEZ ETF, USD"),
+    ("EWG", "DAX", "EWG ETF, USD"),
+    ("USO", "Crude oil", "USO ETF"),
+    ("GLD", "Gold", "GLD ETF"),
+    ("SLV", "Silver", "SLV ETF"),
+    ("SMH", "SMH", "Semis ETF"),
+    (None, "MAU.TO", "Toronto, no free data"),
+    ("ANT", "ANT", "Anthropic"),
+    ("NVDA", "NVDA", "Nvidia"),
 ]
-UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"}
+NY, UTC = ZoneInfo("America/New_York"), dt.timezone.utc
+KEY = os.environ.get("FINNHUB_KEY", "").strip()
+PERIODS = (("1w", 7), ("1m", 30), ("6m", 182), ("1y", 365))
+WS_SECONDS = 25
 
 
-def get(sym, rng, interval, prepost=False):
-    q = urllib.parse.urlencode({"range": rng, "interval": interval, "includePrePost": str(prepost).lower()})
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?{q}"
+def is_crypto(sym):
+    return ":" in sym
+
+
+def quote(sym):
+    url = "https://finnhub.io/api/v1/quote?" + urllib.parse.urlencode({"symbol": sym, "token": KEY})
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
-                return json.load(r)["chart"]["result"][0]
+            with urllib.request.urlopen(url, timeout=20) as r:
+                q = json.load(r)
+            if q.get("error"):
+                raise RuntimeError(q["error"])
+            return q
         except Exception as e:
             err = e
             time.sleep(2 + attempt * 3)
     raise err
 
 
-def closes(res):
-    ts = res.get("timestamp") or []
-    cl = res["indicators"]["quote"][0].get("close") or []
-    return [(t, c) for t, c in zip(ts, cl) if c is not None]
-
-
-def close_on_or_before(series, when):
-    best = None
-    for t, c in series:
-        if t <= when:
-            best = c
-        else:
-            break
-    return best
+async def listen(symbols, seconds):
+    """Collect the last trade per symbol from Finnhub's websocket (catches pre-market trades)."""
+    import websockets
+    last = {}
+    try:
+        async with websockets.connect(f"wss://ws.finnhub.io?token={KEY}") as ws:
+            for s in symbols:
+                await ws.send(json.dumps({"type": "subscribe", "symbol": s}))
+            end = time.time() + seconds
+            while (left := end - time.time()) > 0:
+                try:
+                    msg = json.loads(await asyncio.wait_for(ws.recv(), left))
+                except asyncio.TimeoutError:
+                    break
+                for t in msg.get("data") or []:
+                    if t["s"] not in last or t["t"] >= last[t["s"]][1]:
+                        last[t["s"]] = [t["p"], t["t"] // 1000]
+    except Exception as e:
+        print("websocket:", e)
+    return last
 
 
 def pct(now, then):
@@ -55,70 +79,94 @@ def pct(now, then):
     return round((now / then - 1) * 100, 2)
 
 
-def one(sym, name, group, note):
-    daily = get(sym, "2y", "1d")
-    meta = daily["meta"]
-    series = closes(daily)
-    first = series[0][0] if series else None
-    price = meta.get("regularMarketPrice")
-    intraday = get(sym, "1d", "1m", prepost=True)
-    im = intraday["meta"]
-    last_close = im.get("regularMarketPrice") or price
-    prev = im.get("previousClose") or im.get("chartPreviousClose")
-    now = int(time.time())
-    tp = im.get("currentTradingPeriod", {})
-    reg, pre = tp.get("regular", {}), tp.get("pre", {})
-    pre_price = None
-    if reg.get("start", 0) <= now < reg.get("end", 0):
-        state = "open"
-    elif pre.get("start", 0) <= now < pre.get("end", 0):
-        state = "pre"
-        pts = [p for p in closes(intraday) if p[0] >= pre.get("start", 0)]
-        pre_price = pts[-1][1] if pts else None
-    else:
-        state = "closed"
-    if state == "pre" and pre_price is not None:
-        # before the open, Yahoo's previousClose is the session before last;
-        # pre-market moves are measured against the last regular close.
-        live, day = pre_price, pct(pre_price, last_close)
-    else:
-        if state == "pre":
-            state = "closed"  # e.g. Toronto: no pre-market trades
-        live = last_close
-        # closed with no pre-market: leave today's change blank rather than repeat yesterday's
-        day = pct(last_close, prev) if state == "open" else None
-    # period changes compare the latest price (pre-market if trading) to older daily closes
-    year = dt.datetime.fromtimestamp(now, dt.timezone.utc).year
-    def ago(days):
-        return close_on_or_before(series, now - days * 86400)
-    ytd_ref = close_on_or_before(series, calendar.timegm((year, 1, 1, 0, 0, 0)) - 1)
-    periods = {}
-    for key, days in (("1w", 7), ("1m", 30), ("6m", 182), ("1y", 365)):
-        ref = ago(days)
-        since_listing = first is not None and first > now - days * 86400
-        periods[key] = {"pct": pct(live, series[0][1] if since_listing else ref), "since_listing": since_listing}
-    ytd_listing = first is not None and ytd_ref is None
-    periods["ytd"] = {"pct": pct(live, series[0][1] if ytd_listing else ytd_ref), "since_listing": ytd_listing}
-    return {
-        "symbol": sym, "name": name, "group": group, "note": note,
-        "currency": meta.get("currency"), "exchange": meta.get("fullExchangeName"),
-        "price": live, "state": state, "last_close": last_close,
-        "day": day, **periods,
-    }
+def ref_close(hist, on_or_before):
+    best = None
+    for d in sorted(hist):
+        if d <= on_or_before:
+            best = hist[d]
+        else:
+            break
+    return best
 
 
 def main(out):
+    if not KEY:
+        sys.exit("FINNHUB_KEY is not set")
+    now = time.time()
+    ny = dt.datetime.fromtimestamp(now, NY)
+    today_ny = ny.date().isoformat()
+    mins = ny.hour * 60 + ny.minute
+    weekday = ny.weekday() < 5
+    session = "pre" if weekday and 240 <= mins < 570 else "open" if weekday and 570 <= mins < 960 else "closed"
+
+    hist = json.load(open("history.json")) if os.path.exists("history.json") else {}
+    try:
+        prev = json.load(open(out))
+    except Exception:
+        prev = {}
+    # pre-market trades seen earlier today, kept between runs because trades are sparse early on
+    pre = {s: v for s, v in (prev.get("pre") or {}).items()
+           if dt.datetime.fromtimestamp(v[1], NY).date().isoformat() == today_ny}
+
+    us = [s for s, _, _ in ROWS if s and not is_crypto(s)]
+    if session == "pre":
+        for s, (p, t) in asyncio.run(listen(us, WS_SECONDS)).items():
+            tn = dt.datetime.fromtimestamp(t, NY)
+            if tn.date().isoformat() == today_ny and 240 <= tn.hour * 60 + tn.minute < 570:
+                pre[s] = [p, t]
+
     rows, errors = [], []
-    for t in TICKERS:
+    for sym, name, note in ROWS:
+        row = {"name": name, "note": note}
+        if not sym:
+            rows.append({**row, "state": "nodata"})
+            continue
         try:
-            rows.append(one(*t))
+            q = quote(sym)
+            c, pc, t = q.get("c"), q.get("pc"), q.get("t") or 0
+            if not c:
+                raise RuntimeError("no price")
+            h = hist.setdefault(sym, {})
+            if is_crypto(sym):
+                h[dt.datetime.fromtimestamp(now, UTC).date().isoformat()] = c
+                state, live, day = "open", c, pct(c, pc)
+            else:
+                qdate = dt.datetime.fromtimestamp(t, NY).date().isoformat()
+                h[qdate] = c
+                if session == "open" and qdate == today_ny:
+                    state, live, day = "open", c, pct(c, pc)
+                elif session == "pre" and sym in pre:
+                    # before the open, the quote's c is the last regular close
+                    state, live, day = "pre", pre[sym][0], pct(pre[sym][0], c)
+                else:
+                    state, live, day = "closed", c, None
+            row.update(state=state, price=live, day=day)
+            today_key = max(h)
+            past = {d: v for d, v in h.items() if d < today_key} or h
+            first_day = min(past)
+            base = dt.date.fromisoformat(today_key)
+            for k, days in PERIODS:
+                cut = (base - dt.timedelta(days=days)).isoformat()
+                listing = cut < first_day
+                row[k] = {"pct": pct(live, past[first_day] if listing else ref_close(past, cut)), "since_listing": listing}
+            cut = dt.date(base.year - 1, 12, 31).isoformat()
+            listing = cut < first_day
+            row["ytd"] = {"pct": pct(live, past[first_day] if listing else ref_close(past, cut)), "since_listing": listing}
         except Exception as e:
-            errors.append(f"{t[0]}: {e}")
-            rows.append({"symbol": t[0], "name": t[1], "group": t[2], "error": True})
-        time.sleep(0.4)
+            errors.append(f"{sym}: {e}")
+            row["state"] = "error"
+        rows.append(row)
+        time.sleep(0.3)
+
+    # keep ~400 days of closes
+    keep = (dt.date.today() - dt.timedelta(days=400)).isoformat()
+    for s in hist:
+        hist[s] = {d: v for d, v in sorted(hist[s].items()) if d >= keep}
+    with open("history.json", "w") as f:
+        json.dump(hist, f, separators=(",", ":"), sort_keys=True)
     with open(out, "w") as f:
-        json.dump({"updated": int(time.time()), "rows": rows, "errors": errors}, f, indent=1)
-    print(f"wrote {len(rows)} rows, {len(errors)} errors", *errors, sep="\n")
+        json.dump({"updated": int(now), "session": session, "rows": rows, "pre": pre, "errors": errors}, f, indent=1)
+    print(f"session {session}; wrote {len(rows)} rows, {len(errors)} errors", *errors, sep="\n")
 
 
 if __name__ == "__main__":
