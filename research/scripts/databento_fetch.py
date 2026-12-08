@@ -3,7 +3,7 @@
 Usage:  set DATABENTO_API_KEY=db-...   then   python databento_fetch.py [--cost-only]
 Pulls the top two contracts by volume (ES.v.0, ES.v.1, NQ.v.0, NQ.v.1) so that on a roll day the
 previous close of the same contract is available and the roll jump never counts as a move.
-Prices are as traded (not back-adjusted). Times are UTC. Saves research/data/{ES,NQ}_m1.parquet.
+Prices are as traded (not back-adjusted). Times are UTC. Saves research/data/{ES,NQ}_m1_{year}.parquet.
 """
 import os, sys, pathlib
 import databento as db
@@ -24,5 +24,7 @@ for root in ["ES", "NQ"]:
     store = client.timeseries.get_range(**kw)
     df = store.to_df(map_symbols=False)  # keeps instrument_id per row; front contract worked out later from volume
     OUT.mkdir(exist_ok=True)
-    df.to_parquet(OUT / f"{root}_m1.parquet")
+    df = df[["instrument_id", "open", "high", "low", "close", "volume"]]
+    for yr, part in df.groupby(df.index.year):  # one file per year keeps each well under GitHub's 100 MB limit
+        part.to_parquet(OUT / f"{root}_m1_{yr}.parquet", compression="zstd")
     print(root, len(df), "rows", df.index.min(), "to", df.index.max(), flush=True)
