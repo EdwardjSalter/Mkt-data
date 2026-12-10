@@ -1,0 +1,15 @@
+id,index,condition,days,big_cc_next5_pct,big_session_next5_pct
+S&P 500 All days (base),S&P 500,All days (base),2548,19.9,11.8
+S&P 500 Day of 3/8 EMA cross,S&P 500,Day of 3/8 EMA cross,294,24.2,15.4
+S&P 500 Day of 8/21 EMA cross,S&P 500,Day of 8/21 EMA cross,96,16.7,13.5
+S&P 500 Day of 20/50 SMA cross,S&P 500,Day of 20/50 SMA cross,54,16.7,13.0
+S&P 500 Day of 50/200 SMA cross,S&P 500,Day of 50/200 SMA cross,9,44.4,33.3
+S&P 500 In 50>200 (uptrend),S&P 500,In 50>200 (uptrend),2109,13.9,8.6
+S&P 500 In 50<200 (downtrend),S&P 500,In 50<200 (downtrend),439,48.7,27.6
+Nasdaq 100 All days (base),Nasdaq 100,All days (base),2548,40.1,25.8
+Nasdaq 100 Day of 3/8 EMA cross,Nasdaq 100,Day of 3/8 EMA cross,302,41.9,25.6
+Nasdaq 100 Day of 8/21 EMA cross,Nasdaq 100,Day of 8/21 EMA cross,102,41.2,23.5
+Nasdaq 100 Day of 20/50 SMA cross,Nasdaq 100,Day of 20/50 SMA cross,51,45.1,33.3
+Nasdaq 100 Day of 50/200 SMA cross,Nasdaq 100,Day of 50/200 SMA cross,11,54.5,27.3
+Nasdaq 100 In 50>200 (uptrend),Nasdaq 100,In 50>200 (uptrend),2106,34.7,21.6
+Nasdaq 100 In 50<200 (downtrend),Nasdaq 100,In 50<200 (downtrend),442,65.6,45.5
