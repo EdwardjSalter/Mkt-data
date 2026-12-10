@@ -66,7 +66,7 @@ td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 <body>
 <header><h1>Markets</h1><div id="clock"></div></header>
 <h2>Live markets <span class="stamp"><span class="dot"></span>streaming, ticks as prices trade</span></h2>
-<div class="livewrap"><iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe><div class="sep" style="top:300px"></div></div>
+<div class="livewrap"><iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe><div class="sep" style="top:300px"></div><div class="sep" style="top:540px"></div></div>
 <h2>S&amp;P 500 today <span class="stamp">15-minute candles, live</span></h2>
 <div id="spx" class="tradingview-widget-container" style="height:420px;padding:0 6px"><div class="tradingview-widget-container__widget" style="height:100%"></div></div>
 <h2>Catalysts <span class="stamp">market-moving headlines, last 24h</span></h2>
@@ -155,7 +155,21 @@ const tvUrl = sy => 'https://www.tradingview-widget.com/embed-widget/market-over
   colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: sy.length * ROW + 64,
   isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false,
   tabs: [{title: 'Live', symbols: sy.map(([s, d]) => ({s, d}))}]}));
-const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['COINBASE:BTCUSD','Bitcoin'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver']];
+// 4th quarterly 3M SOFR future still trading. Quarterly contract (Mar/Jun/Sep/Dec) covers the
+// 3 months from the 3rd Wednesday of its month, and trades until the 3rd Wednesday 3 months later.
+function sofr4() {
+  const thirdWed = (y, m) => { const d = new Date(Date.UTC(y, m, 1)); const off = (3 - d.getUTCDay() + 7) % 7; return new Date(Date.UTC(y, m, 1 + off + 14)); };
+  const now = new Date(), out = [];
+  for (let y = now.getUTCFullYear() - 1; out.length < 4; y++) for (const m of [2, 5, 8, 11]) {
+    if (out.length < 4 && thirdWed(y, m + 3) > now) out.push([y, m]);
+  }
+  const [y, m] = out[3];
+  const code = 'HMUZ'[[2, 5, 8, 11].indexOf(m)];
+  const mon = new Date(Date.UTC(y, m, 1)).toLocaleString('en-US', {month: 'short', timeZone: 'UTC'});
+  return [`CME:SR3${code}${y}`, `3M SOFR ${mon} ${String(y).slice(2)}`];
+}
+const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['COINBASE:BTCUSD','Bitcoin'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],
+  ['TVC:US10Y','US 10Y yield'], sofr4()];
 // [TradingView symbol, label, description, name used in data.json]
 const STK = [['NASDAQ:SMH','SMH','Semiconductor ETF','SMH'],['TSX:MAU','MAU','Montage Gold (Toronto)','MAU.TO'],['NASDAQ:ANT','ANT','Anthropic','ANT'],['NASDAQ:NVDA','NVDA','Nvidia','NVDA']];
 const idx = $('#idx'), stk = $('#stk');
