@@ -61,11 +61,16 @@ td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 <h2>US &amp; Canada stocks <span id="sess" class="stamp"></span></h2>
 <div id="stocks"></div>
 <iframe id="stk" class="live" title="Stocks" hidden></iframe>
-<h2>Trend and 1W–YTD % <span id="upd" class="stamp">Loading…</span></h2>
+<h2>Trend <span id="upd" class="stamp">Loading…</span></h2>
 <div class="scroll"><table>
-<thead><tr><th>Name</th><th>8/21<br>EMA</th><th>20/50<br>SMA</th><th>50/200<br>SMA</th><th>1W</th><th>1M</th><th>6M</th><th>1Y</th><th>YTD</th></tr></thead>
+<thead><tr><th>Name</th><th>8/21 EMA</th><th>20/50 SMA</th><th>50/200 SMA</th></tr></thead>
+<tbody id="trend"></tbody></table></div>
+<p class="note">ABOVE when the shorter moving average is above the longer one, on daily closes with the latest price (pre-market before the US open) as today&#39;s bar. The number is trading days since the last cross; &gt; means no cross in the history held. ANT has too little history yet.</p>
+<h2>Performance</h2>
+<div class="scroll"><table>
+<thead><tr><th>Name</th><th>1W</th><th>1M</th><th>6M</th><th>1Y</th><th>YTD</th></tr></thead>
 <tbody id="rows"></tbody></table></div>
-<p class="note">Trend columns: ABOVE when the shorter moving average is above the longer one, on daily closes with the latest price (pre-market before the US open) as today&#39;s bar (ANT has too little history yet). The number is trading days since the last cross; &gt; means no cross in the history held. <sup>L</sup> since listing (ANT listed 19 Nov). Indices, oil, gold and silver use US-listed ETFs; the FTSE, Euro Stoxx and DAX ones are in dollars. Data: Finnhub, updated every few minutes.</p>
+<p class="note">% change. <sup>L</sup> since listing (ANT listed 19 Nov). Indices, oil, gold and silver use US-listed ETFs; the FTSE, Euro Stoxx and DAX ones are in dollars. Data: Finnhub, refreshed every 3 minutes.</p>
 <script>
 {
 const $ = s => document.querySelector(s);
@@ -85,13 +90,19 @@ const ma = (r, k) => {
   return `<td class="ma ${side === 'above' ? 'up' : 'dn'}">${side.toUpperCase()}${days}</td>`;
 };
 function render(d) {
-  let h = '';
+  let h = '', t = '';
   for (const r of d.rows) {
     const nm = `<td class="nm"><b>${esc(r.name)}</b><small>${esc(r.note)}</small></td>`;
-    if (r.state === 'nodata' || r.state === 'error') { h += `<tr>${nm}<td colspan="8" class="nd">${r.state === 'error' ? 'no data this update' : ''}</td></tr>`; continue; }
-    h += `<tr${['Bitcoin', 'SMH'].includes(r.name) ? ' class="sep-top"' : ''}>${nm}${ma(r, '8_21')}${ma(r, '20_50')}${ma(r, '50_200')}${cell(r['1w'])}${cell(r['1m'])}${cell(r['6m'])}${cell(r['1y'])}${cell(r.ytd)}</tr>`;
+    const tr = `<tr${['Bitcoin', 'SMH'].includes(r.name) ? ' class="sep-top"' : ''}>${nm}`;
+    if (r.state === 'nodata' || r.state === 'error') {
+      const msg = r.state === 'error' ? 'no data this update' : '';
+      t += `${tr}<td colspan="3" class="nd">${msg}</td></tr>`; h += `${tr}<td colspan="5" class="nd">${msg}</td></tr>`; continue;
+    }
+    t += `${tr}${ma(r, '8_21')}${ma(r, '20_50')}${ma(r, '50_200')}</tr>`;
+    h += `${tr}${cell(r['1w'])}${cell(r['1m'])}${cell(r['6m'])}${cell(r['1y'])}${cell(r.ytd)}</tr>`;
   }
   $('#rows').innerHTML = h;
+  $('#trend').innerHTML = t;
   window._updated = d.updated;
   window._data = d;
   if (typeof stocks === 'function') stocks();
