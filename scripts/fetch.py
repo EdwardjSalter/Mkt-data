@@ -94,6 +94,42 @@ def sma(xs, n):
     return sum(xs[-n:]) / n if len(xs) >= n else None
 
 
+def ema_series(xs, n):
+    """EMA at each bar (None until n bars)."""
+    out = [None] * len(xs)
+    if len(xs) < n:
+        return out
+    e = sum(xs[:n]) / n
+    out[n - 1] = e
+    k = 2 / (n + 1)
+    for i in range(n, len(xs)):
+        e = xs[i] * k + e * (1 - k)
+        out[i] = e
+    return out
+
+
+def sma_series(xs, n):
+    out = [None] * len(xs)
+    for i in range(n - 1, len(xs)):
+        out[i] = sum(xs[i - n + 1:i + 1]) / n
+    return out
+
+
+def trend(fast, slow):
+    """{'side': above/below, 'days': trading days since the last cross, 'more': True if no cross in the data}."""
+    pairs = [(f, s) for f, s in zip(fast, slow) if f is not None and s is not None]
+    if not pairs:
+        return None
+    side = lambda p: p[0] > p[1]
+    now = side(pairs[-1])
+    days = 0
+    for p in reversed(pairs):
+        if side(p) != now:
+            break
+        days += 1
+    return {"side": "above" if now else "below", "days": days - 1 if days < len(pairs) else days, "more": days == len(pairs)}
+
+
 def cross(fast, slow):
     if fast is None or slow is None:
         return None
@@ -167,9 +203,9 @@ def main(out):
             row.update(state=state, price=live, day=day)
             # moving-average crossovers on daily closes, with the latest price as today's bar
             xs = [h[d] for d in sorted(h)] + ([live] if state == "pre" else [])
-            row["ma"] = {"8_21": cross(ema(xs, 8), ema(xs, 21)),
-                         "20_50": cross(sma(xs, 20), sma(xs, 50)),
-                         "50_200": cross(sma(xs, 50), sma(xs, 200))}
+            row["ma"] = {"8_21": trend(ema_series(xs, 8), ema_series(xs, 21)),
+                         "20_50": trend(sma_series(xs, 20), sma_series(xs, 50)),
+                         "50_200": trend(sma_series(xs, 50), sma_series(xs, 200))}
             today_key = max(h)
             past = {d: v for d, v in h.items() if d < today_key} or h
             first_day = min(past)

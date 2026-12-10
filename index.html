@@ -8,8 +8,8 @@
 <meta name="theme-color" content="#0f1217">
 <title>Markets</title>
 <style>
-:root{--bg:#fff;--ink:#10131a;--mute:#646b78;--line:#e6e8ec;--up:#0a7d43;--dn:#c1121f;--upb:#e3f4ea;--dnb:#fbe5e7;--pre:#8a5a00;--preb:#fff1cc}
-@media(prefers-color-scheme:dark){:root{--bg:#0f1217;--ink:#e8eaee;--mute:#9aa1ad;--line:#23272f;--up:#4cd38a;--dn:#ff6b75;--upb:#123222;--dnb:#3a161a;--pre:#ffcf66;--preb:#3a2e0e}}
+:root{--bg:#fff;--ink:#10131a;--mute:#646b78;--line:#e6e8ec;--up:#0a7d43;--dn:#c1121f;--upb:#e3f4ea;--dnb:#fbe5e7;--pre:#8a5a00;--preb:#fff1cc;--sep:#aeb4be}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1217;--ink:#e8eaee;--mute:#9aa1ad;--line:#23272f;--up:#4cd38a;--dn:#ff6b75;--upb:#123222;--dnb:#3a161a;--pre:#ffcf66;--preb:#3a2e0e;--sep:#4a505b}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.35 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:14px 12px 8px}
@@ -49,14 +49,15 @@ td.nd{color:var(--mute);text-align:left;font-size:11px}
 td.ma{font-size:10px;font-weight:700;letter-spacing:.02em}
 td.ma.up{color:var(--up)}td.ma.dn{color:var(--dn)}
 .livewrap{position:relative}
-.sep{position:absolute;left:12px;right:12px;height:2px;background:var(--mute);opacity:.45;pointer-events:none}
-tr.sep-top td{border-top:2px solid var(--mute)}
+.sep{position:absolute;left:12px;right:12px;height:1px;background:var(--sep);pointer-events:none}
+tr.sep-top td{border-top:1px solid var(--sep)}
+td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 </style>
 </head>
 <body>
 <header><h1>Markets</h1><div id="clock"></div></header>
 <h2>Live markets <span class="stamp"><span class="dot"></span>streaming, ticks as prices trade</span></h2>
-<div class="livewrap"><iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe><div class="sep" style="top:299px"></div></div>
+<div class="livewrap"><iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe><div class="sep" style="top:300px"></div></div>
 <h2>US &amp; Canada stocks <span id="sess" class="stamp"></span></h2>
 <div id="stocks"></div>
 <iframe id="stk" class="live" title="Stocks" hidden></iframe>
@@ -64,7 +65,7 @@ tr.sep-top td{border-top:2px solid var(--mute)}
 <div class="scroll"><table>
 <thead><tr><th>Name</th><th>8/21<br>EMA</th><th>20/50<br>SMA</th><th>50/200<br>SMA</th><th>1W</th><th>1M</th><th>6M</th><th>1Y</th><th>YTD</th></tr></thead>
 <tbody id="rows"></tbody></table></div>
-<p class="note">Trend columns: ABOVE when the shorter moving average is above the longer one, on daily closes with the latest price (pre-market before the US open) as today&#39;s bar (ANT has too little history yet). <sup>L</sup> since listing (ANT listed 19 Nov). Indices, oil, gold and silver use US-listed ETFs; the FTSE, Euro Stoxx and DAX ones are in dollars. Data: Finnhub, updated every few minutes.</p>
+<p class="note">Trend columns: ABOVE when the shorter moving average is above the longer one, on daily closes with the latest price (pre-market before the US open) as today&#39;s bar (ANT has too little history yet). The number is trading days since the last cross; &gt; means no cross in the history held. <sup>L</sup> since listing (ANT listed 19 Nov). Indices, oil, gold and silver use US-listed ETFs; the FTSE, Euro Stoxx and DAX ones are in dollars. Data: Finnhub, updated every few minutes.</p>
 <script>
 {
 const $ = s => document.querySelector(s);
@@ -78,14 +79,17 @@ const cell = (o, cls = '') => {
 };
 const ma = (r, k) => {
   const v = r.ma && r.ma[k];
-  return v ? `<td class="ma ${v === 'above' ? 'up' : 'dn'}">${v.toUpperCase()}</td>` : '<td class="ma">–</td>';
+  if (!v) return '<td class="ma">–</td>';
+  const side = typeof v === 'string' ? v : v.side;
+  const days = typeof v === 'object' ? `<small>${v.more ? '>' : ''}${v.days}d</small>` : '';
+  return `<td class="ma ${side === 'above' ? 'up' : 'dn'}">${side.toUpperCase()}${days}</td>`;
 };
 function render(d) {
   let h = '';
   for (const r of d.rows) {
     const nm = `<td class="nm"><b>${esc(r.name)}</b><small>${esc(r.note)}</small></td>`;
     if (r.state === 'nodata' || r.state === 'error') { h += `<tr>${nm}<td colspan="8" class="nd">${r.state === 'error' ? 'no data this update' : ''}</td></tr>`; continue; }
-    h += `<tr${r.name === 'Bitcoin' ? ' class="sep-top"' : ''}>${nm}${ma(r, '8_21')}${ma(r, '20_50')}${ma(r, '50_200')}${cell(r['1w'])}${cell(r['1m'])}${cell(r['6m'])}${cell(r['1y'])}${cell(r.ytd)}</tr>`;
+    h += `<tr${['Bitcoin', 'SMH'].includes(r.name) ? ' class="sep-top"' : ''}>${nm}${ma(r, '8_21')}${ma(r, '20_50')}${ma(r, '50_200')}${cell(r['1w'])}${cell(r['1m'])}${cell(r['6m'])}${cell(r['1y'])}${cell(r.ytd)}</tr>`;
   }
   $('#rows').innerHTML = h;
   window._updated = d.updated;
