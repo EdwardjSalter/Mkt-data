@@ -14,8 +14,11 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.35 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:14px 12px 8px}
 h1{font-size:20px;margin:0}
-#upd{color:var(--mute);font-size:12px;text-align:right}
-#upd.stale{color:var(--dn)}
+.stamp{color:var(--mute);font-size:12px;font-weight:400;margin-left:6px}
+#clock{color:var(--mute);font-size:12px;text-align:right}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--up);margin-right:4px;vertical-align:1px;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.stamp.stale{color:var(--dn)}
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th,td{padding:7px 3px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
@@ -45,13 +48,13 @@ td.nd{color:var(--mute);text-align:left;font-size:11px}
 </style>
 </head>
 <body>
-<header><h1>Markets</h1><div id="upd">Loading…</div></header>
-<h2>Live markets</h2>
+<header><h1>Markets</h1><div id="clock"></div></header>
+<h2>Live markets <span class="stamp"><span class="dot"></span>streaming, ticks as prices trade</span></h2>
 <iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe>
-<h2>US &amp; Canada stocks <span id="sess"></span></h2>
+<h2>US &amp; Canada stocks <span id="sess" class="stamp"></span></h2>
 <div id="stocks"></div>
 <iframe id="stk" class="live" title="Stocks" hidden></iframe>
-<h2>Day, 1W–YTD % change</h2>
+<h2>Day, 1W–YTD % change <span id="upd" class="stamp">Loading…</span></h2>
 <div class="scroll"><table>
 <thead><tr><th>Name</th><th>Day</th><th>1W</th><th>1M</th><th>6M</th><th>1Y</th><th>YTD</th></tr></thead>
 <tbody id="rows"></tbody></table></div>
@@ -85,7 +88,7 @@ function stamp() {
   if (!window._updated) return;
   const mins = Math.round((Date.now() / 1000 - window._updated) / 60);
   const t = new Date(window._updated * 1000).toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'});
-  $('#upd').textContent = `Updated ${t} (${mins < 1 ? 'just now' : mins + ' min ago'})`;
+  $('#upd').textContent = `refreshed every 3 min · last ${t} (${mins < 1 ? 'just now' : mins + ' min ago'})`;
   $('#upd').classList.toggle('stale', mins > 30);
 }
 async function load() {
@@ -119,7 +122,9 @@ function nyMins() {
 }
 function stocks() {
   const m = nyMins(), open = m >= 570 && m < 960;
-  $('#sess').textContent = open ? '· open' : m >= 240 && m < 570 ? '· pre-open' : '· closed';
+  const pre = m >= 240 && m < 570;
+  const t = window._updated ? new Date(window._updated * 1000).toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'}) : '';
+  $('#sess').innerHTML = open ? '<span class="dot"></span>open, streaming live' : pre ? `pre-open · refreshed every 3 min${t ? ' · last ' + t : ''}` : 'closed';
   if (open) {
     if (stk.hidden) { stk.src = tvUrl(STK.map(([s, d]) => [s, d])); stk.hidden = false; }
     $('#stocks').innerHTML = '';
@@ -137,6 +142,8 @@ function stocks() {
 }
 stocks();
 setInterval(stocks, 60000);
+const tick = () => { $('#clock').textContent = new Date().toLocaleTimeString('en-GB', {timeZone: 'Europe/London'}) + ' UK'; };
+tick(); setInterval(tick, 1000);
 }
 </script>
 </body>
