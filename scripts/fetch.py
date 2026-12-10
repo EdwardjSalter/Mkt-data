@@ -48,6 +48,8 @@ MACRO = re.compile(r"\b(" + "|".join([
     r"unemployment rate", r"Fed", r"FOMC", r"Powell", r"rate (?:cut|hike|decision)s?", r"interest rates?",
     r"ECB", r"Lagarde", r"Bank of England", r"BoE", r"Bank of Japan", r"BoJ", r"tariffs?", r"OPEC\+?",
     r"oil (?:supply|output|production)", r"GDP", r"recession", r"Treasury yields?", r"bond yields?",
+    r"Warsh", r"trade (?:truce|deal|war|talks)", r"(?:government )?shutdown", r"crude", r"stock (?:build|draw)",
+    r"^oil",
 ]) + r")\b", re.I)
 EARNERS = re.compile(r"\b(Nvidia|Apple|Microsoft|Amazon|Alphabet|Google|Meta|Tesla|Broadcom|TSMC|Anthropic|AMD|Netflix)\b", re.I)
 EARN = re.compile(r"\b(earnings|results|revenue|guidance|forecast)\b", re.I)
