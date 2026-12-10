@@ -7,7 +7,7 @@ seeded once and this script adds each day's close as it goes.
 
 Needs the FINNHUB_KEY environment variable (a GitHub Actions secret).
 """
-import asyncio, json, os, sys, time, datetime as dt, urllib.request, urllib.parse
+import asyncio, json, os, re, sys, time, datetime as dt, urllib.request, urllib.parse
 from zoneinfo import ZoneInfo
 
 # (Finnhub symbol or None, display name, what it is)
@@ -34,6 +34,63 @@ WS_SECONDS = 60
 
 def is_crypto(sym):
     return ":" in sym
+
+
+def api(path, **params):
+    url = f"https://finnhub.io/api/v1/{path}?" + urllib.parse.urlencode({**params, "token": KEY})
+    with urllib.request.urlopen(url, timeout=20) as r:
+        return json.load(r)
+
+
+# Catalyst filter: only headlines naming a market-moving event.
+MACRO = re.compile(r"\b(" + "|".join([
+    r"CPI", r"PPI", r"PCE", r"inflation", r"payrolls?", r"non-?farm", r"jobs report", r"jobless claims",
+    r"unemployment rate", r"Fed", r"FOMC", r"Powell", r"rate (?:cut|hike|decision)s?", r"interest rates?",
+    r"ECB", r"Lagarde", r"Bank of England", r"BoE", r"Bank of Japan", r"BoJ", r"tariffs?", r"OPEC\+?",
+    r"oil (?:supply|output|production)", r"GDP", r"recession", r"Treasury yields?", r"bond yields?",
+]) + r")\b", re.I)
+EARNERS = re.compile(r"\b(Nvidia|Apple|Microsoft|Amazon|Alphabet|Google|Meta|Tesla|Broadcom|TSMC|Anthropic|AMD|Netflix)\b", re.I)
+EARN = re.compile(r"\b(earnings|results|revenue|guidance|forecast)\b", re.I)
+COMPANY_NEWS = {"NVDA": "Nvidia", "ANT": "Anthropic"}  # Finnhub free plan: North American listings only, so no MAU.TO
+MOVE = 2.0       # % move needed before company headlines show
+NEWS_HOURS = 24
+NEWS_MAX = 8
+
+
+def catalysts(now, moves, prev_news):
+    """Low-noise headline list: macro events, big-company earnings, and news on our stocks when they move."""
+    items, cutoff = {}, now - NEWS_HOURS * 3600
+    for n in prev_news or []:
+        if n["t"] >= cutoff:
+            items[n["url"]] = n
+    try:
+        for n in api("news", category="general"):
+            h = n.get("headline") or ""
+            if n.get("datetime", 0) < cutoff or not h:
+                continue
+            if MACRO.search(h):
+                tag = "Macro"
+            elif EARNERS.search(h) and EARN.search(h):
+                tag = "Earnings"
+            else:
+                continue
+            items[n["url"]] = {"t": n["datetime"], "source": n.get("source", ""), "headline": h, "url": n["url"], "tag": tag}
+    except Exception as e:
+        print("news:", e)
+    day = dt.datetime.fromtimestamp(now, UTC).date()
+    for sym, name in COMPANY_NEWS.items():
+        mv = moves.get(sym)
+        if mv is None or abs(mv) < MOVE:
+            continue
+        try:
+            got = api("company-news", symbol=sym, **{"from": (day - dt.timedelta(days=1)).isoformat(), "to": day.isoformat()})
+            got = [n for n in got if n.get("datetime", 0) >= cutoff and n.get("headline")]
+            for n in sorted(got, key=lambda n: -n["datetime"])[:2]:
+                items[n["url"]] = {"t": n["datetime"], "source": n.get("source", ""), "headline": n["headline"], "url": n["url"],
+                                   "tag": f"{sym} {mv:+.1f}%"}
+        except Exception as e:
+            print(f"company-news {sym}:", e)
+    return sorted(items.values(), key=lambda n: -n["t"])[:NEWS_MAX]
 
 
 def quote(sym):
@@ -175,7 +232,7 @@ def main(out):
             if tn.date().isoformat() == today_ny and 240 <= tn.hour * 60 + tn.minute < 570:
                 pre[s] = [p, t]
 
-    rows, errors = [], []
+    rows, errors, moves = [], [], {}
     for sym, name, note in ROWS:
         row = {"name": name, "note": note}
         if not sym:
@@ -201,6 +258,7 @@ def main(out):
                 else:
                     state, live, day = "closed", c, None
             row.update(state=state, price=live, day=day)
+            moves[sym] = day if day is not None else pct(c, pc)
             # moving-average crossovers on daily closes, with the latest price as today's bar
             xs = [h[d] for d in sorted(h)] + ([live] if state == "pre" else [])
             row["ma"] = {"3_8": trend(ema_series(xs, 3), ema_series(xs, 8)),
@@ -224,6 +282,8 @@ def main(out):
         rows.append(row)
         time.sleep(0.3)
 
+    news = catalysts(now, moves, prev.get("news"))
+
     # keep ~400 days of closes
     keep = (dt.date.today() - dt.timedelta(days=400)).isoformat()
     for s in hist:
@@ -231,7 +291,7 @@ def main(out):
     with open("history.json", "w") as f:
         json.dump(hist, f, separators=(",", ":"), sort_keys=True)
     with open(out, "w") as f:
-        json.dump({"updated": int(now), "session": session, "rows": rows, "pre": pre, "ws": ws_info, "errors": errors}, f, indent=1)
+        json.dump({"updated": int(now), "news": news, "session": session, "rows": rows, "pre": pre, "ws": ws_info, "errors": errors}, f, indent=1)
     print(f"session {session}; wrote {len(rows)} rows, {len(errors)} errors", *errors, sep="\n")
 
 

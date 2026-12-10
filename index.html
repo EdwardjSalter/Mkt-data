@@ -53,12 +53,22 @@ td.ma.up{color:var(--up)}td.ma.dn{color:var(--dn)}
 tr.sep-top td{border-top:1px solid var(--sep)}
 td.ma.h1{background:var(--h1)}td.ma.h2{background:var(--h2)}td.ma.h3{background:var(--h3)}
 td.ma small{font-weight:400;opacity:.8;margin-left:2px}
+#news{padding:0 12px}
+.nw{display:flex;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.3}
+.nw time{color:var(--mute);font-size:11px;min-width:34px;padding-top:2px;font-variant-numeric:tabular-nums}
+.nw a{color:var(--ink);text-decoration:none}.nw a:hover{text-decoration:underline}
+.nw small{color:var(--mute);font-size:11px;margin-left:4px;white-space:nowrap}
+.nw .tg{font-size:9px;font-weight:700;border-radius:3px;padding:0 4px;margin-right:4px;background:var(--line);color:var(--mute);white-space:nowrap}
+.nw .tg.mv{background:var(--preb);color:var(--pre)}
+#news .empty{color:var(--mute);font-size:12px;padding:4px 0}
 </style>
 </head>
 <body>
 <header><h1>Markets</h1><div id="clock"></div></header>
 <h2>Live markets <span class="stamp"><span class="dot"></span>streaming, ticks as prices trade</span></h2>
 <div class="livewrap"><iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe><div class="sep" style="top:300px"></div></div>
+<h2>Catalysts <span class="stamp">market-moving headlines, last 24h</span></h2>
+<div id="news"></div>
 <h2>US &amp; Canada stocks <span id="sess" class="stamp"></span></h2>
 <div id="stocks"></div>
 <iframe id="stk" class="live" title="Stocks" hidden></iframe>
@@ -106,6 +116,13 @@ function render(d) {
   }
   $('#rows').innerHTML = h;
   $('#trend').innerHTML = t;
+  const ns = d.news || [];
+  $('#news').innerHTML = ns.length ? ns.map(n => {
+    const tm = new Date(n.t * 1000).toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'});
+    const mv = !['Macro', 'Earnings'].includes(n.tag);
+    const url = /^https?:/.test(n.url) ? n.url : '#';
+    return `<div class="nw"><time>${tm}</time><div><span class="tg${mv ? ' mv' : ''}">${esc(n.tag)}</span><a href="${esc(url)}" target="_blank" rel="noopener">${esc(n.headline)}</a><small>${esc(n.source)}</small></div></div>`;
+  }).join('') : '<div class="empty">Nothing market-moving in the last 24 hours.</div>';
   window._updated = d.updated;
   window._data = d;
   if (typeof stocks === 'function') stocks();
