@@ -48,12 +48,15 @@ td.nd{color:var(--mute);text-align:left;font-size:11px}
 #sess{color:var(--mute);font-weight:400;font-size:13px}
 td.ma{font-size:10px;font-weight:700;letter-spacing:.02em}
 td.ma.up{color:var(--up)}td.ma.dn{color:var(--dn)}
+.livewrap{position:relative}
+.sep{position:absolute;left:12px;right:12px;height:2px;background:var(--mute);opacity:.45;pointer-events:none}
+tr.sep-top td{border-top:2px solid var(--mute)}
 </style>
 </head>
 <body>
 <header><h1>Markets</h1><div id="clock"></div></header>
 <h2>Live markets <span class="stamp"><span class="dot"></span>streaming, ticks as prices trade</span></h2>
-<iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe>
+<div class="livewrap"><iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe><div class="sep" style="top:299px"></div></div>
 <h2>US &amp; Canada stocks <span id="sess" class="stamp"></span></h2>
 <div id="stocks"></div>
 <iframe id="stk" class="live" title="Stocks" hidden></iframe>
@@ -82,7 +85,7 @@ function render(d) {
   for (const r of d.rows) {
     const nm = `<td class="nm"><b>${esc(r.name)}</b><small>${esc(r.note)}</small></td>`;
     if (r.state === 'nodata' || r.state === 'error') { h += `<tr>${nm}<td colspan="8" class="nd">${r.state === 'error' ? 'no data this update' : ''}</td></tr>`; continue; }
-    h += `<tr>${nm}${ma(r, '8_21')}${ma(r, '20_50')}${ma(r, '50_200')}${cell(r['1w'])}${cell(r['1m'])}${cell(r['6m'])}${cell(r['1y'])}${cell(r.ytd)}</tr>`;
+    h += `<tr${r.name === 'Bitcoin' ? ' class="sep-top"' : ''}>${nm}${ma(r, '8_21')}${ma(r, '20_50')}${ma(r, '50_200')}${cell(r['1w'])}${cell(r['1m'])}${cell(r['6m'])}${cell(r['1y'])}${cell(r.ytd)}</tr>`;
   }
   $('#rows').innerHTML = h;
   window._updated = d.updated;
@@ -115,7 +118,7 @@ const tvUrl = sy => 'https://www.tradingview-widget.com/embed-widget/market-over
   colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: sy.length * ROW + 64,
   isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false,
   tabs: [{title: 'Live', symbols: sy.map(([s, d]) => ({s, d}))}]}));
-const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['COINBASE:BTCUSD','Bitcoin'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver']];
+const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['COINBASE:BTCUSD','Bitcoin'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver']];
 // [TradingView symbol, label, description, name used in data.json]
 const STK = [['NASDAQ:SMH','SMH','Semiconductor ETF','SMH'],['TSX:MAU','MAU','Montage Gold (Toronto)','MAU.TO'],['NASDAQ:ANT','ANT','Anthropic','ANT'],['NASDAQ:NVDA','NVDA','Nvidia','NVDA']];
 const idx = $('#idx'), stk = $('#stk');
