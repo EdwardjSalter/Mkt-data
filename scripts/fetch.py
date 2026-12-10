@@ -80,6 +80,26 @@ def pct(now, then):
     return round((now / then - 1) * 100, 2)
 
 
+def ema(xs, n):
+    if len(xs) < n:
+        return None
+    e = sum(xs[:n]) / n
+    k = 2 / (n + 1)
+    for x in xs[n:]:
+        e = x * k + e * (1 - k)
+    return e
+
+
+def sma(xs, n):
+    return sum(xs[-n:]) / n if len(xs) >= n else None
+
+
+def cross(fast, slow):
+    if fast is None or slow is None:
+        return None
+    return "above" if fast > slow else "below"
+
+
 def ref_close(hist, on_or_before):
     best = None
     for d in sorted(hist):
@@ -145,6 +165,11 @@ def main(out):
                 else:
                     state, live, day = "closed", c, None
             row.update(state=state, price=live, day=day)
+            # moving-average crossovers on daily closes, with the latest price as today's bar
+            xs = [h[d] for d in sorted(h)] + ([live] if state == "pre" else [])
+            row["ma"] = {"8_21": cross(ema(xs, 8), ema(xs, 21)),
+                         "20_50": cross(sma(xs, 20), sma(xs, 50)),
+                         "50_200": cross(sma(xs, 50), sma(xs, 200))}
             today_key = max(h)
             past = {d: v for d, v in h.items() if d < today_key} or h
             first_day = min(past)
