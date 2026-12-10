@@ -63,7 +63,7 @@ td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 <iframe id="stk" class="live" title="Stocks" hidden></iframe>
 <h2>Trend <span id="upd" class="stamp">Loading…</span></h2>
 <div class="scroll"><table>
-<thead><tr><th>Name</th><th>8/21 EMA</th><th>20/50 SMA</th><th>50/200 SMA</th></tr></thead>
+<thead><tr><th>Name</th><th>3/8 EMA</th><th>8/21 EMA</th><th>20/50 SMA</th><th>50/200 SMA</th></tr></thead>
 <tbody id="trend"></tbody></table></div>
 <p class="note">ABOVE when the shorter moving average is above the longer one, on daily closes with the latest price (pre-market before the US open) as today&#39;s bar. The number is trading days since the last cross; &gt; means no cross in the history held. ANT has too little history yet.</p>
 <h2>Performance</h2>
@@ -96,9 +96,9 @@ function render(d) {
     const tr = `<tr${['Bitcoin', 'SMH'].includes(r.name) ? ' class="sep-top"' : ''}>${nm}`;
     if (r.state === 'nodata' || r.state === 'error') {
       const msg = r.state === 'error' ? 'no data this update' : '';
-      t += `${tr}<td colspan="3" class="nd">${msg}</td></tr>`; h += `${tr}<td colspan="5" class="nd">${msg}</td></tr>`; continue;
+      t += `${tr}<td colspan="4" class="nd">${msg}</td></tr>`; h += `${tr}<td colspan="5" class="nd">${msg}</td></tr>`; continue;
     }
-    t += `${tr}${ma(r, '8_21')}${ma(r, '20_50')}${ma(r, '50_200')}</tr>`;
+    t += `${tr}${ma(r, '3_8')}${ma(r, '8_21')}${ma(r, '20_50')}${ma(r, '50_200')}</tr>`;
     h += `${tr}${cell(r['1w'])}${cell(r['1m'])}${cell(r['6m'])}${cell(r['1y'])}${cell(r.ytd)}</tr>`;
   }
   $('#rows').innerHTML = h;

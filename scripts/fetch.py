@@ -203,7 +203,8 @@ def main(out):
             row.update(state=state, price=live, day=day)
             # moving-average crossovers on daily closes, with the latest price as today's bar
             xs = [h[d] for d in sorted(h)] + ([live] if state == "pre" else [])
-            row["ma"] = {"8_21": trend(ema_series(xs, 8), ema_series(xs, 21)),
+            row["ma"] = {"3_8": trend(ema_series(xs, 3), ema_series(xs, 8)),
+                         "8_21": trend(ema_series(xs, 8), ema_series(xs, 21)),
                          "20_50": trend(sma_series(xs, 20), sma_series(xs, 50)),
                          "50_200": trend(sma_series(xs, 50), sma_series(xs, 200))}
             today_key = max(h)
