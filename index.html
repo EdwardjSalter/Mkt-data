@@ -8,8 +8,8 @@
 <meta name="theme-color" content="#0f1217">
 <title>Markets</title>
 <style>
-:root{--bg:#fff;--ink:#10131a;--mute:#646b78;--line:#e6e8ec;--up:#0a7d43;--dn:#c1121f;--upb:#e3f4ea;--dnb:#fbe5e7;--pre:#8a5a00;--preb:#fff1cc;--sep:#aeb4be}
-@media(prefers-color-scheme:dark){:root{--bg:#0f1217;--ink:#e8eaee;--mute:#9aa1ad;--line:#23272f;--up:#4cd38a;--dn:#ff6b75;--upb:#123222;--dnb:#3a161a;--pre:#ffcf66;--preb:#3a2e0e;--sep:#4a505b}}
+:root{--bg:#fff;--ink:#10131a;--mute:#646b78;--line:#e6e8ec;--up:#0a7d43;--dn:#c1121f;--upb:#e3f4ea;--dnb:#fbe5e7;--pre:#8a5a00;--preb:#fff1cc;--sep:#aeb4be;--h1:#d6e6fb;--h2:#e6f0fc;--h3:#f2f7fe}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1217;--ink:#e8eaee;--mute:#9aa1ad;--line:#23272f;--up:#4cd38a;--dn:#ff6b75;--upb:#123222;--dnb:#3a161a;--pre:#ffcf66;--preb:#3a2e0e;--sep:#4a505b;--h1:#1b3350;--h2:#172a40;--h3:#141f2d}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.35 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:14px 12px 8px}
@@ -51,6 +51,7 @@ td.ma.up{color:var(--up)}td.ma.dn{color:var(--dn)}
 .livewrap{position:relative}
 .sep{position:absolute;left:12px;right:12px;height:1px;background:var(--sep);pointer-events:none}
 tr.sep-top td{border-top:1px solid var(--sep)}
+td.ma.h1{background:var(--h1)}td.ma.h2{background:var(--h2)}td.ma.h3{background:var(--h3)}
 td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 </style>
 </head>
@@ -65,7 +66,7 @@ td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 <div class="scroll"><table>
 <thead><tr><th>Name</th><th>3/8 EMA</th><th>8/21 EMA</th><th>20/50 SMA</th><th>50/200 SMA</th></tr></thead>
 <tbody id="trend"></tbody></table></div>
-<p class="note">ABOVE when the shorter moving average is above the longer one, on daily closes with the latest price (pre-market before the US open) as today&#39;s bar. The number is trading days since the last cross; &gt; means no cross in the history held. ANT has too little history yet.</p>
+<p class="note">ABOVE when the shorter moving average is above the longer one, on daily closes with the latest price (pre-market before the US open) as today&#39;s bar. The number is trading days since the last cross; &gt; means no cross in the history held. Blue shading marks a recent cross: darkest 0–3 days, then 4–10, faint 11–20. ANT has too little history yet.</p>
 <h2>Performance</h2>
 <div class="scroll"><table>
 <thead><tr><th>Name</th><th>1W</th><th>1M</th><th>6M</th><th>1Y</th><th>YTD</th></tr></thead>
@@ -87,7 +88,9 @@ const ma = (r, k) => {
   if (!v) return '<td class="ma">–</td>';
   const side = typeof v === 'string' ? v : v.side;
   const days = typeof v === 'object' ? `<small>${v.more ? '>' : ''}${v.days}d</small>` : '';
-  return `<td class="ma ${side === 'above' ? 'up' : 'dn'}">${side.toUpperCase()}${days}</td>`;
+  const d = typeof v === 'object' && !v.more ? v.days : 99;
+  const heat = d <= 3 ? ' h1' : d <= 10 ? ' h2' : d <= 20 ? ' h3' : '';
+  return `<td class="ma ${side === 'above' ? 'up' : 'dn'}${heat}">${side.toUpperCase()}${days}</td>`;
 };
 function render(d) {
   let h = '', t = '';
