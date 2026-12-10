@@ -1,6 +1,6 @@
 {
- "updated": 1796852748,
- "session": "closed",
+ "updated": 1796896833,
+ "session": "pre",
  "rows": [
   {
    "name": "Nasdaq 100",
@@ -87,26 +87,26 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 50003.79,
-   "day": 5.18,
+   "price": 47778.48,
+   "day": -0.92,
    "1w": {
-    "pct": -15.06,
+    "pct": -9.44,
     "since_listing": false
    },
    "1m": {
-    "pct": -33.53,
+    "pct": -35.19,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.63,
+    "pct": -24.83,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.05,
+    "pct": -48.08,
     "since_listing": false
    },
    "ytd": {
-    "pct": -42.86,
+    "pct": -45.4,
     "since_listing": false
    }
   },
