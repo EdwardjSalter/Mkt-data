@@ -84,7 +84,8 @@ def catalysts(now, moves, prev_news):
             continue
         try:
             got = api("company-news", symbol=sym, **{"from": (day - dt.timedelta(days=1)).isoformat(), "to": day.isoformat()})
-            got = [n for n in got if n.get("datetime", 0) >= cutoff and n.get("headline")]
+            named = re.compile(rf"\b({re.escape(name)}|{re.escape(sym)})\b", re.I)
+            got = [n for n in got if n.get("datetime", 0) >= cutoff and named.search(n.get("headline") or "")]
             for n in sorted(got, key=lambda n: -n["datetime"])[:2]:
                 items[n["url"]] = {"t": n["datetime"], "source": n.get("source", ""), "headline": n["headline"], "url": n["url"],
                                    "tag": f"{sym} {mv:+.1f}%"}

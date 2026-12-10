@@ -67,8 +67,8 @@ td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 <header><h1>Markets</h1><div id="clock"></div></header>
 <h2>Live markets <span class="stamp"><span class="dot"></span>streaming, ticks as prices trade</span></h2>
 <div class="livewrap"><iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe><div class="sep" style="top:300px"></div></div>
-<h2>S&amp;P 500 today <span class="stamp">10-minute candles, live</span></h2>
-<div id="spx" class="tradingview-widget-container" style="height:340px;padding:0 6px"><div class="tradingview-widget-container__widget" style="height:100%"></div></div>
+<h2>S&amp;P 500 today <span class="stamp">15-minute candles, live</span></h2>
+<div id="spx" class="tradingview-widget-container" style="height:420px;padding:0 6px"><div class="tradingview-widget-container__widget" style="height:100%"></div></div>
 <h2>Catalysts <span class="stamp">market-moving headlines, last 24h</span></h2>
 <div id="news"></div>
 <h2>US &amp; Canada stocks <span id="sess" class="stamp"></span></h2>
@@ -193,7 +193,7 @@ setInterval(stocks, 60000);
   const c = document.createElement('script');
   c.src = 'https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';
   c.async = true;
-  c.textContent = JSON.stringify({autosize: true, symbol: 'OANDA:SPX500USD', interval: '10', timezone: 'Europe/London',
+  c.textContent = JSON.stringify({autosize: true, symbol: 'OANDA:SPX500USD', interval: '15', timezone: 'Europe/London',
     theme: dark ? 'dark' : 'light', style: '1', locale: 'en', hide_top_toolbar: true, hide_legend: false, hide_side_toolbar: true,
     allow_symbol_change: false, save_image: false, calendar: false, details: false, withdateranges: false,
     backgroundColor: dark ? '#0f1217' : '#ffffff', support_host: 'https://www.tradingview.com'});
