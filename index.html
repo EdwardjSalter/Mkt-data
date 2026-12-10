@@ -66,7 +66,7 @@ td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 <div class="scroll"><table>
 <thead><tr><th>Name</th><th>3/8 EMA</th><th>8/21 EMA</th><th>20/50 SMA</th><th>50/200 SMA</th></tr></thead>
 <tbody id="trend"></tbody></table></div>
-<p class="note">ABOVE when the shorter moving average is above the longer one, on daily closes with the latest price (pre-market before the US open) as today&#39;s bar. The number is trading days since the last cross; &gt; means no cross in the history held. Blue shading marks a recent cross: darkest 0–3 days, then 4–10, faint 11–20. ANT has too little history yet.</p>
+<p class="note">ABOVE when the shorter moving average is above the longer one, on daily closes with the latest price (pre-market before the US open) as today&#39;s bar. The number is trading days since the last cross; &gt; means no cross in the history held. Blue shading marks a recent cross (not on 3/8): darkest 0–3 days, then 4–10, faint 11–20. ANT has too little history yet.</p>
 <h2>Performance</h2>
 <div class="scroll"><table>
 <thead><tr><th>Name</th><th>1W</th><th>1M</th><th>6M</th><th>1Y</th><th>YTD</th></tr></thead>
@@ -88,7 +88,7 @@ const ma = (r, k) => {
   if (!v) return '<td class="ma">–</td>';
   const side = typeof v === 'string' ? v : v.side;
   const days = typeof v === 'object' ? `<small>${v.more ? '>' : ''}${v.days}d</small>` : '';
-  const d = typeof v === 'object' && !v.more ? v.days : 99;
+  const d = typeof v === 'object' && !v.more && k !== '3_8' ? v.days : 99;
   const heat = d <= 3 ? ' h1' : d <= 10 ? ' h2' : d <= 20 ? ' h3' : '';
   return `<td class="ma ${side === 'above' ? 'up' : 'dn'}${heat}">${side.toUpperCase()}${days}</td>`;
 };
