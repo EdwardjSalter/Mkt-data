@@ -29,7 +29,7 @@ ROWS = [
 NY, UTC = ZoneInfo("America/New_York"), dt.timezone.utc
 KEY = os.environ.get("FINNHUB_KEY", "").strip()
 PERIODS = (("1w", 7), ("1m", 30), ("6m", 182), ("1y", 365))
-WS_SECONDS = 25
+WS_SECONDS = 60
 
 
 def is_crypto(sym):
