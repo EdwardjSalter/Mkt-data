@@ -1,6 +1,20 @@
 {
- "updated": 1796940728,
+ "updated": 1796940917,
  "news": [
+  {
+   "t": 1796939153,
+   "source": "Yahoo",
+   "headline": "Update: Nvidia Sell-Off Drag Dow in Worst Index Day Since Early November",
+   "url": "https://finnhub.io/api/news?id=1c7e24fea5ed32e5e3d723f16f0f2cebcdcf0329fec66675106cd0a47bcc6b99",
+   "tag": "NVDA -5.5%"
+  },
+  {
+   "t": 1796939141,
+   "source": "Yahoo",
+   "headline": "Stock Market Today: Dow Tanks 1,500 Points On Inflation, AI Woes; Nvidia, Caterpillar Drop",
+   "url": "https://finnhub.io/api/news?id=48c4fb188a6739d28abe7210296dceb4c136117ae3e3c1e7684dd3e20ee8793b",
+   "tag": "NVDA -5.5%"
+  },
   {
    "t": 1796934645,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
    "url": "https://finnhub.io/api/news?id=74b6bc932ea7e5fed9376bfbe4b2fcb7032d16ba84468af4aa9b0c78de08edd2",
    "tag": "NVDA -5.0%"
-  },
-  {
-   "t": 1796925077,
-   "source": "Yahoo",
-   "headline": "Update: Equities Fall Intraday Amid Nvidia Drop as Markets Evaluate CPI Report",
-   "url": "https://finnhub.io/api/news?id=ee653ad9e5db85794e633cf48f2ff6ad01f15ea3760a509bba270283c2a45e60",
-   "tag": "NVDA -5.0%"
-  },
-  {
-   "t": 1796917601,
-   "source": "Yahoo",
-   "headline": "Key takeaways from Nvidia's delayed 10-Q SEC filing",
-   "url": "https://finnhub.io/api/news?id=041b3debf076e0a5e90176663c03420c85d4eed64e5154e40ae48c3910558f12",
-   "tag": "NVDA -5.1%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47382.73,
-   "day": -5.71,
+   "price": 47416.04,
+   "day": -5.42,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -10.19,
+    "pct": -10.13,
     "since_listing": false
    },
    "1m": {
-    "pct": -35.73,
+    "pct": -35.68,
     "since_listing": false
    },
    "6m": {
-    "pct": -25.45,
+    "pct": -25.4,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.51,
+    "pct": -48.47,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.85,
+    "pct": -45.82,
     "since_listing": false
    }
   },
