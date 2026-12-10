@@ -1,6 +1,13 @@
 {
- "updated": 1796938462,
+ "updated": 1796938652,
  "news": [
+  {
+   "t": 1796934645,
+   "source": "Reuters",
+   "headline": "US inflation remains high, but lower gasoline prices offer some relief - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1796930121,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Key takeaways from Nvidia's delayed 10-Q SEC filing",
    "url": "https://finnhub.io/api/news?id=041b3debf076e0a5e90176663c03420c85d4eed64e5154e40ae48c3910558f12",
-   "tag": "NVDA -5.1%"
-  },
-  {
-   "t": 1796917558,
-   "source": "Yahoo",
-   "headline": "After CoreWeave Halved in 3 Months This Wall Street Analyst Says It Will Triple in Price",
-   "url": "https://finnhub.io/api/news?id=97c5c4cf5d2059d98759de442a8ff873019064e18cdb61397691ce74eace8115",
    "tag": "NVDA -5.1%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47500,
-   "day": -5.3,
+   "price": 47499.53,
+   "day": -5.42,
    "ma": {
     "3_8": {
      "side": "below",
