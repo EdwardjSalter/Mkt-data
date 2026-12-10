@@ -155,21 +155,21 @@ const tvUrl = sy => 'https://www.tradingview-widget.com/embed-widget/market-over
   colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: sy.length * ROW + 64,
   isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false,
   tabs: [{title: 'Live', symbols: sy.map(([s, d]) => ({s, d}))}]}));
-// 4th quarterly 3M SOFR future still trading. Quarterly contract (Mar/Jun/Sep/Dec) covers the
+// 6th quarterly 3M SOFR future still trading. Quarterly contract (Mar/Jun/Sep/Dec) covers the
 // 3 months from the 3rd Wednesday of its month, and trades until the 3rd Wednesday 3 months later.
-function sofr4() {
+function sofr6() {
   const thirdWed = (y, m) => { const d = new Date(Date.UTC(y, m, 1)); const off = (3 - d.getUTCDay() + 7) % 7; return new Date(Date.UTC(y, m, 1 + off + 14)); };
   const now = new Date(), out = [];
-  for (let y = now.getUTCFullYear() - 1; out.length < 4; y++) for (const m of [2, 5, 8, 11]) {
-    if (out.length < 4 && thirdWed(y, m + 3) > now) out.push([y, m]);
+  for (let y = now.getUTCFullYear() - 1; out.length < 6; y++) for (const m of [2, 5, 8, 11]) {
+    if (out.length < 6 && thirdWed(y, m + 3) > now) out.push([y, m]);
   }
-  const [y, m] = out[3];
+  const [y, m] = out[5];
   const code = 'HMUZ'[[2, 5, 8, 11].indexOf(m)];
   const mon = new Date(Date.UTC(y, m, 1)).toLocaleString('en-US', {month: 'short', timeZone: 'UTC'});
   return [`CME:SR3${code}${y}`, `3M SOFR ${mon} ${String(y).slice(2)}`];
 }
 const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['COINBASE:BTCUSD','Bitcoin'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],
-  ['TVC:US10Y','US 10Y yield'], sofr4()];
+  ['TVC:US10Y','US 10Y yield'], sofr6()];
 // [TradingView symbol, label, description, name used in data.json]
 const STK = [['NASDAQ:SMH','SMH','Semiconductor ETF','SMH'],['TSX:MAU','MAU','Montage Gold (Toronto)','MAU.TO'],['NASDAQ:ANT','ANT','Anthropic','ANT'],['NASDAQ:NVDA','NVDA','Nvidia','NVDA']];
 const idx = $('#idx'), stk = $('#stk');
