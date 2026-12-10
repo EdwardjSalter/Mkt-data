@@ -34,20 +34,28 @@ td.day.up{background:var(--upb)}td.day.dn{background:var(--dnb)}
 sup{color:var(--mute);font-size:9px}
 .note{color:var(--mute);font-size:12px;padding:8px 12px 0}
 h2{font-size:15px;margin:22px 12px 6px}
-#tv{padding:0 6px}
 td.nd{color:var(--mute);text-align:left;font-size:11px}
 .tag.pre{font-size:9px}
 #tv{padding:0 6px}
+.live{display:block;width:100%;border:0}
+.row{display:flex;justify-content:space-between;align-items:center;padding:8px 24px;border-bottom:1px solid var(--line);min-height:52px}
+.row b{display:block;font-weight:500;font-size:15px}.row small{color:var(--mute);font-size:12px}
+.row .v{font-size:15px;font-weight:600;text-align:right}.row .v.up{color:var(--up)}.row .v.dn{color:var(--dn)}.row .v.blank{color:var(--mute);font-weight:400}
+#sess{color:var(--mute);font-weight:400;font-size:13px}
 </style>
 </head>
 <body>
 <header><h1>Markets</h1><div id="upd">Loading…</div></header>
+<h2>Live markets</h2>
+<iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe>
+<h2>US &amp; Canada stocks <span id="sess"></span></h2>
+<div id="stocks"></div>
+<iframe id="stk" class="live" title="Stocks" hidden></iframe>
+<h2>Day, 1W–YTD % change</h2>
 <div class="scroll"><table>
 <thead><tr><th>Name</th><th>Day</th><th>1W</th><th>1M</th><th>6M</th><th>1Y</th><th>YTD</th></tr></thead>
 <tbody id="rows"></tbody></table></div>
 <p class="note"><span class="tag pre" style="display:inline-block">Pre-open</span> US pre-market % vs last close. Day is blank while a market is closed. <sup>L</sup> since listing (ANT listed 19 Nov). Indices, oil, gold and silver are US-listed ETFs, so they only move in US hours (pre-open from 9 am UK) and the FTSE, Euro Stoxx and DAX ones are in dollars. Data: Finnhub, updated every few minutes.</p>
-<h2>Live indices (TradingView)</h2>
-<div id="tv" class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
 <script>
 {
 const $ = s => document.querySelector(s);
@@ -69,6 +77,8 @@ function render(d) {
   }
   $('#rows').innerHTML = h;
   window._updated = d.updated;
+  window._data = d;
+  if (typeof stocks === 'function') stocks();
   stamp();
 }
 function stamp() {
@@ -89,13 +99,44 @@ setInterval(load, 60000);
 setInterval(stamp, 15000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
 
+// Live lists: TradingView market-overview widget pages
 const dark = matchMedia('(prefers-color-scheme: dark)').matches;
-const s = document.createElement('script');
-s.src = 'https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js';
-s.async = true;
-const sy = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver']];
-s.textContent = JSON.stringify({colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: 8 * 58 + 40, isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false, tabs: [{title: 'Live', symbols: sy.map(([s, d]) => ({s, d}))}]});
-$('#tv').appendChild(s);
+const tvUrl = sy => 'https://www.tradingview-widget.com/embed-widget/market-overview/?locale=en#' + encodeURIComponent(JSON.stringify({
+  colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: '100%',
+  isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false,
+  tabs: [{title: 'Live', symbols: sy.map(([s, d]) => ({s, d}))}]}));
+const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['COINBASE:BTCUSD','Bitcoin'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver']];
+// [TradingView symbol, label, description, name used in data.json]
+const STK = [['NASDAQ:SMH','SMH','Semiconductor ETF','SMH'],['TSX:MAU','MAU','Montage Gold (Toronto)','MAU.TO'],['NASDAQ:ANT','ANT','Anthropic','ANT'],['NASDAQ:NVDA','NVDA','Nvidia','NVDA']];
+const ROW = 58;
+const idx = $('#idx'), stk = $('#stk');
+idx.src = tvUrl(IDX); idx.style.height = (IDX.length * ROW + 24) + 'px';
+stk.style.height = (STK.length * ROW + 24) + 'px';
+// US and Toronto regular session: 9:30-16:00 New York time, Mon-Fri
+function nyMins() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {timeZone: 'America/New_York', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return ['Sat', 'Sun'].includes(p.weekday) ? -1 : +p.hour % 24 * 60 + +p.minute;
+}
+function stocks() {
+  const m = nyMins(), open = m >= 570 && m < 960;
+  $('#sess').textContent = open ? '· open' : m >= 240 && m < 570 ? '· pre-open' : '· closed';
+  if (open) {
+    if (stk.hidden) { stk.src = tvUrl(STK.map(([s, d]) => [s, d])); stk.hidden = false; }
+    $('#stocks').innerHTML = '';
+    return;
+  }
+  stk.hidden = true; stk.removeAttribute('src');
+  const rows = Object.fromEntries((window._data?.rows || []).map(r => [r.name, r]));
+  $('#stocks').innerHTML = STK.map(([, t, n, key]) => {
+    const r = rows[key];
+    const v = r && r.state === 'pre' && r.day != null ? r.day : null;
+    const val = v == null ? '<div class="v blank">–</div>'
+      : `<div class="v ${v > 0 ? 'up' : v < 0 ? 'dn' : ''}"><span class="tag pre">Pre-open</span>${(v > 0 ? '+' : '') + v.toFixed(2)}%</div>`;
+    return `<div class="row"><div><b>${esc(t)}</b><small>${esc(n)}</small></div>${val}</div>`;
+  }).join('') + '<p class="note">Live daily change shows from the 2:30 pm (UK) open. Before that, US pre-market moves show as Pre-open; Toronto has no pre-market.</p>';
+}
+stocks();
+setInterval(stocks, 60000);
 }
 </script>
 </body>
