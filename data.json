@@ -1,6 +1,13 @@
 {
- "updated": 1796941857,
+ "updated": 1796942044,
  "news": [
+  {
+   "t": 1796939290,
+   "source": "Reuters",
+   "headline": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1796939153,
    "source": "Yahoo",
@@ -35,13 +42,6 @@
    "headline": "Nvidia Stock Falls Anew After Disclosure Of Risks",
    "url": "https://finnhub.io/api/news?id=6e02626777e1500cc6aaf9cdb72cc347689ff356fed2ad85f54bdf371bf755df",
    "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796929361,
-   "source": "Reuters",
-   "headline": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1796928486,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47446.05,
-   "day": -5.41,
+   "price": 47402.7,
+   "day": -5.61,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -10.07,
+    "pct": -10.16,
     "since_listing": false
    },
    "1m": {
-    "pct": -35.64,
+    "pct": -35.7,
     "since_listing": false
    },
    "6m": {
-    "pct": -25.35,
+    "pct": -25.42,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.44,
+    "pct": -48.49,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.78,
+    "pct": -45.83,
     "since_listing": false
    }
   },
