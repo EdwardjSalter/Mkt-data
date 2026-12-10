@@ -157,22 +157,27 @@ const tvUrl = sy => 'https://www.tradingview-widget.com/embed-widget/market-over
   colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: sy.length * ROW + 64,
   isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false,
   tabs: [{title: 'Live', symbols: sy.map(([s, d]) => ({s, d}))}]}));
-// Quarterly 3M SOFR futures still trading. A quarterly contract (Mar/Jun/Sep/Dec) covers the
-// 3 months from the 3rd Wednesday of its month and trades until the 3rd Wednesday 3 months later.
-function sofrQ(n) {
+// 3M SOFR futures still trading. A contract for month m covers the 3 months from the 3rd Wednesday
+// of m and trades until the 3rd Wednesday of m+3. Quarterlies are Mar/Jun/Sep/Dec; CME also lists
+// a few nearby serial months.
+function sofrQ(n, quarterlyOnly = true) {
   const thirdWed = (y, m) => { const d = new Date(Date.UTC(y, m, 1)); const off = (3 - d.getUTCDay() + 7) % 7; return new Date(Date.UTC(y, m, 1 + off + 14)); };
   const now = new Date(), out = [];
-  for (let y = now.getUTCFullYear() - 1; out.length < n; y++) for (const m of [2, 5, 8, 11]) {
+  for (let y = now.getUTCFullYear() - 1; out.length < n; y++) for (let m = 0; m < 12; m++) {
+    if (quarterlyOnly && m % 3 !== 2) continue;
     if (out.length < n && thirdWed(y, m + 3) > now) out.push({
-      sym: `CME:SR3${'HMUZ'[[2, 5, 8, 11].indexOf(m)]}${y}`,
+      sym: `CME:SR3${'FGHJKMNQUVXZ'[m]}${y}`, y, m,
       label: `${new Date(Date.UTC(y, m, 1)).toLocaleString('en-US', {month: 'short', timeZone: 'UTC'})} ${String(y).slice(2)}`});
   }
   return out;
 }
 const SR3 = sofrQ(9);
 function sofr6() { return [SR3[5].sym, `3M SOFR ${SR3[5].label}`]; }
-// bp priced from the front contract to each later one: (front - later) x 100; positive = hikes
-const STRIP = SR3.slice(1).map(c => [`(${SR3[0].sym}-${c.sym})*100`, `${SR3[0].label} → ${c.label}`]);
+// Base leg: the nearest-dated 3M SOFR contract, serial or quarterly. Far legs: the next 8 quarterlies after it.
+const BASE = sofrQ(1, false)[0];
+const FAR = sofrQ(10).filter(c => c.y * 12 + c.m > BASE.y * 12 + BASE.m).slice(0, 8);
+// bp priced from the base to each later quarterly: (base - later) x 100; positive = hikes
+const STRIP = FAR.map(c => [`(${BASE.sym}-${c.sym})*100`, `${BASE.label} → ${c.label}`]);
 const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['COINBASE:BTCUSD','Bitcoin'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],
   ['TVC:US10Y','US 10Y yield'], sofr6()];
 // [TradingView symbol, label, description, name used in data.json]
