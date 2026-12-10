@@ -41,10 +41,13 @@ td.nd{color:var(--mute);text-align:left;font-size:11px}
 .tag.pre{font-size:9px}
 #tv{padding:0 6px}
 .live{display:block;width:100%;border:0}
+.live[hidden]{display:none}
 .row{display:flex;justify-content:space-between;align-items:center;padding:8px 24px;border-bottom:1px solid var(--line);min-height:52px}
 .row b{display:block;font-weight:500;font-size:15px}.row small{color:var(--mute);font-size:12px}
 .row .v{font-size:15px;font-weight:600;text-align:right}.row .v.up{color:var(--up)}.row .v.dn{color:var(--dn)}.row .v.blank{color:var(--mute);font-weight:400}
 #sess{color:var(--mute);font-weight:400;font-size:13px}
+td.ma{font-size:10px;font-weight:700;letter-spacing:.02em}
+td.ma.up{color:var(--up)}td.ma.dn{color:var(--dn)}
 </style>
 </head>
 <body>
@@ -54,11 +57,11 @@ td.nd{color:var(--mute);text-align:left;font-size:11px}
 <h2>US &amp; Canada stocks <span id="sess" class="stamp"></span></h2>
 <div id="stocks"></div>
 <iframe id="stk" class="live" title="Stocks" hidden></iframe>
-<h2>Day, 1W–YTD % change <span id="upd" class="stamp">Loading…</span></h2>
+<h2>Day, trend and 1W–YTD % <span id="upd" class="stamp">Loading…</span></h2>
 <div class="scroll"><table>
-<thead><tr><th>Name</th><th>Day</th><th>1W</th><th>1M</th><th>6M</th><th>1Y</th><th>YTD</th></tr></thead>
+<thead><tr><th>Name</th><th>Day</th><th>8/21<br>EMA</th><th>20/50<br>SMA</th><th>50/200<br>SMA</th><th>1W</th><th>1M</th><th>6M</th><th>1Y</th><th>YTD</th></tr></thead>
 <tbody id="rows"></tbody></table></div>
-<p class="note"><span class="tag pre" style="display:inline-block">Pre-open</span> US pre-market % vs last close. Day is blank while a market is closed. <sup>L</sup> since listing (ANT listed 19 Nov). Indices, oil, gold and silver are US-listed ETFs, so they only move in US hours (pre-open from 9 am UK) and the FTSE, Euro Stoxx and DAX ones are in dollars. Data: Finnhub, updated every few minutes.</p>
+<p class="note"><span class="tag pre" style="display:inline-block">Pre-open</span> US pre-market % vs last close. Day is blank while a market is closed. Trend columns: ABOVE when the shorter moving average is above the longer one, on daily closes with the latest price as today&#39;s bar (ANT has too little history yet). <sup>L</sup> since listing (ANT listed 19 Nov). Indices, oil, gold and silver are US-listed ETFs, so they only move in US hours (pre-open from 9 am UK) and the FTSE, Euro Stoxx and DAX ones are in dollars. Data: Finnhub, updated every few minutes.</p>
 <script>
 {
 const $ = s => document.querySelector(s);
@@ -70,13 +73,17 @@ const cell = (o, cls = '') => {
   const L = o && o.since_listing ? '<sup>L</sup>' : '';
   return `<td class="${cls} ${v > 0 ? 'up' : v < 0 ? 'dn' : ''}">${esc(s)}${L}</td>`;
 };
+const ma = (r, k) => {
+  const v = r.ma && r.ma[k];
+  return v ? `<td class="ma ${v === 'above' ? 'up' : 'dn'}">${v.toUpperCase()}</td>` : '<td class="ma">–</td>';
+};
 function render(d) {
   let h = '';
   for (const r of d.rows) {
     const nm = `<td class="nm"><b>${esc(r.name)}</b><small>${esc(r.note)}</small></td>`;
-    if (r.state === 'nodata' || r.state === 'error') { h += `<tr>${nm}<td class="day">–</td><td colspan="5" class="nd">${r.state === 'error' ? 'no data this update' : ''}</td></tr>`; continue; }
+    if (r.state === 'nodata' || r.state === 'error') { h += `<tr>${nm}<td class="day">–</td><td colspan="8" class="nd">${r.state === 'error' ? 'no data this update' : ''}</td></tr>`; continue; }
     const tag = r.state === 'pre' ? '<span class="tag pre">Pre-open</span>' : '';
-    h += `<tr>${nm}${cell(r.day, 'day').replace('">', '">' + tag)}${cell(r['1w'])}${cell(r['1m'])}${cell(r['6m'])}${cell(r['1y'])}${cell(r.ytd)}</tr>`;
+    h += `<tr>${nm}${cell(r.day, 'day').replace('">', '">' + tag)}${ma(r, '8_21')}${ma(r, '20_50')}${ma(r, '50_200')}${cell(r['1w'])}${cell(r['1m'])}${cell(r['6m'])}${cell(r['1y'])}${cell(r.ytd)}</tr>`;
   }
   $('#rows').innerHTML = h;
   window._updated = d.updated;
