@@ -70,6 +70,7 @@ async def listen(symbols, seconds):
                         last[t["s"]] = [t["p"], t["t"] // 1000]
     except Exception as e:
         print("websocket:", e)
+        last["_error"] = str(e)[:200]
     return last
 
 
@@ -109,8 +110,11 @@ def main(out):
            if dt.datetime.fromtimestamp(v[1], NY).date().isoformat() == today_ny}
 
     us = [s for s, _, _ in ROWS if s and not is_crypto(s)]
+    ws_info = None
     if session == "pre":
-        for s, (p, t) in asyncio.run(listen(us, WS_SECONDS)).items():
+        got = asyncio.run(listen(us, WS_SECONDS))
+        ws_info = {"symbols": sorted(k for k in got if k != "_error"), "error": got.pop("_error", None)}
+        for s, (p, t) in got.items():
             tn = dt.datetime.fromtimestamp(t, NY)
             if tn.date().isoformat() == today_ny and 240 <= tn.hour * 60 + tn.minute < 570:
                 pre[s] = [p, t]
@@ -165,7 +169,7 @@ def main(out):
     with open("history.json", "w") as f:
         json.dump(hist, f, separators=(",", ":"), sort_keys=True)
     with open(out, "w") as f:
-        json.dump({"updated": int(now), "session": session, "rows": rows, "pre": pre, "errors": errors}, f, indent=1)
+        json.dump({"updated": int(now), "session": session, "rows": rows, "pre": pre, "ws": ws_info, "errors": errors}, f, indent=1)
     print(f"session {session}; wrote {len(rows)} rows, {len(errors)} errors", *errors, sep="\n")
 
 
