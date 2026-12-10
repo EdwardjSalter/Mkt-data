@@ -96,6 +96,17 @@ def catalysts(now, moves, prev_news):
     return sorted(items.values(), key=lambda n: -n["t"])[:NEWS_MAX]
 
 
+def sofr_fixing(prev):
+    """Latest SOFR fixing from the NY Fed's public API; keeps the previous value if the call fails."""
+    try:
+        with urllib.request.urlopen("https://markets.newyorkfed.org/api/rates/secured/sofr/last/1.json", timeout=20) as r:
+            x = json.load(r)["refRates"][0]
+        return {"rate": float(x["percentRate"]), "date": x["effectiveDate"]}
+    except Exception as e:
+        print("sofr:", e)
+        return prev
+
+
 def quote(sym):
     url = "https://finnhub.io/api/v1/quote?" + urllib.parse.urlencode({"symbol": sym, "token": KEY})
     for attempt in range(3):
@@ -294,7 +305,7 @@ def main(out):
     with open("history.json", "w") as f:
         json.dump(hist, f, separators=(",", ":"), sort_keys=True)
     with open(out, "w") as f:
-        json.dump({"updated": int(now), "news": news, "session": session, "rows": rows, "pre": pre, "ws": ws_info, "errors": errors}, f, indent=1)
+        json.dump({"updated": int(now), "news": news, "sofr": sofr_fixing(prev.get("sofr")), "session": session, "rows": rows, "pre": pre, "ws": ws_info, "errors": errors}, f, indent=1)
     print(f"session {session}; wrote {len(rows)} rows, {len(errors)} errors", *errors, sep="\n")
 
 
