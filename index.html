@@ -112,15 +112,15 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) load
 const dark = matchMedia('(prefers-color-scheme: dark)').matches;
 const ROW = 62;
 const tvUrl = sy => 'https://www.tradingview-widget.com/embed-widget/market-overview/?locale=en#' + encodeURIComponent(JSON.stringify({
-  colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: sy.length * ROW + 24,
+  colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: sy.length * ROW + 64,
   isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false,
   tabs: [{title: 'Live', symbols: sy.map(([s, d]) => ({s, d}))}]}));
 const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['COINBASE:BTCUSD','Bitcoin'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver']];
 // [TradingView symbol, label, description, name used in data.json]
 const STK = [['NASDAQ:SMH','SMH','Semiconductor ETF','SMH'],['TSX:MAU','MAU','Montage Gold (Toronto)','MAU.TO'],['NASDAQ:ANT','ANT','Anthropic','ANT'],['NASDAQ:NVDA','NVDA','Nvidia','NVDA']];
 const idx = $('#idx'), stk = $('#stk');
-idx.src = tvUrl(IDX); idx.style.height = (IDX.length * ROW + 24) + 'px';
-stk.style.height = (STK.length * ROW + 24) + 'px';
+idx.src = tvUrl(IDX); idx.style.height = (IDX.length * ROW + 64) + 'px';
+stk.style.height = (STK.length * ROW + 64) + 'px';
 // US and Toronto regular session: 9:30-16:00 New York time, Mon-Fri
 function nyMins() {
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {timeZone: 'America/New_York', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false}).formatToParts(new Date()).map(x => [x.type, x.value]));
