@@ -1,0 +1,27 @@
+id,index,pair,exit,cagr,sharpe,maxdd,trades,hit,inmkt,avg_trade,avg_trade_1621,avg_trade_2226,trades_1621,trades_2226,positive_both_halves
+S&P 500: Buy & hold,S&P 500,,,14.0,0.68,-34.1,1,,100.0,,,,,,
+"S&P 500: 20/50 SMA dip, Hold 5 days",S&P 500,20/50 SMA,Hold 5 days,1.9,-0.05,-15.6,20,65.0,4.0,-0.08,0.23,-0.34,9.0,11.0,no
+"S&P 500: 20/50 SMA dip, Hold 10 days",S&P 500,20/50 SMA,Hold 10 days,2.8,0.07,-20.5,20,60.0,8.0,0.26,0.51,0.05,9.0,11.0,yes
+"S&P 500: 20/50 SMA dip, Hold 20 days",S&P 500,20/50 SMA,Hold 20 days,1.5,-0.04,-20.5,20,55.0,16.0,-0.54,1.06,-1.85,9.0,11.0,no
+"S&P 500: 20/50 SMA dip, Until fast MA crosses back above",S&P 500,20/50 SMA,Until fast MA crosses back above,5.4,0.29,-20.5,20,75.0,19.0,1.46,1.95,1.06,9.0,11.0,yes
+"S&P 500: 20/50 SMA dip, Hold 20 days, 3% stop",S&P 500,20/50 SMA,"Hold 20 days, 3% stop",1.6,-0.11,-12.1,20,50.0,13.0,-0.58,-0.43,-0.7,9.0,11.0,no
+"S&P 500: 20/50 SMA dip, Hold 20 days, 5% stop",S&P 500,20/50 SMA,"Hold 20 days, 5% stop",-0.4,-0.38,-21.6,20,50.0,14.0,-1.47,-0.46,-2.29,9.0,11.0,no
+"S&P 500: 8/21 EMA dip, Hold 5 days",S&P 500,8/21 EMA,Hold 5 days,3.5,0.21,-12.5,29,69.0,6.0,0.32,0.15,0.5,15.0,14.0,yes
+"S&P 500: 8/21 EMA dip, Hold 10 days",S&P 500,8/21 EMA,Hold 10 days,2.0,-0.01,-25.1,29,66.0,11.0,0.09,-0.56,0.78,15.0,14.0,no
+"S&P 500: 8/21 EMA dip, Hold 20 days",S&P 500,8/21 EMA,Hold 20 days,4.9,0.27,-28.7,28,79.0,23.0,1.09,1.54,0.57,15.0,13.0,yes
+"S&P 500: 8/21 EMA dip, Until fast MA crosses back above",S&P 500,8/21 EMA,Until fast MA crosses back above,5.5,0.29,-28.7,29,79.0,17.0,1.07,1.21,0.91,15.0,14.0,yes
+"S&P 500: 8/21 EMA dip, Hold 20 days, 3% stop",S&P 500,8/21 EMA,"Hold 20 days, 3% stop",4.7,0.34,-12.5,28,68.0,19.0,0.59,1.04,0.08,15.0,13.0,yes
+"S&P 500: 8/21 EMA dip, Hold 20 days, 5% stop",S&P 500,8/21 EMA,"Hold 20 days, 5% stop",6.4,0.54,-12.5,28,79.0,21.0,1.22,1.72,0.65,15.0,13.0,yes
+Nasdaq 100: Buy & hold,Nasdaq 100,,,18.7,0.76,-35.1,1,,100.0,,,,,,
+"Nasdaq 100: 20/50 SMA dip, Hold 5 days",Nasdaq 100,20/50 SMA,Hold 5 days,3.7,0.24,-7.4,22,59.0,4.0,0.75,2.23,-0.73,11.0,11.0,no
+"Nasdaq 100: 20/50 SMA dip, Hold 10 days",Nasdaq 100,20/50 SMA,Hold 10 days,6.2,0.51,-11.7,22,73.0,9.0,1.85,3.09,0.62,11.0,11.0,yes
+"Nasdaq 100: 20/50 SMA dip, Hold 20 days",Nasdaq 100,20/50 SMA,Hold 20 days,7.3,0.48,-16.3,22,59.0,17.0,2.24,5.9,-1.43,11.0,11.0,no
+"Nasdaq 100: 20/50 SMA dip, Until fast MA crosses back above",Nasdaq 100,20/50 SMA,Until fast MA crosses back above,11.2,0.71,-18.1,22,77.0,21.0,3.9,5.67,2.13,11.0,11.0,yes
+"Nasdaq 100: 20/50 SMA dip, Hold 20 days, 3% stop",Nasdaq 100,20/50 SMA,"Hold 20 days, 3% stop",5.4,0.38,-17.4,22,45.0,13.0,1.24,5.04,-2.57,11.0,11.0,no
+"Nasdaq 100: 20/50 SMA dip, Hold 20 days, 5% stop",Nasdaq 100,20/50 SMA,"Hold 20 days, 5% stop",6.7,0.49,-16.6,22,59.0,15.0,1.75,5.77,-2.27,11.0,11.0,no
+"Nasdaq 100: 8/21 EMA dip, Hold 5 days",Nasdaq 100,8/21 EMA,Hold 5 days,3.3,0.15,-11.3,32,50.0,6.0,0.02,0.61,-0.73,18.0,14.0,no
+"Nasdaq 100: 8/21 EMA dip, Hold 10 days",Nasdaq 100,8/21 EMA,Hold 10 days,2.3,0.03,-30.6,32,59.0,13.0,0.03,-0.05,0.13,18.0,14.0,no
+"Nasdaq 100: 8/21 EMA dip, Hold 20 days",Nasdaq 100,8/21 EMA,Hold 20 days,7.6,0.44,-22.4,31,77.0,24.0,1.63,2.15,0.92,18.0,13.0,yes
+"Nasdaq 100: 8/21 EMA dip, Until fast MA crosses back above",Nasdaq 100,8/21 EMA,Until fast MA crosses back above,6.5,0.33,-22.4,32,78.0,18.0,1.25,1.66,0.71,18.0,14.0,yes
+"Nasdaq 100: 8/21 EMA dip, Hold 20 days, 3% stop",Nasdaq 100,8/21 EMA,"Hold 20 days, 3% stop",6.0,0.43,-11.3,32,62.0,19.0,1.12,1.39,0.77,18.0,14.0,yes
+"Nasdaq 100: 8/21 EMA dip, Hold 20 days, 5% stop",Nasdaq 100,8/21 EMA,"Hold 20 days, 5% stop",7.2,0.53,-13.2,31,71.0,21.0,1.26,1.91,0.37,18.0,13.0,yes
