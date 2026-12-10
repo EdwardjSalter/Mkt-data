@@ -1,5 +1,5 @@
 {
- "updated": 1796908735,
+ "updated": 1796908947,
  "session": "pre",
  "rows": [
   {
@@ -8,6 +8,11 @@
    "state": "closed",
    "price": 653.69,
    "day": null,
+   "ma": {
+    "8_21": "below",
+    "20_50": "below",
+    "50_200": "above"
+   },
    "1w": {
     "pct": -1.89,
     "since_listing": false
@@ -35,6 +40,11 @@
    "state": "closed",
    "price": 724.75,
    "day": null,
+   "ma": {
+    "8_21": "below",
+    "20_50": "below",
+    "50_200": "above"
+   },
    "1w": {
     "pct": -1.91,
     "since_listing": false
@@ -62,6 +72,11 @@
    "state": "closed",
    "price": 48.04,
    "day": null,
+   "ma": {
+    "8_21": "above",
+    "20_50": "below",
+    "50_200": "above"
+   },
    "1w": {
     "pct": 1.16,
     "since_listing": false
@@ -87,26 +102,31 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48552.29,
-   "day": -2.14,
+   "price": 48479.82,
+   "day": -2.44,
+   "ma": {
+    "8_21": "below",
+    "20_50": "below",
+    "50_200": "below"
+   },
    "1w": {
-    "pct": -7.98,
+    "pct": -8.11,
     "since_listing": false
    },
    "1m": {
-    "pct": -34.14,
+    "pct": -34.24,
     "since_listing": false
    },
    "6m": {
-    "pct": -23.61,
+    "pct": -23.73,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.24,
+    "pct": -47.32,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.52,
+    "pct": -44.6,
     "since_listing": false
    }
   },
@@ -116,6 +136,11 @@
    "state": "closed",
    "price": 64.52,
    "day": null,
+   "ma": {
+    "8_21": "below",
+    "20_50": "below",
+    "50_200": "below"
+   },
    "1w": {
     "pct": 0.61,
     "since_listing": false
@@ -143,6 +168,11 @@
    "state": "closed",
    "price": 41.02,
    "day": null,
+   "ma": {
+    "8_21": "below",
+    "20_50": "below",
+    "50_200": "below"
+   },
    "1w": {
     "pct": 1.18,
     "since_listing": false
@@ -170,6 +200,11 @@
    "state": "closed",
    "price": 137.22,
    "day": null,
+   "ma": {
+    "8_21": "below",
+    "20_50": "below",
+    "50_200": "above"
+   },
    "1w": {
     "pct": -5.66,
     "since_listing": false
@@ -197,6 +232,11 @@
    "state": "closed",
    "price": 352.71,
    "day": null,
+   "ma": {
+    "8_21": "below",
+    "20_50": "below",
+    "50_200": "below"
+   },
    "1w": {
     "pct": 5.16,
     "since_listing": false
@@ -224,6 +264,11 @@
    "state": "closed",
    "price": 42.51,
    "day": null,
+   "ma": {
+    "8_21": "below",
+    "20_50": "below",
+    "50_200": "below"
+   },
    "1w": {
     "pct": 5.61,
     "since_listing": false
@@ -251,6 +296,11 @@
    "state": "closed",
    "price": 435.76,
    "day": null,
+   "ma": {
+    "8_21": "below",
+    "20_50": "below",
+    "50_200": "below"
+   },
    "1w": {
     "pct": -4.32,
     "since_listing": false
@@ -283,6 +333,11 @@
    "state": "closed",
    "price": 118.47,
    "day": null,
+   "ma": {
+    "8_21": null,
+    "20_50": null,
+    "50_200": null
+   },
    "1w": {
     "pct": 5.98,
     "since_listing": false
@@ -310,6 +365,11 @@
    "state": "pre",
    "price": 133.22,
    "day": 0.3,
+   "ma": {
+    "8_21": "below",
+    "20_50": "below",
+    "50_200": "below"
+   },
    "1w": {
     "pct": -12.19,
     "since_listing": false
@@ -339,9 +399,7 @@
   ]
  },
  "ws": {
-  "symbols": [
-   "NVDA"
-  ],
+  "symbols": [],
   "error": null
  },
  "errors": []
