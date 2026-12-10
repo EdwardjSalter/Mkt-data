@@ -48,6 +48,8 @@ MACRO = re.compile(r"\b(" + "|".join([
     r"unemployment rate", r"Fed", r"FOMC", r"Powell", r"rate (?:cut|hike|decision)s?", r"interest rates?",
     r"ECB", r"Lagarde", r"Bank of England", r"BoE", r"Bank of Japan", r"BoJ", r"tariffs?", r"OPEC\+?",
     r"oil (?:supply|output|production)", r"GDP", r"recession", r"Treasury yields?", r"bond yields?",
+    r"Warsh", r"trade (?:truce|deal|war|talks)", r"(?:government )?shutdown", r"crude", r"stock (?:build|draw)",
+    r"^oil",
 ]) + r")\b", re.I)
 EARNERS = re.compile(r"\b(Nvidia|Apple|Microsoft|Amazon|Alphabet|Google|Meta|Tesla|Broadcom|TSMC|Anthropic|AMD|Netflix)\b", re.I)
 EARN = re.compile(r"\b(earnings|results|revenue|guidance|forecast)\b", re.I)
@@ -84,13 +86,25 @@ def catalysts(now, moves, prev_news):
             continue
         try:
             got = api("company-news", symbol=sym, **{"from": (day - dt.timedelta(days=1)).isoformat(), "to": day.isoformat()})
-            got = [n for n in got if n.get("datetime", 0) >= cutoff and n.get("headline")]
+            named = re.compile(rf"\b({re.escape(name)}|{re.escape(sym)})\b", re.I)
+            got = [n for n in got if n.get("datetime", 0) >= cutoff and named.search(n.get("headline") or "")]
             for n in sorted(got, key=lambda n: -n["datetime"])[:2]:
                 items[n["url"]] = {"t": n["datetime"], "source": n.get("source", ""), "headline": n["headline"], "url": n["url"],
                                    "tag": f"{sym} {mv:+.1f}%"}
         except Exception as e:
             print(f"company-news {sym}:", e)
     return sorted(items.values(), key=lambda n: -n["t"])[:NEWS_MAX]
+
+
+def sofr_fixing(prev):
+    """Latest SOFR fixing from the NY Fed's public API; keeps the previous value if the call fails."""
+    try:
+        with urllib.request.urlopen("https://markets.newyorkfed.org/api/rates/secured/sofr/last/1.json", timeout=20) as r:
+            x = json.load(r)["refRates"][0]
+        return {"rate": float(x["percentRate"]), "date": x["effectiveDate"]}
+    except Exception as e:
+        print("sofr:", e)
+        return prev
 
 
 def quote(sym):
@@ -291,7 +305,7 @@ def main(out):
     with open("history.json", "w") as f:
         json.dump(hist, f, separators=(",", ":"), sort_keys=True)
     with open(out, "w") as f:
-        json.dump({"updated": int(now), "news": news, "session": session, "rows": rows, "pre": pre, "ws": ws_info, "errors": errors}, f, indent=1)
+        json.dump({"updated": int(now), "news": news, "sofr": sofr_fixing(prev.get("sofr")), "session": session, "rows": rows, "pre": pre, "ws": ws_info, "errors": errors}, f, indent=1)
     print(f"session {session}; wrote {len(rows)} rows, {len(errors)} errors", *errors, sep="\n")
 
 
