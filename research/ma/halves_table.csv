@@ -1,0 +1,21 @@
+idx,strat,half,CAGR,Sharpe,MaxDD,InMkt
+S&P,Buy & hold,2016-21,18.2,0.92,-34.1,100
+S&P,Buy & hold,2022-26,9.7,0.39,-24.6,100
+S&P,8/21 EMA long/flat,2016-21,11.2,0.93,-18.4,76
+S&P,8/21 EMA long/flat,2022-26,10.0,0.58,-12.1,63
+S&P,50/200 SMA long/flat,2016-21,12.1,0.69,-34.1,89
+S&P,50/200 SMA long/flat,2022-26,7.3,0.31,-17.6,76
+S&P,All aligned long/flat,2016-21,6.4,0.65,-10.4,61
+S&P,All aligned long/flat,2022-26,6.5,0.35,-8.7,42
+S&P,"20/50 dip, exit on cross",2016-21,4.4,0.31,-20.5,17
+S&P,"20/50 dip, exit on cross",2022-26,6.4,0.27,-13.7,21
+Nasdaq,Buy & hold,2016-21,27.0,1.14,-28.6,100
+Nasdaq,Buy & hold,2022-26,10.5,0.37,-34.8,100
+Nasdaq,8/21 EMA long/flat,2016-21,18.5,1.24,-13.5,75
+Nasdaq,8/21 EMA long/flat,2022-26,11.1,0.53,-19.6,61
+Nasdaq,50/200 SMA long/flat,2016-21,23.1,1.04,-28.6,92
+Nasdaq,50/200 SMA long/flat,2022-26,5.7,0.18,-24.3,73
+Nasdaq,All aligned long/flat,2016-21,8.4,0.64,-17.9,60
+Nasdaq,All aligned long/flat,2022-26,9.4,0.53,-13.0,40
+Nasdaq,"20/50 dip, exit on cross",2016-21,13.4,1.07,-18.1,18
+Nasdaq,"20/50 dip, exit on cross",2022-26,9.0,0.4,-15.7,25
