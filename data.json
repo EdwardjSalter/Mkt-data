@@ -1,5 +1,5 @@
 {
- "updated": 1796997267,
+ "updated": 1796997513,
  "news": [
   {
    "t": 1796992796,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 633.7,
-   "day": 0.17,
+   "price": 633.95,
+   "day": 0.21,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -5.72,
+    "pct": -5.68,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.09,
+    "pct": -6.05,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.63,
+    "pct": -11.6,
     "since_listing": false
    },
    "1y": {
-    "pct": 0.97,
+    "pct": 1.01,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.16,
+    "pct": 3.2,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46600.24,
-   "day": -3.02,
+   "price": 46602.26,
+   "day": -3.3,
    "ma": {
     "3_8": {
      "side": "below",
@@ -342,7 +342,7 @@
     "since_listing": false
    },
    "1m": {
-    "pct": -37.0,
+    "pct": -36.99,
     "since_listing": false
    },
    "6m": {
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 125.95,
-   "day": 0.3,
+   "price": 125.98,
+   "day": 0.33,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,35 +625,35 @@
     }
    },
    "1w": {
-    "pct": -16.35,
+    "pct": -16.33,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.42,
+    "pct": -25.41,
     "since_listing": false
    },
    "6m": {
-    "pct": -38.52,
+    "pct": -38.51,
     "since_listing": false
    },
    "1y": {
-    "pct": -31.47,
+    "pct": -31.45,
     "since_listing": false
    },
    "ytd": {
-    "pct": -32.47,
+    "pct": -32.45,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   125.95,
-   1796997318
+   125.98,
+   1796997529
   ],
   "QQQ": [
-   633.7,
-   1796997321
+   633.95,
+   1796997549
   ],
   "GLD": [
    341.12,
@@ -682,11 +682,8 @@
  },
  "ws": {
   "symbols": [
-   "ANT",
    "NVDA",
-   "QQQ",
-   "SLV",
-   "SPY"
+   "QQQ"
   ],
   "error": null
  },
