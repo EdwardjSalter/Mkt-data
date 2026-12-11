@@ -1,6 +1,13 @@
 {
- "updated": 1796962446,
+ "updated": 1796962632,
  "news": [
+  {
+   "t": 1796960411,
+   "source": "Yahoo",
+   "headline": "Tech\u2019s Forward Earnings Estimates Topped 90% Growth, \u201cWhich We Have Just Never Seen Before,\u201d Says Schwab\u2019s Gordon. Can Nvidia Deliver?",
+   "url": "https://finnhub.io/api/news?id=e4a174f1d5649aa4dc875577d88086f739807835c0f0d34cee100c6254a1a3ab",
+   "tag": "NVDA -5.5%"
+  },
   {
    "t": 1796955557,
    "source": "Reuters",
@@ -14,6 +21,13 @@
    "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
    "tag": "Macro"
+  },
+  {
+   "t": 1796954830,
+   "source": "Yahoo",
+   "headline": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
+   "url": "https://finnhub.io/api/news?id=87579aa9a82e896ae747943f026cf9f5587c5b572ed571094fa3622f2a19eac9",
+   "tag": "NVDA -5.5%"
   },
   {
    "t": 1796953138,
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
    "url": "https://finnhub.io/api/news?id=9ba4e11153d6c1d24e6caa721aca9f49820476974359580053a39c0618fdebb0",
-   "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796944801,
-   "source": "Yahoo",
-   "headline": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street.",
-   "url": "https://finnhub.io/api/news?id=5b64d7af70f88c8fa1f13554fba35420bb706440ed8c957813d1b51fc6b0e426",
-   "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796939153,
-   "source": "Yahoo",
-   "headline": "Update: Nvidia Sell-Off Drag Dow in Worst Index Day Since Early November",
-   "url": "https://finnhub.io/api/news?id=1c7e24fea5ed32e5e3d723f16f0f2cebcdcf0329fec66675106cd0a47bcc6b99",
    "tag": "NVDA -5.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46968,
-   "day": -3.83,
+   "price": 46948.3,
+   "day": -3.99,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.55,
+    "pct": 3.51,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.5,
+    "pct": -36.53,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.08,
+    "pct": -26.12,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.23,
+    "pct": -49.25,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.33,
+    "pct": -46.35,
     "since_listing": false
    }
   },
