@@ -1,10 +1,10 @@
 {
- "updated": 1796979452,
+ "updated": 1796979638,
  "news": [
   {
-   "t": 1796975486,
+   "t": 1796978598,
    "source": "Reuters",
-   "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+   "headline": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
    "tag": "Macro"
   },
@@ -14,6 +14,13 @@
    "headline": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
    "url": "https://finnhub.io/api/news?id=0f2e0af1c0c01d7ac2ce2e2a0a8eb95c2e3a94d11b3b292f5c3584e828a5b0c0",
    "tag": "NVDA -5.5%"
+  },
+  {
+   "t": 1796971138,
+   "source": "Reuters",
+   "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+   "tag": "Macro"
   },
   {
    "t": 1796970422,
@@ -28,13 +35,6 @@
    "headline": "Tech\u2019s Forward Earnings Estimates Topped 90% Growth, \u201cWhich We Have Just Never Seen Before,\u201d Says Schwab\u2019s Gordon. Can Nvidia Deliver?",
    "url": "https://finnhub.io/api/news?id=e4a174f1d5649aa4dc875577d88086f739807835c0f0d34cee100c6254a1a3ab",
    "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796955185,
-   "source": "Reuters",
-   "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1796954830,
@@ -62,54 +62,54 @@
   "rate": 3.91,
   "date": "2026-12-09"
  },
- "session": "closed",
+ "session": "pre",
  "rows": [
   {
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
-   "state": "closed",
-   "price": 632.6,
-   "day": null,
+   "state": "pre",
+   "price": 625.14,
+   "day": -1.18,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 3,
+     "days": 4,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 38,
+     "days": 39,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 26,
+     "days": 27,
      "more": false
     },
     "50_200": {
      "side": "above",
-     "days": 60,
+     "days": 61,
      "more": true
     }
    },
    "1w": {
-    "pct": -5.89,
+    "pct": -7.0,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.25,
+    "pct": -7.35,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.79,
+    "pct": -12.83,
     "since_listing": false
    },
    "1y": {
-    "pct": 0.8,
+    "pct": -0.39,
     "since_listing": false
    },
    "ytd": {
-    "pct": 2.98,
+    "pct": 1.76,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46512.26,
-   "day": -2.29,
+   "price": 46445.8,
+   "day": -2.55,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 2.54,
+    "pct": 2.4,
     "since_listing": false
    },
    "1m": {
-    "pct": -37.12,
+    "pct": -37.2,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.8,
+    "pct": -26.91,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.72,
+    "pct": -49.79,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.85,
+    "pct": -46.92,
     "since_listing": false
    }
   },
@@ -599,54 +599,69 @@
   {
    "name": "NVDA",
    "note": "Nvidia",
-   "state": "closed",
-   "price": 125.57,
-   "day": null,
+   "state": "pre",
+   "price": 123.38,
+   "day": -1.74,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 6,
+     "days": 7,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 39,
+     "days": 40,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 28,
+     "days": 29,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 9,
+     "days": 10,
      "more": false
     }
    },
    "1w": {
-    "pct": -16.6,
+    "pct": -18.06,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.65,
+    "pct": -26.95,
     "since_listing": false
    },
    "6m": {
-    "pct": -38.71,
+    "pct": -39.78,
     "since_listing": false
    },
    "1y": {
-    "pct": -31.67,
+    "pct": -32.87,
     "since_listing": false
    },
    "ytd": {
-    "pct": -32.67,
+    "pct": -33.84,
     "since_listing": false
    }
   }
  ],
- "pre": {},
- "ws": null,
+ "pre": {
+  "NVDA": [
+   123.38,
+   1796979681
+  ],
+  "QQQ": [
+   625.14,
+   1796979685
+  ]
+ },
+ "ws": {
+  "symbols": [
+   "NVDA",
+   "QQQ"
+  ],
+  "error": null
+ },
  "errors": []
 }
