@@ -1,93 +1,76 @@
 {
- "updated": "2026-12-11T09:28:03+00:00",
+ "updated": "2026-12-11T09:43:03+00:00",
  "trade_date": "11 Dec 2026",
- "sofr": {
-  "rate": 3.91,
+ "base": {
+  "rate": 4.1366,
+  "effr": 3.89,
   "date": "2026-12-09"
  },
  "path": [
   {
-   "q": "Dec 26\u2013Mar 27",
-   "code": "Z6",
-   "start": "2026-12-16",
-   "price": 95.71,
-   "rate": 4.29,
-   "bp": 38.0,
-   "traded": true
+   "q": "27 Jan 27",
+   "date": "2027-01-27",
+   "rate": 4.315,
+   "bp": 17.8
   },
   {
-   "q": "Mar\u2013Jun 27",
-   "code": "H7",
-   "start": "2027-03-17",
-   "price": 95.445,
+   "q": "17 Mar 27",
+   "date": "2027-03-17",
+   "rate": 4.4589,
+   "bp": 32.2
+  },
+  {
+   "q": "28 Apr 27",
+   "date": "2027-04-28",
+   "rate": 4.545,
+   "bp": 40.8
+  },
+  {
+   "q": "9 Jun 27",
+   "date": "2027-06-09",
+   "rate": 4.6307,
+   "bp": 49.4
+  },
+  {
+   "q": "28 Jul 27",
+   "date": "2027-07-28",
+   "rate": 4.645,
+   "bp": 50.8
+  },
+  {
+   "q": "15 Sep 27",
+   "date": "2027-09-15",
+   "rate": 4.64,
+   "bp": 50.3
+  },
+  {
+   "q": "17 Nov 27",
+   "date": "2027-11-17",
    "rate": 4.555,
-   "bp": 64.5,
-   "traded": true
-  },
-  {
-   "q": "Jun\u2013Sep 27",
-   "code": "M7",
-   "start": "2027-06-16",
-   "price": 95.305,
-   "rate": 4.695,
-   "bp": 78.5,
-   "traded": true
-  },
-  {
-   "q": "Sep\u2013Dec 27",
-   "code": "U7",
-   "start": "2027-09-15",
-   "price": 95.315,
-   "rate": 4.685,
-   "bp": 77.5,
-   "traded": true
-  },
-  {
-   "q": "Dec 27\u2013Mar 28",
-   "code": "Z7",
-   "start": "2027-12-15",
-   "price": 95.405,
-   "rate": 4.595,
-   "bp": 68.5,
-   "traded": true
-  },
-  {
-   "q": "Mar\u2013Jun 28",
-   "code": "H8",
-   "start": "2028-03-15",
-   "price": 95.525,
-   "rate": 4.475,
-   "bp": 56.5,
-   "traded": true
-  },
-  {
-   "q": "Jun\u2013Sep 28",
-   "code": "M8",
-   "start": "2028-06-21",
-   "price": 95.62,
-   "rate": 4.38,
-   "bp": 47.0,
-   "traded": true
-  },
-  {
-   "q": "Sep\u2013Dec 28",
-   "code": "U8",
-   "start": "2028-09-20",
-   "price": 95.67,
-   "rate": 4.33,
-   "bp": 42.0,
-   "traded": true
+   "bp": 41.8
   }
  ],
+ "sixth": {
+  "code": "Z7",
+  "month": "Dec 27",
+  "q": "Dec 27\u2013Mar 28",
+  "price": 95.415,
+  "prior": 95.335,
+  "rate": 4.585,
+  "chg": 0.08,
+  "traded": true
+ },
  "peak": {
-  "bp": 78.5,
-  "q": "Jun\u2013Sep 27"
+  "bp": 50.8,
+  "q": "28 Jul 27",
+  "rate": 4.645
  },
  "hist": [
   {
    "d": "2026-12-11",
-   "peak": 78.5,
-   "q": "Jun\u2013Sep 27"
+   "peak": 50.8,
+   "q": "28 Jul 27",
+   "m": "ff"
   }
  ]
 }
