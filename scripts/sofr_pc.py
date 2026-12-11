@@ -9,7 +9,7 @@ implied rate = 100 - price; priced move = implied rate - SOFR fixing, in bp. The
 quarter with the biggest move either way. A daily record of the peak gives the 1d / 1W / 1M changes.
 
 Needs only Python's standard library. The GitHub token (fine-grained, Contents read/write on
-EdwardjSalter/mkt-data only) is read from the MKT_GH_TOKEN environment variable.
+EdwardjSalter/Mkt-data only) is read from the MKT_GH_TOKEN environment variable.
     python sofr_pc.py          fetch and upload
     python sofr_pc.py --dry    fetch and print, upload nothing
 """
@@ -21,7 +21,7 @@ import sys
 import urllib.error
 import urllib.request
 
-REPO = "EdwardjSalter/mkt-data"
+REPO = "EdwardjSalter/Mkt-data"
 PATH = "fed.json"
 CME = "https://www.cmegroup.com/CmeWS/mvc/quotes/v2/8462?isProtected"
 NYFED = "https://markets.newyorkfed.org/api/rates/secured/sofr/last/1.json"
