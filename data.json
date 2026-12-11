@@ -1,6 +1,13 @@
 {
- "updated": 1796961514,
+ "updated": 1796961700,
  "news": [
+  {
+   "t": 1796955557,
+   "source": "Reuters",
+   "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1796955185,
    "source": "Reuters",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Update: Nvidia Sell-Off Drag Dow in Worst Index Day Since Early November",
    "url": "https://finnhub.io/api/news?id=1c7e24fea5ed32e5e3d723f16f0f2cebcdcf0329fec66675106cd0a47bcc6b99",
-   "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796939141,
-   "source": "Yahoo",
-   "headline": "Stock Market Today: Dow Tanks 1,500 Points On Inflation, AI Woes; Nvidia, Caterpillar Drop",
-   "url": "https://finnhub.io/api/news?id=48c4fb188a6739d28abe7210296dceb4c136117ae3e3c1e7684dd3e20ee8793b",
    "tag": "NVDA -5.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46648.93,
-   "day": -4.64,
+   "price": 46626.74,
+   "day": -4.55,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 2.85,
+    "pct": 2.8,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.93,
+    "pct": -36.96,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.59,
+    "pct": -26.62,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.57,
+    "pct": -49.6,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.69,
+    "pct": -46.72,
     "since_listing": false
    }
   },
