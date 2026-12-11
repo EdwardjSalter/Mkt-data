@@ -1,5 +1,5 @@
 {
- "updated": 1796998748,
+ "updated": 1796998995,
  "news": [
   {
    "t": 1796992796,
@@ -68,7 +68,7 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 634.5,
+   "price": 634.49,
    "day": 0.3,
    "ma": {
     "3_8": {
@@ -109,7 +109,7 @@
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.29,
+    "pct": 3.28,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46640.89,
-   "day": -3.54,
+   "price": 46677.08,
+   "day": -3.42,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 2.83,
+    "pct": 2.91,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.94,
+    "pct": -36.89,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.6,
+    "pct": -26.54,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.58,
+    "pct": -49.54,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.7,
+    "pct": -46.66,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 118.38,
-   "day": 1.88,
+   "price": 118.25,
+   "day": 1.76,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -2.2,
+    "pct": -2.31,
     "since_listing": false
    },
    "1m": {
-    "pct": 21.83,
+    "pct": 21.69,
     "since_listing": true
    },
    "6m": {
-    "pct": 21.83,
+    "pct": 21.69,
     "since_listing": true
    },
    "1y": {
-    "pct": 21.83,
+    "pct": 21.69,
     "since_listing": true
    },
    "ytd": {
-    "pct": 21.83,
+    "pct": 21.69,
     "since_listing": true
    }
   },
@@ -652,16 +652,16 @@
    1796998802
   ],
   "QQQ": [
-   634.5,
-   1796998789
+   634.49,
+   1796999025
   ],
   "GLD": [
    340.9,
    1796998532
   ],
   "ANT": [
-   118.38,
-   1796998808
+   118.25,
+   1796999054
   ],
   "SMH": [
    416.46,
@@ -683,7 +683,6 @@
  "ws": {
   "symbols": [
    "ANT",
-   "NVDA",
    "QQQ"
   ],
   "error": null
