@@ -61,15 +61,27 @@ td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 .nw .tg{font-size:9px;font-weight:700;border-radius:3px;padding:0 4px;margin-right:4px;background:var(--line);color:var(--mute);white-space:nowrap}
 .nw .tg.mv{background:var(--preb);color:var(--pre)}
 #news .empty{color:var(--mute);font-size:12px;padding:4px 0}
+.fed{padding:0 12px}
+.fed svg{display:block;width:100%;height:auto;overflow:visible}
+.fed svg text{fill:var(--mute);font-size:10px;font-variant-numeric:tabular-nums}
+.fed svg .val{fill:var(--ink);font-size:10px;font-weight:600}
+.fed svg .zero{stroke:var(--sep);stroke-dasharray:3 3}
+.fed svg .ln{fill:none;stroke:#2f6fd6;stroke-width:2}
+.fed svg circle{fill:var(--bg);stroke:#2f6fd6;stroke-width:2}
+.fed svg circle.pk{fill:#2f6fd6}
+.fedfoot{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;flex-wrap:wrap;margin-top:6px}
+.fedpk{font-size:15px;font-weight:600}.fedpk small{display:block;color:var(--mute);font-size:11px;font-weight:400}
+.fedchg{width:auto}.fedchg th,.fedchg td{padding:2px 8px;position:static;text-align:right}
+#fed .empty{color:var(--mute);font-size:12px;padding:4px 0}
 </style>
 </head>
 <body>
 <header><h1>Markets</h1><div id="clock"></div></header>
 <h2>Live markets <span class="stamp"><span class="dot"></span>streaming, ticks as prices trade</span></h2>
 <div class="livewrap"><iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe><div class="sep" style="top:300px"></div><div class="sep" style="top:540px"></div></div>
-<h2>Fed path priced <span class="stamp">bp vs today&#39;s SOFR; + = hikes, − = cuts</span></h2>
-<iframe id="strip" class="live" title="SOFR strip spreads"></iframe>
-<p class="note" id="sofrnote">Waiting for the SOFR fixing…</p>
+<h2>Fed path priced <span id="fedupd" class="stamp"></span></h2>
+<div id="fed" class="fed"><div class="empty">Loading…</div></div>
+<p id="fednote" class="note"></p>
 <h2>S&amp;P 500 today <span class="stamp">15-minute candles, live</span></h2>
 <div id="spx" class="tradingview-widget-container" style="height:420px;padding:0 6px"><div class="tradingview-widget-container__widget" style="height:100%"></div></div>
 <h2>Catalysts <span class="stamp">market-moving headlines, last 24h</span></h2>
@@ -130,7 +142,6 @@ function render(d) {
   }).join('') : '<div class="empty">Nothing market-moving in the last 24 hours.</div>';
   window._updated = d.updated;
   window._data = d;
-  if (typeof setStrip === 'function') setStrip(d.sofr);
   if (typeof stocks === 'function') stocks();
   stamp();
 }
@@ -152,6 +163,57 @@ setInterval(load, 60000);
 setInterval(stamp, 15000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
 
+// Fed path: fed.json is written by a job on Ed's PC from CME's 3M SOFR futures (10-min delayed).
+const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(0);
+function fedChart(p, pk) {
+  const W = 360, H = 170, L = 30, R = 8, T = 18, B = 30;
+  const vs = p.map(r => r.bp).concat(0);
+  let lo = Math.min(...vs), hi = Math.max(...vs);
+  const pad = Math.max(10, (hi - lo) * 0.15); lo -= pad; hi += pad;
+  const step = [10, 25, 50, 100].find(s => (hi - lo) / s <= 5) || 100;
+  const IN = 22, x = i => L + IN + (p.length < 2 ? 0 : i * (W - L - R - 2 * IN) / (p.length - 1));
+  const y = v => T + (hi - v) * (H - T - B) / (hi - lo);
+  let g = '';
+  for (let v = Math.ceil(lo / step) * step; v <= hi; v += step)
+    g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"${v === 0 ? ' class="zero"' : ''}/><text x="${L - 4}" y="${y(v) + 3}" text-anchor="end">${sgn(v)}</text>`;
+  const d = p.map((r, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(r.bp).toFixed(1)}`).join('');
+  const dots = p.map((r, i) => `<circle cx="${x(i)}" cy="${y(r.bp)}" r="3.5"${r.q === pk.q ? ' class="pk"' : ''}><title>${esc(r.q)}: ${sgn(r.bp)}bp (${r.rate.toFixed(2)}%)</title></circle>` +
+    `<text class="val" x="${x(i)}" y="${y(r.bp) + (r.bp >= 0 ? -8 : 15)}" text-anchor="middle">${sgn(r.bp)}</text>`).join('');
+  const xl = p.map((r, i) => { const m = r.q.match(/^(\w+).*–(\w+) (\d+)$/) || ['', r.q, '', ''];
+    return `<text x="${x(i)}" y="${H - B + 14}" text-anchor="middle" style="font-size:9px">${esc(m[1])}–${esc(m[2])}</text><text x="${x(i)}" y="${H - B + 25}" text-anchor="middle" style="font-size:9px">${esc(m[3])}</text>`; }).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Priced move in each coming quarter versus today's SOFR, bp">${g}<path class="ln" d="${d}"/>${dots}${xl}</svg>`;
+}
+function fedChange(hist, days) {
+  const now = hist[hist.length - 1], cut = new Date(now.d + 'T12:00:00Z');
+  cut.setUTCDate(cut.getUTCDate() - days);
+  const iso = cut.toISOString().slice(0, 10);
+  const prev = [...hist].reverse().find(h => days === 1 ? h.d < now.d : h.d <= iso);
+  return prev ? now.peak - prev.peak : null;
+}
+function renderFed(f) {
+  const p = f.path || [];
+  if (p.length < 2) { $('#fed').innerHTML = '<div class="empty">No SOFR futures prices yet.</div>'; return; }
+  const pk = f.peak, hist = f.hist || [];
+  const chg = [['1d', 1], ['1W', 7], ['1M', 30]].map(([k, n]) => [k, hist.length ? fedChange(hist, n) : null]);
+  const word = pk.bp >= 0 ? 'hike' : 'cut';
+  $('#fed').innerHTML = fedChart(p, pk) + `<div class="fedfoot"><div class="fedpk">Peak ${word} = ${Math.abs(pk.bp).toFixed(0)}bp<small>${esc(pk.q)}, at ${(f.sofr.rate + pk.bp / 100).toFixed(2)}%</small></div>` +
+    `<table class="fedchg"><thead><tr>${chg.map(c => `<th>${c[0]}</th>`).join('')}</tr></thead><tbody><tr>${chg.map(c =>
+      `<td>${c[1] == null ? '–' : sgn(c[1])}</td>`).join('')}</tr></tbody></table></div>`;
+  const sd = new Date(f.sofr.date + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', timeZone: 'UTC'});
+  $('#fednote').textContent = `Each point: the rate priced by that quarter's 3M SOFR future (100 − price) minus today's SOFR fixing of ${f.sofr.rate.toFixed(2)}% (${sd}, NY Fed), in bp. Quarterly contracts only. Peak = the biggest move either way; the changes are in bp of that peak. Source: CME, 10-minute delayed, read from Ed's PC while it is on.`;
+  const age = (Date.now() - new Date(f.updated)) / 60000;
+  const t = new Date(f.updated).toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'});
+  $('#fedupd').textContent = `bp vs today's SOFR · updated ${t}` + (age > 90 ? ` (${new Date(f.updated).toLocaleDateString('en-GB', {day: 'numeric', month: 'short'})})` : '');
+  $('#fedupd').classList.toggle('stale', age > 90);
+}
+async function loadFed() {
+  try { const r = await fetch('fed.json?t=' + Date.now(), {cache: 'no-store'}); if (r.ok) renderFed(await r.json()); else $('#fed').innerHTML = '<div class="empty">Waiting for the first update from the PC job.</div>'; }
+  catch (e) { $('#fed').innerHTML = '<div class="empty">Could not load the Fed path.</div>'; }
+}
+loadFed();
+setInterval(loadFed, 120000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) loadFed(); });
+
 // Live lists: TradingView market-overview widget pages
 const dark = matchMedia('(prefers-color-scheme: dark)').matches;
 const ROW = 62;
@@ -159,45 +221,13 @@ const tvUrl = sy => 'https://www.tradingview-widget.com/embed-widget/market-over
   colorTheme: dark ? 'dark' : 'light', dateRange: '1D', showChart: false, locale: 'en', width: '100%', height: sy.length * ROW + 64,
   isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false,
   tabs: [{title: 'Live', symbols: sy.map(([s, d]) => ({s, d}))}]}));
-// 3M SOFR futures still trading. A contract for month m covers the 3 months from the 3rd Wednesday
-// of m and trades until the 3rd Wednesday of m+3. Quarterlies are Mar/Jun/Sep/Dec; CME also lists
-// a few nearby serial months.
-function sofrQ(n, quarterlyOnly = true) {
-  const thirdWed = (y, m) => { const d = new Date(Date.UTC(y, m, 1)); const off = (3 - d.getUTCDay() + 7) % 7; return new Date(Date.UTC(y, m, 1 + off + 14)); };
-  const now = new Date(), out = [];
-  for (let y = now.getUTCFullYear() - 1; out.length < n; y++) for (let m = 0; m < 12; m++) {
-    if (quarterlyOnly && m % 3 !== 2) continue;
-    if (out.length < n && thirdWed(y, m + 3) > now) out.push({
-      sym: `CME:SR3${'FGHJKMNQUVXZ'[m]}${y}`, y, m,
-      label: `${new Date(Date.UTC(y, m, 1)).toLocaleString('en-US', {month: 'short', timeZone: 'UTC'})} ${String(y).slice(2)}`});
-  }
-  return out;
-}
-const SR3 = sofrQ(9);
-function sofr6() { return [SR3[5].sym, `3M SOFR ${SR3[5].label}`]; }
-// Fed path: each quarterly's implied rate (100 - price) minus today's SOFR fixing, in bp.
-// Only contracts whose reference quarter hasn't started yet; labelled by the quarter they cover.
-const FAR = sofrQ(10).filter(c => new Date(Date.UTC(c.y, c.m, 22)) > new Date()).slice(0, 8);
-const qLabel = c => {
-  const mon = m => new Date(Date.UTC(2000, m % 12, 1)).toLocaleString('en-US', {month: 'short', timeZone: 'UTC'});
-  const y2 = c.m + 3 > 11 ? c.y + 1 : c.y;
-  return y2 === c.y ? `${mon(c.m)}–${mon(c.m + 3)} ${String(c.y).slice(2)}` : `${mon(c.m)} ${String(c.y).slice(2)}–${mon(c.m + 3)} ${String(y2).slice(2)}`;
-};
-const stripRows = sofr => FAR.map(c => [`(100-${c.sym}-${sofr})*100`, qLabel(c)]);
 const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['COINBASE:BTCUSD','Bitcoin'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],
-  ['TVC:US10Y','US 10Y yield'], sofr6()];
+  ['OANDA:USB10YUSD','US 10Y T-note (price, live)'], ['FRED:DGS10','US 10Y yield (last close)']];
 // [TradingView symbol, label, description, name used in data.json]
 const STK = [['NASDAQ:SMH','SMH','Semiconductor ETF','SMH'],['TSX:MAU','MAU','Montage Gold (Toronto)','MAU.TO'],['NASDAQ:ANT','ANT','Anthropic','ANT'],['NASDAQ:NVDA','NVDA','Nvidia','NVDA']];
 const idx = $('#idx'), stk = $('#stk');
 idx.src = tvUrl(IDX); idx.style.height = (IDX.length * ROW + 64) + 'px';
-const strip = $('#strip'); strip.style.height = (FAR.length * ROW + 64) + 'px';
-let stripSofr = null;
-function setStrip(s) {
-  if (!s || s.rate === stripSofr) return;
-  stripSofr = s.rate; strip.src = tvUrl(stripRows(s.rate));
-  const d = new Date(s.date + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', timeZone: 'UTC'});
-  $('#sofrnote').textContent = `Base: SOFR fixing ${s.rate.toFixed(2)}% (${d}, NY Fed). Each row: implied rate over that quarter minus SOFR, bp.`;
-}
+
 stk.style.height = (STK.length * ROW + 64) + 'px';
 // US and Toronto regular session: 9:30-16:00 New York time, Mon-Fri
 function nyMins() {
