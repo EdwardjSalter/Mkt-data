@@ -214,7 +214,7 @@ function renderFed(f) {
   $('#fednote').textContent = `Hikes/cuts priced by each FOMC meeting, worked out from CME fed funds futures the same way as CME FedWatch, in bp versus today's effective fed funds rate (${f.base.rate.toFixed(2)}%). Source: CME, 10-minute delayed, read from Ed's PC while it is on. US 10Y yield is the Treasury's 10-year constant-maturity yield at the previous close (FRED DGS10).`;
   const age = (Date.now() - new Date(f.updated)) / 60000;
   const t = new Date(f.updated).toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'});
-  $('#fedupd').textContent = `bp by meeting · updated ${t}` + (age > 90 ? ` (${new Date(f.updated).toLocaleDateString('en-GB', {day: 'numeric', month: 'short'})})` : '');
+  $('#fedupd').textContent = `cumulative bp by meeting · updated ${t}` + (age > 90 ? ` (${new Date(f.updated).toLocaleDateString('en-GB', {day: 'numeric', month: 'short'})})` : '');
   $('#fedupd').classList.toggle('stale', age > 90);
 }
 async function loadFed() {
