@@ -1,6 +1,13 @@
 {
- "updated": 1796955174,
+ "updated": 1796955362,
  "news": [
+  {
+   "t": 1796953138,
+   "source": "Yahoo",
+   "headline": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
+   "url": "https://finnhub.io/api/news?id=75d57765c46624542a3918676d94db15cf61f00e3bd8fca68f9e51b7bd67fc41",
+   "tag": "NVDA -5.5%"
+  },
   {
    "t": 1796952269,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Stock Market Today: Dow Tanks 1,500 Points On Inflation, AI Woes; Nvidia, Caterpillar Drop",
    "url": "https://finnhub.io/api/news?id=48c4fb188a6739d28abe7210296dceb4c136117ae3e3c1e7684dd3e20ee8793b",
    "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796934645,
-   "source": "Reuters",
-   "headline": "US inflation remains high, but lower gasoline prices offer some relief - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47004.38,
-   "day": -4.09,
+   "price": 47072.05,
+   "day": -3.84,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.63,
+    "pct": 3.78,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.45,
+    "pct": -36.36,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.03,
+    "pct": -25.92,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.19,
+    "pct": -49.12,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.29,
+    "pct": -46.21,
     "since_listing": false
    }
   },
