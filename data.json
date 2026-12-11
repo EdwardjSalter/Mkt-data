@@ -1,6 +1,20 @@
 {
- "updated": 1796952556,
+ "updated": 1796952744,
  "news": [
+  {
+   "t": 1796952269,
+   "source": "Yahoo",
+   "headline": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
+   "url": "https://finnhub.io/api/news?id=3fb716dc9712fb4592ab0891991f0c7360c5d4bbcc0938e049e48ab429e3e24d",
+   "tag": "NVDA -5.5%"
+  },
+  {
+   "t": 1796950542,
+   "source": "Yahoo",
+   "headline": "Nvidia\u2019s stock gives back its Huang bump entirely",
+   "url": "https://finnhub.io/api/news?id=ec8101fde4a70ca46bd56e233be614c39298b69226ef78fcac64c8a89cc96f22",
+   "tag": "NVDA -5.5%"
+  },
   {
    "t": 1796946569,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "US inflation remains high, but lower gasoline prices offer some relief - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1796930121,
-   "source": "Yahoo",
-   "headline": "Nvidia\u2019s 'Kabuki Theater\u2019 Threatens Jensen Huang: What Prediction Markets Say?",
-   "url": "https://finnhub.io/api/news?id=393622115ec894c336c2f1675979fddddc74ffc4413110d5fd8bd464f211b5ca",
-   "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796930067,
-   "source": "Yahoo",
-   "headline": "Nvidia Stock Falls Anew After Disclosure Of Risks",
-   "url": "https://finnhub.io/api/news?id=6e02626777e1500cc6aaf9cdb72cc347689ff356fed2ad85f54bdf371bf755df",
-   "tag": "NVDA -5.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47168.27,
-   "day": -4.77,
+   "price": 47276.52,
+   "day": -4.6,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.99,
+    "pct": 4.23,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.23,
+    "pct": -36.08,
     "since_listing": false
    },
    "6m": {
-    "pct": -25.77,
+    "pct": -25.6,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.01,
+    "pct": -48.9,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.1,
+    "pct": -45.98,
     "since_listing": false
    }
   },
