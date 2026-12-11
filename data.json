@@ -1,8 +1,8 @@
 {
- "updated": 1796981363,
+ "updated": 1796981609,
  "news": [
   {
-   "t": 1796978598,
+   "t": 1796978638,
    "source": "Reuters",
    "headline": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 627.5,
-   "day": -0.81,
+   "price": 627.01,
+   "day": -0.88,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -6.64,
+    "pct": -6.72,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.0,
+    "pct": -7.08,
     "since_listing": false
    },
    "6m": {
-    "pct": -12.5,
+    "pct": -12.57,
     "since_listing": false
    },
    "1y": {
-    "pct": -0.02,
+    "pct": -0.1,
     "since_listing": false
    },
    "ytd": {
-    "pct": 2.15,
+    "pct": 2.07,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46615.08,
-   "day": -2.2,
+   "price": 46551.97,
+   "day": -2.34,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 2.77,
+    "pct": 2.63,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.98,
+    "pct": -37.06,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.64,
+    "pct": -26.74,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.61,
+    "pct": -49.68,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.73,
+    "pct": -46.8,
     "since_listing": false
    }
   },
@@ -652,8 +652,8 @@
    1796981126
   ],
   "QQQ": [
-   627.5,
-   1796980923
+   627.01,
+   1796981648
   ],
   "GLD": [
    341.4,
@@ -662,7 +662,7 @@
  },
  "ws": {
   "symbols": [
-   "GLD"
+   "QQQ"
   ],
   "error": null
  },
