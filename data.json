@@ -1,19 +1,19 @@
 {
- "updated": 1796968797,
+ "updated": 1796968984,
  "news": [
+  {
+   "t": 1796962035,
+   "source": "Reuters",
+   "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1796960411,
    "source": "Yahoo",
    "headline": "Tech\u2019s Forward Earnings Estimates Topped 90% Growth, \u201cWhich We Have Just Never Seen Before,\u201d Says Schwab\u2019s Gordon. Can Nvidia Deliver?",
    "url": "https://finnhub.io/api/news?id=e4a174f1d5649aa4dc875577d88086f739807835c0f0d34cee100c6254a1a3ab",
    "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796955557,
-   "source": "Reuters",
-   "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1796955185,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46616.35,
-   "day": -4.17,
+   "price": 46602.25,
+   "day": -4.56,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 2.77,
+    "pct": 2.74,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.97,
+    "pct": -36.99,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.64,
+    "pct": -26.66,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.61,
+    "pct": -49.63,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.73,
+    "pct": -46.75,
     "since_listing": false
    }
   },
