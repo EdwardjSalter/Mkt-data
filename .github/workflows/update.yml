@@ -31,10 +31,15 @@ jobs:
           git config user.name "price-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           end=$(( $(date +%s) + 350*60 ))
+          i=0
           while [ "$(date +%s)" -lt "$end" ]; do
             git pull --quiet --rebase -X theirs origin "${GITHUB_REF_NAME}" || true
             python scripts/fetch.py data.json || echo "fetch failed"
+            # macro calendar every 30 minutes (official sources, no key needed)
+            if [ $(( i % 10 )) -eq 0 ]; then python scripts/macro.py macro.json || echo "macro failed"; fi
+            i=$(( i + 1 ))
             git add data.json history.json
+            if [ -f macro.json ]; then git add macro.json; fi
             if ! git diff --cached --quiet; then
               git commit --quiet -m "Update prices"
               git push --quiet || { git pull --quiet --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push --quiet; } || echo "push failed"

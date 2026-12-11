@@ -77,6 +77,17 @@ td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 .fedpk{font-size:15px;font-weight:600}.fedpk small{display:block;color:var(--mute);font-size:11px;font-weight:400}
 .fedchg{width:auto}.fedchg th,.fedchg td{padding:2px 8px;position:static;text-align:right}
 #fed .empty{color:var(--mute);font-size:12px;padding:4px 0}
+#macro td{padding:6px 3px}
+#macro td:first-child{max-width:132px}#macro td.nm small{display:block}
+#macro td.nm a{color:var(--ink);text-decoration:none}
+#macro td.v{font-weight:600}#macro td.v small{display:block;font-weight:400;color:var(--mute);font-size:10px}
+#macro td.pd{color:var(--mute);font-size:11px}
+#macro td.nx{font-size:12px}#macro td.bd{font-size:12px;color:var(--mute);min-width:28px}
+#macro tr.soon td.nx,#macro tr.soon td.bd{color:var(--pre);font-weight:700}
+#macro tr.soon td.bd{background:var(--preb)}
+#macro .tag{display:inline-block;margin:0 0 0 3px;vertical-align:1px}
+#macro .tag.new{background:var(--upb);color:var(--up)}
+#macro td.stale{color:var(--mute);font-style:italic}
 </style>
 </head>
 <body>
@@ -103,6 +114,11 @@ td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 <thead><tr><th>Name</th><th>1W</th><th>1M</th><th>6M</th><th>1Y</th><th>YTD</th></tr></thead>
 <tbody id="rows"></tbody></table></div>
 <p class="note">% change. <sup>L</sup> since listing (ANT listed 19 Nov). Indices, oil, gold and silver use US-listed ETFs; the FTSE, Euro Stoxx and DAX ones are in dollars. Data: Finnhub, refreshed every 3 minutes.</p>
+<h2>Macro calendar <span id="macupd" class="stamp"></span></h2>
+<div class="scroll"><table id="macro">
+<thead><tr><th>Series</th><th>Latest</th><th>Period</th><th>Next</th><th>Days</th></tr></thead>
+<tbody></tbody></table></div>
+<p class="note" id="macnote">Latest value with the previous one underneath. Next is the next release or policy decision; Days counts working days to it (orange when 2 or fewer). NEW marks a release in the last working day; <span class="tag pre" style="display:inline">F</span> is a flash estimate. Inflation is y/y %. Euro, German, French, Italian and Spanish inflation are Eurostat HICP flash figures, out on the euro flash day (national offices publish a day or two earlier). PMIs belong to S&amp;P Global and have no free feed, so only their approximate dates (~) show. Sources: FRED, Eurostat, ONS, Bundesbank, NY Fed, ECB, Norges Bank, BoE, SNB, RBA; BoJ and any rate marked ? come from a hand-kept file. Tap a name for its source.</p>
 <script>
 {
 const $ = s => document.querySelector(s);
@@ -278,6 +294,50 @@ setInterval(stocks, 60000);
     backgroundColor: dark ? '#0f1217' : '#ffffff', support_host: 'https://www.tradingview.com'});
   $('#spx').appendChild(c);
 }
+// Macro calendar: macro.json is written every 30 min by scripts/macro.py
+const LDN = () => new Date(new Date().toLocaleString('en-US', {timeZone: 'Europe/London'}));
+const ymd = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+function bdays(from, to) { // working days from today to a date (weekends skipped, holidays not)
+  const a = new Date(from + 'T12:00:00Z'), b = new Date(to + 'T12:00:00Z'); let n = 0;
+  const s = a < b ? 1 : -1;
+  for (const d = new Date(a); s > 0 ? d < b : d > b;) { d.setUTCDate(d.getUTCDate() + s); if (d.getUTCDay() % 6) n += s; }
+  return n;
+}
+const shortDate = iso => iso ? new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', timeZone: 'UTC'}) : '–';
+function macVal(r) {
+  if (r.kind === 'pmi') return ['n/a', ''];
+  if (r.value == null) return ['–', ''];
+  const f = (v, k) => v == null ? '' : k === 'k' ? (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(0) + 'k'
+    : k === 'rate' ? v.toFixed(2) : k === 'range' ? (r.lo != null ? r.lo.toFixed(2) + '–' : '') + v.toFixed(2) : v.toFixed(1);
+  return [f(r.value, r.kind) + (r.unconfirmed ? '?' : ''), r.kind === 'range' || r.kind === 'rate' ? '' : f(r.prev, r.kind)];
+}
+function renderMacro(m) {
+  const today = ymd(LDN());
+  let h = '';
+  for (const g of m.groups) {
+    h += `<tr class="grp"><td colspan="5">${esc(g.title)}</td></tr>`;
+    for (const r of g.rows) {
+      const [v, p] = macVal(r);
+      const days = r.next ? bdays(today, r.next) : null;
+      const fresh = r.last && bdays(r.last, today) <= 1 && r.last <= today;
+      const url = /^https?:/.test(r.url) ? r.url : '#';
+      const tl = r.unconfirmed ? ` title="From the hand-kept file; a meeting has passed since ${esc(r.asof)}, so check it"` : '';
+      h += `<tr${days != null && days <= 2 ? ' class="soon"' : ''}><td class="nm"><a href="${esc(url)}" target="_blank" rel="noopener"><b>${esc(r.name)}</b><small>${esc(r.bbg)}</small></a></td>` +
+        `<td class="v${r.stale ? ' stale' : ''}"${tl}>${esc(v)}${p ? `<small>${esc(p)}</small>` : ''}</td>` +
+        `<td class="pd">${esc(r.period || (['rate', 'range'].includes(r.kind) && r.last ? 'last ' + shortDate(r.last) : ''))}${r.flash ? '<span class="tag pre">F</span>' : ''}${fresh ? '<span class="tag new">NEW</span>' : ''}</td>` +
+        `<td class="nx">${r.approx && r.next ? '~' : ''}${esc(shortDate(r.next))}</td><td class="bd">${days == null ? '' : days === 0 ? 'today' : days}</td></tr>`;
+    }
+  }
+  $('#macro tbody').innerHTML = h;
+  const t = new Date(m.updated);
+  $('#macupd').textContent = 'refreshed every 30 min · last ' + t.toLocaleString('en-GB', {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'});
+}
+async function loadMacro() {
+  try { const r = await fetch('macro.json?t=' + Date.now(), {cache: 'no-store'}); if (r.ok) renderMacro(await r.json()); else $('#macro tbody').innerHTML = '<tr><td colspan="5" class="nd">Waiting for the first update.</td></tr>'; }
+  catch (e) { $('#macro tbody').innerHTML = '<tr><td colspan="5" class="nd">Could not load the macro calendar.</td></tr>'; }
+}
+loadMacro();
+setInterval(loadMacro, 600000);
 const tick = () => { $('#clock').textContent = new Date().toLocaleTimeString('en-GB', {timeZone: 'Europe/London'}) + ' UK'; };
 tick(); setInterval(tick, 1000);
 }
