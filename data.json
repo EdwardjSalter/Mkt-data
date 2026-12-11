@@ -1,10 +1,10 @@
 {
- "updated": 1796993873,
+ "updated": 1796994202,
  "news": [
   {
-   "t": 1796989462,
+   "t": 1796992796,
    "source": "Reuters",
-   "headline": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+   "headline": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
    "tag": "Macro"
   },
@@ -59,8 +59,8 @@
   }
  ],
  "sofr": {
-  "rate": 3.91,
-  "date": "2026-12-09"
+  "rate": 4.15,
+  "date": "2026-12-10"
  },
  "session": "pre",
  "rows": [
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 634.01,
-   "day": 0.22,
+   "price": 633.6,
+   "day": 0.16,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -5.68,
+    "pct": -5.74,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.04,
+    "pct": -6.1,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.59,
+    "pct": -11.65,
     "since_listing": false
    },
    "1y": {
-    "pct": 1.02,
+    "pct": 0.95,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.21,
+    "pct": 3.14,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46723.45,
-   "day": -3.14,
+   "price": 46636.42,
+   "day": -4.05,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.01,
+    "pct": 2.82,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.83,
+    "pct": -36.95,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.47,
+    "pct": -26.61,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.49,
+    "pct": -49.59,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.61,
+    "pct": -46.71,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 125.99,
-   "day": 0.33,
+   "price": 125.6,
+   "day": 0.02,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,35 +625,35 @@
     }
    },
    "1w": {
-    "pct": -16.32,
+    "pct": -16.58,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.4,
+    "pct": -25.63,
     "since_listing": false
    },
    "6m": {
-    "pct": -38.5,
+    "pct": -38.69,
     "since_listing": false
    },
    "1y": {
-    "pct": -31.45,
+    "pct": -31.66,
     "since_listing": false
    },
    "ytd": {
-    "pct": -32.45,
+    "pct": -32.65,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   125.99,
-   1796993666
+   125.6,
+   1796994262
   ],
   "QQQ": [
-   634.01,
-   1796993923
+   633.6,
+   1796994234
   ],
   "GLD": [
    341.21,
@@ -678,6 +678,7 @@
  },
  "ws": {
   "symbols": [
+   "NVDA",
    "QQQ"
   ],
   "error": null
