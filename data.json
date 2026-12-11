@@ -1,11 +1,18 @@
 {
- "updated": 1796997513,
+ "updated": 1796997759,
  "news": [
   {
    "t": 1796992796,
    "source": "Reuters",
    "headline": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1796991194,
+   "source": "Reuters",
+   "headline": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
    "tag": "Macro"
   },
   {
@@ -49,13 +56,6 @@
    "headline": "Tech\u2019s Forward Earnings Estimates Topped 90% Growth, \u201cWhich We Have Just Never Seen Before,\u201d Says Schwab\u2019s Gordon. Can Nvidia Deliver?",
    "url": "https://finnhub.io/api/news?id=e4a174f1d5649aa4dc875577d88086f739807835c0f0d34cee100c6254a1a3ab",
    "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796954830,
-   "source": "Yahoo",
-   "headline": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
-   "url": "https://finnhub.io/api/news?id=87579aa9a82e896ae747943f026cf9f5587c5b572ed571094fa3622f2a19eac9",
-   "tag": "NVDA -5.5%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 633.95,
-   "day": 0.21,
+   "price": 633.77,
+   "day": 0.18,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -5.68,
+    "pct": -5.71,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.05,
+    "pct": -6.07,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.6,
+    "pct": -11.62,
     "since_listing": false
    },
    "1y": {
-    "pct": 1.01,
+    "pct": 0.98,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.2,
+    "pct": 3.17,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46602.26,
-   "day": -3.3,
+   "price": 46554.01,
+   "day": -3.38,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 2.74,
+    "pct": 2.64,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.99,
+    "pct": -37.06,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.66,
+    "pct": -26.74,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.63,
+    "pct": -49.68,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.75,
+    "pct": -46.8,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 117.77,
-   "day": 1.35,
+   "price": 117.85,
+   "day": 1.42,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -2.7,
+    "pct": -2.64,
     "since_listing": false
    },
    "1m": {
-    "pct": 21.2,
+    "pct": 21.28,
     "since_listing": true
    },
    "6m": {
-    "pct": 21.2,
+    "pct": 21.28,
     "since_listing": true
    },
    "1y": {
-    "pct": 21.2,
+    "pct": 21.28,
     "since_listing": true
    },
    "ytd": {
-    "pct": 21.2,
+    "pct": 21.28,
     "since_listing": true
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 125.98,
-   "day": 0.33,
+   "price": 126.05,
+   "day": 0.38,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,43 +625,43 @@
     }
    },
    "1w": {
-    "pct": -16.33,
+    "pct": -16.28,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.41,
+    "pct": -25.37,
     "since_listing": false
    },
    "6m": {
-    "pct": -38.51,
+    "pct": -38.47,
     "since_listing": false
    },
    "1y": {
-    "pct": -31.45,
+    "pct": -31.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": -32.45,
+    "pct": -32.41,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   125.98,
-   1796997529
+   126.05,
+   1796997791
   ],
   "QQQ": [
-   633.95,
-   1796997549
+   633.77,
+   1796997804
   ],
   "GLD": [
    341.12,
    1796997045
   ],
   "ANT": [
-   117.77,
-   1796997269
+   117.85,
+   1796997766
   ],
   "SMH": [
    416.46,
@@ -682,6 +682,7 @@
  },
  "ws": {
   "symbols": [
+   "ANT",
    "NVDA",
    "QQQ"
   ],
