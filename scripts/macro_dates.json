@@ -1,0 +1,36 @@
+{
+  "_note": "Hand-kept release and meeting dates (UK dates are in local time, others local to the source). Refresh each year from the official calendars listed in _sources. ONS and Eurostat dates are fetched live, so they are not here.",
+  "_sources": {
+    "us_cpi": "https://www.bls.gov/schedule/news_release/cpi.htm",
+    "us_jobs": "https://www.bls.gov/schedule/news_release/empsit.htm",
+    "us_pce": "https://www.bea.gov/news/schedule",
+    "us_gdp": "https://www.bea.gov/news/schedule",
+    "de_unemp": "https://statistik.arbeitsagentur.de/DE/Navigation/Service/Veroeffentlichungskalender/Veroeffentlichungskalender-Nav.html",
+    "fomc": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "ecb": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+    "boe": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+    "snb": "https://www.snb.ch/en/ifor/media/id/media_events",
+    "norges": "https://www.norges-bank.no/en/news-events/calendar/policy-rate-decisions/",
+    "rba": "https://www.rba.gov.au/schedules-events/calendar/",
+    "boj": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "us_cpi": ["2026-11-10", "2026-12-10", "2027-01-13", "2027-02-11", "2027-03-10", "2027-04-13", "2027-05-12", "2027-06-10", "2027-07-14", "2027-08-11", "2027-09-14", "2027-10-14", "2027-11-10", "2027-12-10"],
+  "us_jobs": ["2026-11-06", "2026-12-04", "2027-01-08", "2027-02-05", "2027-03-05", "2027-04-02", "2027-05-07", "2027-06-04", "2027-07-02", "2027-08-06", "2027-09-03", "2027-10-08", "2027-11-05", "2027-12-03"],
+  "us_pce": ["2026-12-23", "2027-01-28", "2027-02-25", "2027-03-31", "2027-04-29", "2027-05-27", "2027-06-25", "2027-07-29", "2027-08-25", "2027-09-30", "2027-10-28", "2027-11-24", "2027-12-22"],
+  "us_gdp": ["2026-12-23", "2027-01-28", "2027-02-25", "2027-03-31", "2027-04-29", "2027-05-27", "2027-06-25", "2027-07-29", "2027-08-25", "2027-09-30", "2027-10-28", "2027-11-24", "2027-12-22"],
+  "de_unemp": ["2026-11-27", "2027-01-05", "2027-01-29", "2027-02-26", "2027-03-31", "2027-04-30", "2027-06-01", "2027-06-30", "2027-07-30", "2027-08-31", "2027-09-30", "2027-10-29", "2027-11-30", "2028-01-04"],
+  "fomc": ["2026-12-09", "2027-01-27", "2027-03-17", "2027-04-28", "2027-06-09", "2027-07-28", "2027-09-15", "2027-11-17"],
+  "ecb": ["2026-10-29", "2026-12-17", "2027-02-04", "2027-03-18", "2027-04-29", "2027-06-10", "2027-07-22", "2027-09-09", "2027-10-28", "2027-12-16"],
+  "boe": ["2026-11-05", "2026-12-17", "2027-02-04", "2027-03-18", "2027-04-29", "2027-06-17", "2027-07-29", "2027-09-16", "2027-11-04", "2027-12-16"],
+  "snb": ["2026-12-10", "2027-03-18", "2027-06-24", "2027-09-23", "2027-12-16"],
+  "norges": ["2026-12-17", "2027-01-21", "2027-03-18", "2027-05-05", "2027-06-17", "2027-08-19", "2027-09-23", "2027-11-04", "2027-12-16"],
+  "rba": ["2026-12-08", "2027-02-09", "2027-03-23", "2027-05-04", "2027-06-22", "2027-08-10", "2027-09-21", "2027-11-02", "2027-12-14"],
+  "boj": ["2026-10-30", "2026-12-18", "2027-01-22", "2027-03-18", "2027-04-28", "2027-06-11", "2027-07-22", "2027-09-22", "2027-10-29", "2027-12-17"],
+  "_rates_fallback": {
+    "_note": "Used only when the central bank's own data can't be read. Update after each decision if the page flags a rate as unconfirmed.",
+    "boe": {"rate": 4.00, "asof": "2026-11-05"},
+    "snb": {"rate": 0.00, "asof": "2026-12-10"},
+    "rba": {"rate": 4.85, "asof": "2026-12-08"},
+    "boj": {"rate": 1.25, "asof": "2026-10-30"}
+  }
+}
