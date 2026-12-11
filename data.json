@@ -1,5 +1,5 @@
 {
- "updated": 1796992634,
+ "updated": 1796992880,
  "news": [
   {
    "t": 1796989462,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 635,
-   "day": 0.38,
+   "price": 634.56,
+   "day": 0.31,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,72 +93,72 @@
     }
    },
    "1w": {
-    "pct": -5.53,
+    "pct": -5.59,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.89,
+    "pct": -5.96,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.45,
+    "pct": -11.51,
     "since_listing": false
    },
    "1y": {
-    "pct": 1.18,
+    "pct": 1.11,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.37,
+    "pct": 3.3,
     "since_listing": false
    }
   },
   {
    "name": "S&P 500",
    "note": "SPY ETF",
-   "state": "closed",
-   "price": 703.5,
-   "day": null,
+   "state": "pre",
+   "price": 704.36,
+   "day": 0.12,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 3,
+     "days": 4,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 34,
+     "days": 35,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 24,
+     "days": 25,
      "more": false
     },
     "50_200": {
      "side": "above",
-     "days": 60,
+     "days": 61,
      "more": true
     }
    },
    "1w": {
-    "pct": -4.83,
+    "pct": -4.71,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.19,
+    "pct": -6.08,
     "since_listing": false
    },
    "6m": {
-    "pct": -4.64,
+    "pct": -4.53,
     "since_listing": false
    },
    "1y": {
-    "pct": 2.32,
+    "pct": 2.44,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.16,
+    "pct": 3.29,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46855.58,
-   "day": -2.93,
+   "price": 46722.51,
+   "day": -3.4,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.3,
+    "pct": 3.01,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.65,
+    "pct": -36.83,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.26,
+    "pct": -26.47,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.35,
+    "pct": -49.5,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.46,
+    "pct": -46.61,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 341.39,
-   "day": 0.96,
+   "price": 341.21,
+   "day": 0.91,
    "ma": {
     "3_8": {
      "side": "above",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -0.42,
+    "pct": -0.47,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.57,
+    "pct": -7.62,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.63,
+    "pct": -11.68,
     "since_listing": false
    },
    "1y": {
-    "pct": -12.25,
+    "pct": -12.3,
     "since_listing": false
    },
    "ytd": {
-    "pct": -13.86,
+    "pct": -13.9,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 126.07,
-   "day": 0.4,
+   "price": 125.99,
+   "day": 0.33,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,39 +625,39 @@
     }
    },
    "1w": {
-    "pct": -16.27,
+    "pct": -16.32,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.35,
+    "pct": -25.4,
     "since_listing": false
    },
    "6m": {
-    "pct": -38.46,
+    "pct": -38.5,
     "since_listing": false
    },
    "1y": {
-    "pct": -31.4,
+    "pct": -31.45,
     "since_listing": false
    },
    "ytd": {
-    "pct": -32.4,
+    "pct": -32.45,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   126.07,
-   1796992691
+   125.99,
+   1796992885
   ],
   "QQQ": [
-   635,
-   1796992670
+   634.56,
+   1796992902
   ],
   "GLD": [
-   341.39,
-   1796992667
+   341.21,
+   1796992884
   ],
   "ANT": [
    117.49,
@@ -670,13 +670,18 @@
   "USO": [
    129.62,
    1796992000
+  ],
+  "SPY": [
+   704.36,
+   1796992929
   ]
  },
  "ws": {
   "symbols": [
    "GLD",
    "NVDA",
-   "QQQ"
+   "QQQ",
+   "SPY"
   ],
   "error": null
  },
