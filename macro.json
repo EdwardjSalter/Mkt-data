@@ -1,0 +1,370 @@
+{
+ "updated": "2026-12-11T13:00:20+00:00",
+ "groups": [
+  {
+   "title": "Headline inflation (CB target 2%)",
+   "rows": [
+    {
+     "name": "US PCE",
+     "bbg": "PCE DEFY",
+     "kind": "yoy",
+     "url": "https://fred.stlouisfed.org/series/PCEPI",
+     "value": 3.844588778464675,
+     "prev": 3.6692502409855665,
+     "period": "Oct 26",
+     "last": null,
+     "next": "2026-12-23"
+    },
+    {
+     "name": "Italy (HICP)",
+     "bbg": "ITCPEY",
+     "kind": "yoy",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+     "value": 5.6,
+     "prev": 5.6,
+     "period": "Nov 26",
+     "flash": true,
+     "last": "2026-12-01",
+     "next": "2027-01-06"
+    },
+    {
+     "name": "France (HICP)",
+     "bbg": "FRCPEECY",
+     "kind": "yoy",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+     "value": 3.2,
+     "prev": 3.7,
+     "period": "Nov 26",
+     "flash": true,
+     "last": "2026-12-01",
+     "next": "2027-01-06"
+    },
+    {
+     "name": "Spain (HICP)",
+     "bbg": "SPCPEUYY",
+     "kind": "yoy",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+     "value": 4.1,
+     "prev": 4.9,
+     "period": "Nov 26",
+     "flash": true,
+     "last": "2026-12-01",
+     "next": "2027-01-06"
+    },
+    {
+     "name": "Germany (HICP)",
+     "bbg": "GRCP20YY",
+     "kind": "yoy",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+     "value": 2.7,
+     "prev": 2.9,
+     "period": "Nov 26",
+     "flash": true,
+     "last": "2026-12-01",
+     "next": "2027-01-06"
+    },
+    {
+     "name": "Euro area",
+     "bbg": "ECCPEST",
+     "kind": "yoy",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+     "value": 3.7,
+     "prev": 4.0,
+     "period": "Nov 26",
+     "flash": true,
+     "last": "2026-12-01",
+     "next": "2027-01-06"
+    },
+    {
+     "name": "US CPI",
+     "bbg": "CPI YOY",
+     "kind": "yoy",
+     "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
+     "value": 3.6770105083888227,
+     "prev": null,
+     "period": "Nov 26",
+     "last": "2026-12-10",
+     "next": "2027-01-13"
+    },
+    {
+     "name": "UK CPI",
+     "bbg": "UKRPCJYR",
+     "kind": "yoy",
+     "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23",
+     "value": 3.6,
+     "prev": 3.5,
+     "period": "Oct 26",
+     "last": "2026-11-18",
+     "next": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "title": "Core inflation",
+   "rows": [
+    {
+     "name": "US core PCE",
+     "bbg": "PCE CYOY",
+     "kind": "yoy",
+     "url": "https://fred.stlouisfed.org/series/PCEPILFE",
+     "value": 3.26111744583808,
+     "prev": 3.1424294942492548,
+     "period": "Oct 26",
+     "last": null,
+     "next": "2026-12-23"
+    },
+    {
+     "name": "Euro area core",
+     "bbg": "CPEXEMUY",
+     "kind": "yoy",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+     "value": 2.4,
+     "prev": 2.6,
+     "period": "Nov 26",
+     "flash": true,
+     "last": "2026-12-01",
+     "next": "2027-01-06"
+    },
+    {
+     "name": "US core CPI",
+     "bbg": "CPI XYOY",
+     "kind": "yoy",
+     "url": "https://fred.stlouisfed.org/series/CPILFENS",
+     "value": 2.888098660815608,
+     "prev": null,
+     "period": "Nov 26",
+     "last": "2026-12-10",
+     "next": "2027-01-13"
+    },
+    {
+     "name": "UK core CPI",
+     "bbg": "UKHCA9IQ",
+     "kind": "yoy",
+     "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/dko8/mm23",
+     "value": 2.8,
+     "prev": 2.8,
+     "period": "Oct 26",
+     "last": "2026-11-18",
+     "next": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "title": "Central bank policy rates",
+   "rows": [
+    {
+     "name": "RBA",
+     "bbg": "RBATCTR",
+     "kind": "rate",
+     "url": "https://www.rba.gov.au/statistics/cash-rate/",
+     "value": 4.85,
+     "asof": "2026-12-08",
+     "last": "2026-12-08",
+     "next": "2027-02-09"
+    },
+    {
+     "name": "FOMC",
+     "bbg": "FDTRFTRL",
+     "kind": "range",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+     "value": 4.0,
+     "lo": 3.75,
+     "last": "2026-12-09",
+     "next": "2027-01-27"
+    },
+    {
+     "name": "SNB",
+     "bbg": "SZLTDEP",
+     "kind": "rate",
+     "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdzid",
+     "value": 0.0,
+     "last": "2026-12-10",
+     "next": "2027-03-18"
+    },
+    {
+     "name": "BoE",
+     "bbg": "UKBRBASE",
+     "kind": "rate",
+     "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp",
+     "value": 4.0,
+     "last": "2026-11-05",
+     "next": "2026-12-17"
+    },
+    {
+     "name": "Norges",
+     "bbg": "NOBRDEPA",
+     "kind": "rate",
+     "url": "https://www.norges-bank.no/en/topics/Monetary-policy/Policy-rate/",
+     "value": 4.5,
+     "last": null,
+     "next": "2026-12-17"
+    },
+    {
+     "name": "ECB depo",
+     "bbg": "EUORDEPO",
+     "kind": "rate",
+     "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
+     "value": 2.5,
+     "last": "2026-10-29",
+     "next": "2026-12-17"
+    },
+    {
+     "name": "BoJ",
+     "bbg": "BOJDTR",
+     "kind": "rate",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/index.htm",
+     "value": 1.25,
+     "asof": "2026-10-30",
+     "last": "2026-10-30",
+     "next": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "title": "Growth",
+   "rows": [
+    {
+     "name": "US PMI",
+     "bbg": "MPMIUSCA",
+     "kind": "pmi",
+     "url": "https://www.pmi.spglobal.com/Public/Release/PressReleases",
+     "approx": true,
+     "last": "2026-12-03",
+     "next": "2026-12-17"
+    },
+    {
+     "name": "UK PMI",
+     "bbg": "MPMIGBCA",
+     "kind": "pmi",
+     "url": "https://www.pmi.spglobal.com/Public/Release/PressReleases",
+     "approx": true,
+     "last": "2026-12-03",
+     "next": "2026-12-17"
+    },
+    {
+     "name": "EU PMI",
+     "bbg": "MPMIEZCA",
+     "kind": "pmi",
+     "url": "https://www.pmi.spglobal.com/Public/Release/PressReleases",
+     "approx": true,
+     "last": "2026-12-03",
+     "next": "2026-12-17"
+    },
+    {
+     "name": "US GDP q/q ann.",
+     "bbg": "GDP CQOQ",
+     "kind": "pct",
+     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
+     "value": 4.3,
+     "prev": 2.2,
+     "period": "Q3 26",
+     "last": null,
+     "next": "2026-12-23"
+    },
+    {
+     "name": "EU GDP q/q",
+     "bbg": "EUGNEMUQ",
+     "kind": "pct",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table",
+     "value": 0.4,
+     "prev": 0.7,
+     "period": "Q3 26",
+     "flash": false,
+     "last": "2026-12-07",
+     "next": "2027-01-19"
+    },
+    {
+     "name": "UK GDP y/y",
+     "bbg": "UKGRABIY",
+     "kind": "pct",
+     "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ihyr/qna",
+     "value": 1.9,
+     "prev": 1.4,
+     "period": "Q3 26",
+     "last": "2026-11-12",
+     "next": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "title": "Employment & wage inflation",
+   "rows": [
+    {
+     "name": "NFP",
+     "bbg": "NFP TCH",
+     "kind": "k",
+     "url": "https://fred.stlouisfed.org/series/PAYEMS",
+     "value": -6.0,
+     "prev": 144.0,
+     "period": "Nov 26",
+     "last": "2026-12-04",
+     "next": "2027-01-08"
+    },
+    {
+     "name": "US unemployment",
+     "bbg": "USURTOT",
+     "kind": "pct",
+     "url": "https://fred.stlouisfed.org/series/UNRATE",
+     "value": 4.0,
+     "prev": 4.1,
+     "period": "Nov 26",
+     "last": "2026-12-04",
+     "next": "2027-01-08"
+    },
+    {
+     "name": "US AHE y/y",
+     "bbg": "AHE YOY%",
+     "kind": "yoy",
+     "url": "https://fred.stlouisfed.org/series/CES0500000003",
+     "value": 2.972972972972987,
+     "prev": 3.1750339213025836,
+     "period": "Nov 26",
+     "last": "2026-12-04",
+     "next": "2027-01-08"
+    },
+    {
+     "name": "German unemp. chg",
+     "bbg": "GRUECHNG",
+     "kind": "k",
+     "url": "https://statistik.arbeitsagentur.de/",
+     "last": "2026-11-27",
+     "next": "2027-01-05"
+    },
+    {
+     "name": "EU unemployment",
+     "bbg": "UMRTEMU",
+     "kind": "pct",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+     "value": 6.6,
+     "prev": 6.5,
+     "period": "Oct 26",
+     "flash": false,
+     "last": "2026-12-02",
+     "next": "2027-01-07"
+    },
+    {
+     "name": "UK AWE 3m y/y",
+     "bbg": "UKAWMWHO",
+     "kind": "yoy",
+     "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/kac3/lms",
+     "value": 3.6,
+     "prev": 3.8,
+     "period": "Sep 26",
+     "last": "2026-11-17",
+     "next": "2026-12-15"
+    },
+    {
+     "name": "UK unemployment",
+     "bbg": "UKUEILOR",
+     "kind": "pct",
+     "url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+     "value": 4.6,
+     "prev": 4.7,
+     "period": "Aug 26",
+     "last": "2026-11-17",
+     "next": "2026-12-15"
+    }
+   ]
+  }
+ ]
+}
