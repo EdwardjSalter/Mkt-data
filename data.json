@@ -1,10 +1,10 @@
 {
- "updated": 1796986779,
+ "updated": 1796987025,
  "news": [
   {
-   "t": 1796978638,
+   "t": 1796981237,
    "source": "Reuters",
-   "headline": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+   "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
    "tag": "Macro"
   },
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 633.81,
-   "day": 0.19,
+   "price": 633.73,
+   "day": 0.18,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -5.71,
+    "pct": -5.72,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.07,
+    "pct": -6.08,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.62,
+    "pct": -11.63,
     "since_listing": false
    },
    "1y": {
-    "pct": 0.99,
+    "pct": 0.98,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.17,
+    "pct": 3.16,
     "since_listing": false
    }
   },
@@ -314,7 +314,7 @@
    "note": "USD",
    "state": "open",
    "price": 46818.11,
-   "day": -2.31,
+   "day": -2.25,
    "ma": {
     "3_8": {
      "side": "below",
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 341.59,
-   "day": 1.02,
+   "price": 341.79,
+   "day": 1.08,
    "ma": {
     "3_8": {
      "side": "above",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -0.36,
+    "pct": -0.3,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.52,
+    "pct": -7.46,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.58,
+    "pct": -11.53,
     "since_listing": false
    },
    "1y": {
-    "pct": -12.2,
+    "pct": -12.15,
     "since_listing": false
    },
    "ytd": {
-    "pct": -13.81,
+    "pct": -13.76,
     "since_listing": false
    }
   },
@@ -652,12 +652,12 @@
    1796986329
   ],
   "QQQ": [
-   633.81,
-   1796986811
+   633.73,
+   1796987065
   ],
   "GLD": [
-   341.59,
-   1796986793
+   341.79,
+   1796987065
   ],
   "ANT": [
    117.24,
