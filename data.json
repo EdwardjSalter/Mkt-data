@@ -1,5 +1,5 @@
 {
- "updated": 1796987518,
+ "updated": 1796987764,
  "news": [
   {
    "t": 1796981237,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 633.73,
-   "day": 0.18,
+   "price": 634.05,
+   "day": 0.23,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -5.72,
+    "pct": -5.67,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.08,
+    "pct": -6.03,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.63,
+    "pct": -11.58,
     "since_listing": false
    },
    "1y": {
-    "pct": 0.98,
+    "pct": 1.03,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.16,
+    "pct": 3.21,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46843.06,
-   "day": -2.82,
+   "price": 46915.82,
+   "day": -2.52,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.27,
+    "pct": 3.43,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.67,
+    "pct": -36.57,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.28,
+    "pct": -26.17,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.36,
+    "pct": -49.29,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.47,
+    "pct": -46.39,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 126.83,
-   "day": 1.0,
+   "price": 126.84,
+   "day": 1.01,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,7 +625,7 @@
     }
    },
    "1w": {
-    "pct": -15.77,
+    "pct": -15.76,
     "since_listing": false
    },
    "1m": {
@@ -637,7 +637,7 @@
     "since_listing": false
    },
    "1y": {
-    "pct": -30.99,
+    "pct": -30.98,
     "since_listing": false
    },
    "ytd": {
@@ -648,12 +648,12 @@
  ],
  "pre": {
   "NVDA": [
-   126.83,
-   1796987541
+   126.84,
+   1796987770
   ],
   "QQQ": [
-   633.73,
-   1796987536
+   634.05,
+   1796987794
   ],
   "GLD": [
    341.79,
