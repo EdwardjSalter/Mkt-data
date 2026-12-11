@@ -1,12 +1,26 @@
 {
- "updated": 1796948227,
+ "updated": 1796948415,
  "news": [
+  {
+   "t": 1796946569,
+   "source": "Yahoo",
+   "headline": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
+   "url": "https://finnhub.io/api/news?id=9ba4e11153d6c1d24e6caa721aca9f49820476974359580053a39c0618fdebb0",
+   "tag": "NVDA -5.5%"
+  },
   {
    "t": 1796945396,
    "source": "Reuters",
    "headline": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
    "tag": "Macro"
+  },
+  {
+   "t": 1796944801,
+   "source": "Yahoo",
+   "headline": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street.",
+   "url": "https://finnhub.io/api/news?id=5b64d7af70f88c8fa1f13554fba35420bb706440ed8c957813d1b51fc6b0e426",
+   "tag": "NVDA -5.5%"
   },
   {
    "t": 1796939153,
@@ -42,20 +56,6 @@
    "headline": "Nvidia Stock Falls Anew After Disclosure Of Risks",
    "url": "https://finnhub.io/api/news?id=6e02626777e1500cc6aaf9cdb72cc347689ff356fed2ad85f54bdf371bf755df",
    "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796928486,
-   "source": "Reuters",
-   "headline": "Trump says US will extend trade truce with China - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1796925149,
-   "source": "Yahoo",
-   "headline": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
-   "url": "https://finnhub.io/api/news?id=74b6bc932ea7e5fed9376bfbe4b2fcb7032d16ba84468af4aa9b0c78de08edd2",
-   "tag": "NVDA -5.0%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46965.48,
-   "day": -6.43,
+   "price": 46948.76,
+   "day": -6.4,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.54,
+    "pct": 3.51,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.5,
+    "pct": -36.52,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.09,
+    "pct": -26.11,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.23,
+    "pct": -49.25,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.33,
+    "pct": -46.35,
     "since_listing": false
    }
   },
