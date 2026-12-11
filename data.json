@@ -1,6 +1,13 @@
 {
- "updated": 1796957974,
+ "updated": 1796958160,
  "news": [
+  {
+   "t": 1796955185,
+   "source": "Reuters",
+   "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1796953138,
    "source": "Yahoo",
@@ -28,13 +35,6 @@
    "headline": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
    "url": "https://finnhub.io/api/news?id=9ba4e11153d6c1d24e6caa721aca9f49820476974359580053a39c0618fdebb0",
    "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796945396,
-   "source": "Reuters",
-   "headline": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1796944801,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46800.02,
-   "day": -4.43,
+   "price": 46531.29,
+   "day": -4.93,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.18,
+    "pct": 2.59,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.73,
+    "pct": -37.09,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.35,
+    "pct": -26.77,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.41,
+    "pct": -49.7,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.52,
+    "pct": -46.83,
     "since_listing": false
    }
   },
