@@ -1,5 +1,5 @@
 {
- "updated": 1796989734,
+ "updated": 1796989981,
  "news": [
   {
    "t": 1796981237,
@@ -16,6 +16,13 @@
    "tag": "NVDA -5.5%"
   },
   {
+   "t": 1796972186,
+   "source": "Yahoo",
+   "headline": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI",
+   "url": "https://finnhub.io/api/news?id=44c96b9fb9f1108329fe276343d008e3fe0014c60b68eb128983f96c163d3d9e",
+   "tag": "ANT +2.0%"
+  },
+  {
    "t": 1796971138,
    "source": "Reuters",
    "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
@@ -30,6 +37,13 @@
    "tag": "NVDA -5.5%"
   },
   {
+   "t": 1796968120,
+   "source": "Yahoo",
+   "headline": "Anthropic CEO Backs Merging AI Companies: Former FTC Commissioner Calls It A Bad Idea, Says \u2018Last Thing We Need Is Further Concentration Of Power\u2019",
+   "url": "https://finnhub.io/api/news?id=5281e39ed8db81ec3a1fe34cbde43e993b7bead95985676d179fca11826af5f2",
+   "tag": "ANT +2.0%"
+  },
+  {
    "t": 1796960411,
    "source": "Yahoo",
    "headline": "Tech\u2019s Forward Earnings Estimates Topped 90% Growth, \u201cWhich We Have Just Never Seen Before,\u201d Says Schwab\u2019s Gordon. Can Nvidia Deliver?",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
    "url": "https://finnhub.io/api/news?id=87579aa9a82e896ae747943f026cf9f5587c5b572ed571094fa3622f2a19eac9",
-   "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796953138,
-   "source": "Yahoo",
-   "headline": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
-   "url": "https://finnhub.io/api/news?id=75d57765c46624542a3918676d94db15cf61f00e3bd8fca68f9e51b7bd67fc41",
-   "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796952269,
-   "source": "Yahoo",
-   "headline": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
-   "url": "https://finnhub.io/api/news?id=3fb716dc9712fb4592ab0891991f0c7360c5d4bbcc0938e049e48ab429e3e24d",
    "tag": "NVDA -5.5%"
   }
  ],
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 635.95,
-   "day": 0.53,
+   "price": 637.06,
+   "day": 0.71,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -5.39,
+    "pct": -5.22,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.75,
+    "pct": -5.59,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.32,
+    "pct": -11.16,
     "since_listing": false
    },
    "1y": {
-    "pct": 1.33,
+    "pct": 1.51,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.52,
+    "pct": 3.7,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46883.85,
-   "day": -2.68,
+   "price": 46858.27,
+   "day": -2.7,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.36,
+    "pct": 3.31,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.61,
+    "pct": -36.65,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.22,
+    "pct": -26.26,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.32,
+    "pct": -49.35,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.42,
+    "pct": -46.45,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 118.1,
-   "day": 1.64,
+   "price": 118.53,
+   "day": 2.01,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -2.43,
+    "pct": -2.07,
     "since_listing": false
    },
    "1m": {
-    "pct": 21.54,
+    "pct": 21.98,
     "since_listing": true
    },
    "6m": {
-    "pct": 21.54,
+    "pct": 21.98,
     "since_listing": true
    },
    "1y": {
-    "pct": 21.54,
+    "pct": 21.98,
     "since_listing": true
    },
    "ytd": {
-    "pct": 21.54,
+    "pct": 21.98,
     "since_listing": true
    }
   },
@@ -652,20 +652,23 @@
    1796988782
   ],
   "QQQ": [
-   635.95,
-   1796989508
+   637.06,
+   1796990015
   ],
   "GLD": [
    342.17,
    1796989514
   ],
   "ANT": [
-   118.1,
-   1796989053
+   118.53,
+   1796989999
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "ANT",
+   "QQQ"
+  ],
   "error": null
  },
  "errors": []
