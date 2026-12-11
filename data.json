@@ -1,5 +1,5 @@
 {
- "updated": 1796981117,
+ "updated": 1796981363,
  "news": [
   {
    "t": 1796978598,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46585.72,
-   "day": -2.37,
+   "price": 46615.08,
+   "day": -2.2,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 2.71,
+    "pct": 2.77,
     "since_listing": false
    },
    "1m": {
-    "pct": -37.02,
+    "pct": -36.98,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.69,
+    "pct": -26.64,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.64,
+    "pct": -49.61,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.76,
+    "pct": -46.73,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 341.71,
-   "day": 1.06,
+   "price": 341.4,
+   "day": 0.96,
    "ma": {
     "3_8": {
      "side": "above",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -0.32,
+    "pct": -0.41,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.49,
+    "pct": -7.57,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.55,
+    "pct": -11.63,
     "since_listing": false
    },
    "1y": {
-    "pct": -12.17,
+    "pct": -12.25,
     "since_listing": false
    },
    "ytd": {
-    "pct": -13.78,
+    "pct": -13.86,
     "since_listing": false
    }
   },
@@ -656,13 +656,13 @@
    1796980923
   ],
   "GLD": [
-   341.71,
-   1796980879
+   341.4,
+   1796981406
   ]
  },
  "ws": {
   "symbols": [
-   "NVDA"
+   "GLD"
   ],
   "error": null
  },
