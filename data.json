@@ -1,5 +1,5 @@
 {
- "updated": 1796976849,
+ "updated": 1796977035,
  "news": [
   {
    "t": 1796975486,
@@ -7,6 +7,20 @@
    "headline": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
    "tag": "Macro"
+  },
+  {
+   "t": 1796974261,
+   "source": "Yahoo",
+   "headline": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
+   "url": "https://finnhub.io/api/news?id=0f2e0af1c0c01d7ac2ce2e2a0a8eb95c2e3a94d11b3b292f5c3584e828a5b0c0",
+   "tag": "NVDA -5.5%"
+  },
+  {
+   "t": 1796970422,
+   "source": "Yahoo",
+   "headline": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade?",
+   "url": "https://finnhub.io/api/news?id=91c4d585611f4e2f059574974c9c70a85ecf11a8967605da6767156d8a2c5fdb",
+   "tag": "NVDA -5.5%"
   },
   {
    "t": 1796960411,
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
    "url": "https://finnhub.io/api/news?id=3fb716dc9712fb4592ab0891991f0c7360c5d4bbcc0938e049e48ab429e3e24d",
-   "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796950542,
-   "source": "Yahoo",
-   "headline": "Nvidia\u2019s stock gives back its Huang bump entirely",
-   "url": "https://finnhub.io/api/news?id=ec8101fde4a70ca46bd56e233be614c39298b69226ef78fcac64c8a89cc96f22",
-   "tag": "NVDA -5.5%"
-  },
-  {
-   "t": 1796946569,
-   "source": "Yahoo",
-   "headline": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
-   "url": "https://finnhub.io/api/news?id=9ba4e11153d6c1d24e6caa721aca9f49820476974359580053a39c0618fdebb0",
    "tag": "NVDA -5.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46410.3,
-   "day": -3.69,
+   "price": 46357.46,
+   "day": -3.97,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 2.32,
+    "pct": 2.2,
     "since_listing": false
    },
    "1m": {
-    "pct": -37.25,
+    "pct": -37.32,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.96,
+    "pct": -27.05,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.83,
+    "pct": -49.89,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.97,
+    "pct": -47.03,
     "since_listing": false
    }
   },
