@@ -1,12 +1,14 @@
-"""Fed path from 3M SOFR futures. Runs on Ed's PC (CME's site is not reachable from GitHub).
+"""Fed path, FedWatch-style. Runs on Ed's PC (CME's site is not reachable from GitHub).
 
-Reads CME's quotes for 3-Month SOFR futures (10-minute delayed) and today's SOFR fixing from the
-NY Fed, works out how much is priced for each coming quarter, and writes fed.json to the repo
-through the GitHub API, so the page can draw it.
+Reads CME's 30-day fed funds futures (ZQ) and 3M SOFR futures (SR3), 10-minute delayed, plus the
+NY Fed's effective fed funds rate (EFFR), and writes fed.json to the repo through the GitHub API.
 
-Method (Ed's): for each quarterly contract whose 3-month reference period has not started yet,
-implied rate = 100 - price; priced move = implied rate - SOFR fixing, in bp. The peak is the
-quarter with the biggest move either way. A daily record of the peak gives the 1d / 1W / 1M changes.
+Fed path (same method as CME FedWatch): walk the FOMC meetings in order. Each ZQ contract settles
+on that month's average EFFR. After a meeting, if the next month has no meeting, its contract is the
+post-meeting rate; otherwise back it out of the meeting month's average: N*avg = d*pre + (N-d)*post.
+Priced move = post-meeting rate minus today's effective rate, in bp. The peak is the meeting with
+the biggest move either way; a daily record of it gives the 1d / 1W / 1M changes.
+Also writes the 6th quarterly SR3 contract for the live list.
 
 Needs only Python's standard library. The GitHub token (fine-grained, Contents read/write on
 EdwardjSalter/Mkt-data only) is read from the MKT_GH_TOKEN environment variable.
@@ -14,6 +16,7 @@ EdwardjSalter/Mkt-data only) is read from the MKT_GH_TOKEN environment variable.
     python sofr_pc.py --dry    fetch and print, upload nothing
 """
 import base64
+import calendar
 import datetime as dt
 import json
 import os
@@ -24,7 +27,12 @@ import urllib.request
 REPO = "EdwardjSalter/Mkt-data"
 PATH = "fed.json"
 CME = "https://www.cmegroup.com/CmeWS/mvc/quotes/v2/8462?isProtected"
-NYFED = "https://markets.newyorkfed.org/api/rates/secured/sofr/last/1.json"
+ZQ = "https://www.cmegroup.com/CmeWS/mvc/quotes/v2/305?isProtected"
+EFFR = "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json"
+# FOMC decision days (the second day of each meeting). Add new years as the Fed publishes them;
+# meetings past the last listed fed funds contract are skipped.
+FOMC = ["2026-12-09", "2027-01-27", "2027-03-17", "2027-04-28", "2027-06-09", "2027-07-28",
+        "2027-09-15", "2027-11-17"]
 UA = "mkt-data-sofr/1.0 (personal script)"
 QUARTERS = 8      # two years of quarterly contracts on the chart
 KEEP_DAYS = 400
@@ -59,26 +67,6 @@ def num(v):
         return None
 
 
-def path(quotes, sofr, today):
-    out = []
-    for q in quotes:
-        mon, _, yr = q.get("expirationMonth", "").partition(" ")
-        if mon not in MON or not yr.isdigit():
-            continue
-        y, m = int(yr), MON.index(mon) + 1
-        if m % 3 or third_wed(y, m) <= today:  # quarterlies whose quarter is still ahead
-            continue
-        price = num(q.get("last")) or num(q.get("priorSettle"))
-        if not price:
-            continue
-        rate = 100 - price
-        out.append({"q": label(y, m), "code": q.get("expirationCode"), "start": third_wed(y, m).isoformat(),
-                    "price": price, "rate": round(rate, 4), "bp": round((rate - sofr) * 100, 1),
-                    "traded": num(q.get("last")) is not None})
-    out.sort(key=lambda r: r["start"])
-    return out[:QUARTERS]
-
-
 def sixth(quotes):
     """The 6th quarterly still trading (counting one whose quarter has begun), with its day change."""
     qs = []
@@ -95,6 +83,44 @@ def sixth(quotes):
     return {"code": q.get("expirationCode"), "month": f"{MON[m - 1].title()} {str(y)[2:]}", "q": label(y, m),
             "price": price, "prior": prior, "rate": round(100 - price, 4),
             "chg": round(price - prior, 4) if last and prior else 0.0, "traded": last is not None}
+
+
+def prices(quotes):
+    """{'2027-01': price} from a CME quotes list: last trade, else prior settle."""
+    out = {}
+    for q in quotes:
+        mon, _, yr = q.get("expirationMonth", "").partition(" ")
+        p = num(q.get("last")) or num(q.get("priorSettle"))
+        if mon in MON and yr.isdigit() and p:
+            out[f"{yr}-{MON.index(mon) + 1:02d}"] = p
+    return out
+
+
+def fed_path(zq, effr, effr_day, today):
+    ym = lambda d: f"{d.year}-{d.month:02d}"
+    mtgs = [dt.date.fromisoformat(m) for m in FOMC]
+    by_month = {ym(m): m for m in mtgs}
+    # Today's effective rate. If a meeting earlier this month moved rates and the EFFR we have is
+    # from before it, take the rest of the month from this month's contract.
+    r = effr
+    cur, n = ym(today), calendar.monthrange(today.year, today.month)[1]
+    m0 = by_month.get(cur)
+    if m0 and m0 < today and effr_day <= m0 and cur in zq:
+        r = (n * (100 - zq[cur]) - m0.day * effr) / (n - m0.day)
+    base, out = r, []
+    for m in (x for x in mtgs if x >= today):
+        k, n = ym(m), calendar.monthrange(m.year, m.month)[1]
+        nxt = ym(m + dt.timedelta(days=n - m.day + 1))
+        if nxt not in by_month and nxt in zq:
+            post = 100 - zq[nxt]
+        elif k in zq and m.day < n:
+            post = (n * (100 - zq[k]) - m.day * r) / (n - m.day)
+        else:
+            break
+        out.append({"q": f"{m.day} {m:%b} {m:%y}", "date": m.isoformat(), "rate": round(post, 4),
+                    "bp": round((post - base) * 100, 1)})
+        r = post
+    return round(base, 4), out
 
 
 def gh(method, body=None):
@@ -117,25 +143,28 @@ def gh(method, body=None):
 def main():
     dry = "--dry" in sys.argv
     now = dt.datetime.now(dt.timezone.utc)
-    s = get(NYFED)["refRates"][0]
-    sofr = float(s["percentRate"])
-    cme = get(CME)
-    rows = path(cme.get("quotes") or [], sofr, now.date())
+    e = get(EFFR)["refRates"][0]
+    effr, effr_day = float(e["percentRate"]), dt.date.fromisoformat(e["effectiveDate"])
+    sr3 = get(CME)
+    zq = get(ZQ)
+    base, rows = fed_path(prices(zq.get("quotes") or []), effr, effr_day, now.date())
     if len(rows) < 3:
-        sys.exit(f"CME gave too few quarterly prices ({len(rows)})")
+        sys.exit(f"CME gave too few fed funds prices ({len(rows)} meetings)")
     pk = max(rows, key=lambda r: abs(r["bp"]))
 
     old, sha = ({}, None) if dry else gh("GET")
     day = now.date().isoformat()
-    hist = [h for h in old.get("hist", []) if h["d"] != day][-KEEP_DAYS:]
-    hist.append({"d": day, "peak": pk["bp"], "q": pk["q"]})
-    out = {"updated": now.isoformat(timespec="seconds"), "trade_date": cme.get("tradeDate"),
-           "sofr": {"rate": sofr, "date": s["effectiveDate"]},
-           "path": rows, "sixth": sixth(cme.get("quotes") or []), "peak": {"bp": pk["bp"], "q": pk["q"]}, "hist": hist}
+    # earlier records (no "m") were SOFR-based; start the record afresh for the fed funds method
+    hist = [h for h in old.get("hist", []) if h.get("m") == "ff" and h["d"] != day][-KEEP_DAYS:]
+    hist.append({"d": day, "peak": pk["bp"], "q": pk["q"], "m": "ff"})
+    out = {"updated": now.isoformat(timespec="seconds"), "trade_date": zq.get("tradeDate"),
+           "base": {"rate": base, "effr": effr, "date": e["effectiveDate"]},
+           "path": rows, "sixth": sixth(sr3.get("quotes") or []),
+           "peak": {"bp": pk["bp"], "q": pk["q"], "rate": pk["rate"]}, "hist": hist}
     if dry:
         print(json.dumps(out, indent=1))
         return
-    if old.get("path") == rows and old.get("sixth") == out["sixth"] and old.get("sofr") == out["sofr"] and old.get("hist") == hist:
+    if old.get("path") == rows and old.get("sixth") == out["sixth"] and old.get("base") == out["base"] and old.get("hist") == hist:
         print(now.strftime("%H:%M"), "no change")
         return
     body = {"message": "Update Fed path", "branch": "main",
@@ -143,7 +172,7 @@ def main():
     if sha:
         body["sha"] = sha
     gh("PUT", body)
-    print(now.strftime("%H:%M"), f"peak {pk['bp']:+.0f}bp {pk['q']}, SOFR {sofr}")
+    print(now.strftime("%H:%M"), f"peak {pk['bp']:+.0f}bp {pk['q']}, base {base}")
 
 
 if __name__ == "__main__":
