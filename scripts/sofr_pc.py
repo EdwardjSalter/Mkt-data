@@ -79,6 +79,24 @@ def path(quotes, sofr, today):
     return out[:QUARTERS]
 
 
+def sixth(quotes):
+    """The 6th quarterly still trading (counting one whose quarter has begun), with its day change."""
+    qs = []
+    for q in quotes:
+        mon, _, yr = q.get("expirationMonth", "").partition(" ")
+        if mon in MON and yr.isdigit() and (MON.index(mon) + 1) % 3 == 0:
+            qs.append((int(yr), MON.index(mon) + 1, q))
+    qs.sort(key=lambda t: t[:2])
+    if len(qs) < 6:
+        return None
+    y, m, q = qs[5]
+    last, prior = num(q.get("last")), num(q.get("priorSettle"))
+    price = last or prior
+    return {"code": q.get("expirationCode"), "month": f"{MON[m - 1].title()} {str(y)[2:]}", "q": label(y, m),
+            "price": price, "prior": prior, "rate": round(100 - price, 4),
+            "chg": round(price - prior, 4) if last and prior else 0.0, "traded": last is not None}
+
+
 def gh(method, body=None):
     tok = os.environ.get("MKT_GH_TOKEN")
     if not tok:
@@ -113,11 +131,11 @@ def main():
     hist.append({"d": day, "peak": pk["bp"], "q": pk["q"]})
     out = {"updated": now.isoformat(timespec="seconds"), "trade_date": cme.get("tradeDate"),
            "sofr": {"rate": sofr, "date": s["effectiveDate"]},
-           "path": rows, "peak": {"bp": pk["bp"], "q": pk["q"]}, "hist": hist}
+           "path": rows, "sixth": sixth(cme.get("quotes") or []), "peak": {"bp": pk["bp"], "q": pk["q"]}, "hist": hist}
     if dry:
         print(json.dumps(out, indent=1))
         return
-    if old.get("path") == rows and old.get("sofr") == out["sofr"] and old.get("hist") == hist:
+    if old.get("path") == rows and old.get("sixth") == out["sixth"] and old.get("sofr") == out["sofr"] and old.get("hist") == hist:
         print(now.strftime("%H:%M"), "no change")
         return
     body = {"message": "Update Fed path", "branch": "main",

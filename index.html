@@ -41,9 +41,10 @@ td.nd{color:var(--mute);text-align:left;font-size:11px}
 .tag.pre{font-size:9px}
 #tv{padding:0 6px}
 .live{display:block;width:100%;border:0}
-.live[hidden]{display:none}
+.live[hidden],.row[hidden]{display:none}
 .row{display:flex;justify-content:space-between;align-items:center;padding:8px 24px;border-bottom:1px solid var(--line);min-height:52px}
 .row b{display:block;font-weight:500;font-size:15px}.row small{color:var(--mute);font-size:12px}
+.row .v small{display:block;font-size:12px;font-weight:500}
 .row .v{font-size:15px;font-weight:600;text-align:right}.row .v.up{color:var(--up)}.row .v.dn{color:var(--dn)}.row .v.blank{color:var(--mute);font-weight:400}
 #sess{color:var(--mute);font-weight:400;font-size:13px}
 td.ma{font-size:10px;font-weight:700;letter-spacing:.02em}
@@ -79,6 +80,7 @@ td.ma small{font-weight:400;opacity:.8;margin-left:2px}
 <header><h1>Markets</h1><div id="clock"></div></header>
 <h2>Live markets <span class="stamp"><span class="dot"></span>streaming, ticks as prices trade</span></h2>
 <div class="livewrap"><iframe id="idx" class="live" title="Indices, commodities and crypto"></iframe><div class="sep" style="top:300px"></div><div class="sep" style="top:540px"></div></div>
+<div id="sofr6" class="row" hidden></div>
 <h2>Fed path priced <span id="fedupd" class="stamp"></span></h2>
 <div id="fed" class="fed"><div class="empty">Loading…</div></div>
 <p id="fednote" class="note"></p>
@@ -193,6 +195,13 @@ function fedChange(hist, days) {
 function renderFed(f) {
   const p = f.path || [];
   if (p.length < 2) { $('#fed').innerHTML = '<div class="empty">No SOFR futures prices yet.</div>'; return; }
+  const x6 = f.sixth;
+  if (x6) {
+    const bp = x6.chg * 100, c = bp > 0 ? 'up' : bp < 0 ? 'dn' : '';
+    $('#sofr6').innerHTML = `<div><b>SOFR ${esc(x6.code)} · ${esc(x6.month)}</b><small>3M SOFR, 6th quarterly · ${x6.rate.toFixed(3)}% implied</small></div>` +
+      `<div class="v">${x6.price.toFixed(3)}<small style="color:var(--${c || 'mute'})">${bp > 0 ? '+' : bp < 0 ? '−' : ''}${Math.abs(bp).toFixed(1)}bp</small></div>`;
+    $('#sofr6').hidden = false;
+  }
   const pk = f.peak, hist = f.hist || [];
   const chg = [['1d', 1], ['1W', 7], ['1M', 30]].map(([k, n]) => [k, hist.length ? fedChange(hist, n) : null]);
   const word = pk.bp >= 0 ? 'hike' : 'cut';
@@ -200,7 +209,7 @@ function renderFed(f) {
     `<table class="fedchg"><thead><tr>${chg.map(c => `<th>${c[0]}</th>`).join('')}</tr></thead><tbody><tr>${chg.map(c =>
       `<td>${c[1] == null ? '–' : sgn(c[1])}</td>`).join('')}</tr></tbody></table></div>`;
   const sd = new Date(f.sofr.date + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', timeZone: 'UTC'});
-  $('#fednote').textContent = `Each point: the rate priced by that quarter's 3M SOFR future (100 − price) minus today's SOFR fixing of ${f.sofr.rate.toFixed(2)}% (${sd}, NY Fed), in bp. Quarterly contracts only. Peak = the biggest move either way; the changes are in bp of that peak. Source: CME, 10-minute delayed, read from Ed's PC while it is on.`;
+  $('#fednote').textContent = `Each point: the rate priced by that quarter's 3M SOFR future (100 − price) minus today's SOFR fixing of ${f.sofr.rate.toFixed(2)}% (${sd}, NY Fed), in bp. Quarterly contracts only. Peak = the biggest move either way; the changes are in bp of that peak. The SOFR row above is the 6th quarterly future still trading; its change is today's price move vs yesterday's settle, in bp. Source: CME, 10-minute delayed, read from Ed's PC while it is on. US 10Y yield is the Treasury's 10-year constant-maturity yield at the previous close (FRED DGS10).`;
   const age = (Date.now() - new Date(f.updated)) / 60000;
   const t = new Date(f.updated).toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'});
   $('#fedupd').textContent = `bp vs today's SOFR · updated ${t}` + (age > 90 ? ` (${new Date(f.updated).toLocaleDateString('en-GB', {day: 'numeric', month: 'short'})})` : '');
@@ -222,7 +231,7 @@ const tvUrl = sy => 'https://www.tradingview-widget.com/embed-widget/market-over
   isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false,
   tabs: [{title: 'Live', symbols: sy.map(([s, d]) => ({s, d}))}]}));
 const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['COINBASE:BTCUSD','Bitcoin'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],
-  ['OANDA:USB10YUSD','US 10Y T-note (price, live)'], ['FRED:DGS10','US 10Y yield (last close)']];
+  ['FRED:DGS10','US 10Y yield (Treasury, last close)']];
 // [TradingView symbol, label, description, name used in data.json]
 const STK = [['NASDAQ:SMH','SMH','Semiconductor ETF','SMH'],['TSX:MAU','MAU','Montage Gold (Toronto)','MAU.TO'],['NASDAQ:ANT','ANT','Anthropic','ANT'],['NASDAQ:NVDA','NVDA','Nvidia','NVDA']];
 const idx = $('#idx'), stk = $('#stk');
