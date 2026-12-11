@@ -183,9 +183,9 @@ function fedChart(p, pk) {
   const d = p.map((r, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(r.bp).toFixed(1)}`).join('');
   const dots = p.map((r, i) => `<circle cx="${x(i)}" cy="${y(r.bp)}" r="3.5"${r.q === pk.q ? ' class="pk"' : ''}><title>${esc(r.q)}: ${sgn(r.bp)}bp (${r.rate.toFixed(2)}%)</title></circle>` +
     `<text class="val" x="${x(i)}" y="${y(r.bp) + (r.bp >= 0 ? -8 : 15)}" text-anchor="middle">${sgn(r.bp)}</text>`).join('');
-  const xl = p.map((r, i) => { const m = r.q.match(/^(\w+).*–(\w+) (\d+)$/) || ['', r.q, '', ''];
-    return `<text x="${x(i)}" y="${H - B + 14}" text-anchor="middle" style="font-size:9px">${esc(m[1])}–${esc(m[2])}</text><text x="${x(i)}" y="${H - B + 25}" text-anchor="middle" style="font-size:9px">${esc(m[3])}</text>`; }).join('');
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Priced move in each coming quarter versus today's SOFR, bp">${g}<path class="ln" d="${d}"/>${dots}${xl}</svg>`;
+  const xl = p.map((r, i) => { const m = r.q.match(/^(\d+) (\w+) (\d+)$/) || ['', r.q, '', ''];
+    return `<text x="${x(i)}" y="${H - B + 14}" text-anchor="middle" style="font-size:9px">${esc(m[1])} ${esc(m[2])}</text><text x="${x(i)}" y="${H - B + 25}" text-anchor="middle" style="font-size:9px">${esc(m[3])}</text>`; }).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Hikes or cuts priced by each FOMC meeting, bp">${g}<path class="ln" d="${d}"/>${dots}${xl}</svg>`;
 }
 function fedChange(hist, days) {
   const now = hist[hist.length - 1], cut = new Date(now.d + 'T12:00:00Z');
@@ -208,14 +208,13 @@ function renderFed(f) {
   const pk = f.peak, hist = f.hist || [];
   const chg = [['1d', 1], ['1W', 7], ['1M', 30]].map(([k, n]) => [k, hist.length ? fedChange(hist, n) : null]);
   const word = pk.bp >= 0 ? 'hike' : 'cut';
-  $('#fed').innerHTML = fedChart(p, pk) + `<div class="fedfoot"><div class="fedpk">Peak ${word} = ${Math.abs(pk.bp).toFixed(0)}bp<small>${esc(pk.q)}, at ${(f.sofr.rate + pk.bp / 100).toFixed(2)}%</small></div>` +
+  $('#fed').innerHTML = fedChart(p, pk) + `<div class="fedfoot"><div class="fedpk">Peak ${word} = ${Math.abs(pk.bp).toFixed(0)}bp<small>${esc(pk.q)} meeting, at ${pk.rate.toFixed(2)}%</small></div>` +
     `<table class="fedchg"><thead><tr>${chg.map(c => `<th>${c[0]}</th>`).join('')}</tr></thead><tbody><tr>${chg.map(c =>
       `<td>${c[1] == null ? '–' : sgn(c[1])}</td>`).join('')}</tr></tbody></table></div>`;
-  const sd = new Date(f.sofr.date + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', timeZone: 'UTC'});
-  $('#fednote').textContent = `Source: CME, 10-minute delayed, read from Ed's PC while it is on. SOFR fixing ${f.sofr.rate.toFixed(2)}% (${sd}, NY Fed; published each New York business morning for the day before). US 10Y yield is the Treasury's 10-year constant-maturity yield at the previous close (FRED DGS10).`;
+  $('#fednote').textContent = `Hikes/cuts priced by each FOMC meeting, worked out from CME fed funds futures the same way as CME FedWatch, in bp versus today's effective fed funds rate (${f.base.rate.toFixed(2)}%). Source: CME, 10-minute delayed, read from Ed's PC while it is on. US 10Y yield is the Treasury's 10-year constant-maturity yield at the previous close (FRED DGS10).`;
   const age = (Date.now() - new Date(f.updated)) / 60000;
   const t = new Date(f.updated).toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London'});
-  $('#fedupd').textContent = `bp vs latest SOFR fixing · updated ${t}` + (age > 90 ? ` (${new Date(f.updated).toLocaleDateString('en-GB', {day: 'numeric', month: 'short'})})` : '');
+  $('#fedupd').textContent = `bp by meeting · updated ${t}` + (age > 90 ? ` (${new Date(f.updated).toLocaleDateString('en-GB', {day: 'numeric', month: 'short'})})` : '');
   $('#fedupd').classList.toggle('stale', age > 90);
 }
 async function loadFed() {
