@@ -231,7 +231,7 @@ const tvUrl = sy => 'https://www.tradingview-widget.com/embed-widget/market-over
   isTransparent: true, showSymbolLogo: false, showFloatingTooltip: false,
   tabs: [{title: 'Live', symbols: sy.map(([s, d]) => ({s, d}))}]}));
 const IDX = [['OANDA:NAS100USD','Nasdaq 100'],['OANDA:SPX500USD','S&P 500'],['OANDA:UK100GBP','FTSE 100'],['OANDA:EU50EUR','Euro Stoxx 50'],['IG:DAX','DAX'],['COINBASE:BTCUSD','Bitcoin'],['EASYMARKETS:OILUSD','Crude oil'],['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],
-  ['FRED:DGS10','US 10Y yield (Treasury, last close)']];
+  ['FRED:DGS10','US 10Y yield (last close, this is not live)']];
 // [TradingView symbol, label, description, name used in data.json]
 const STK = [['NASDAQ:SMH','SMH','Semiconductor ETF','SMH'],['TSX:MAU','MAU','Montage Gold (Toronto)','MAU.TO'],['NASDAQ:ANT','ANT','Anthropic','ANT'],['NASDAQ:NVDA','NVDA','Nvidia','NVDA']];
 const idx = $('#idx'), stk = $('#stk');
