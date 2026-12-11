@@ -1,5 +1,5 @@
 {
- "updated": 1796991703,
+ "updated": 1796991949,
  "news": [
   {
    "t": 1796989462,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46824.23,
-   "day": -2.94,
+   "price": 46834.84,
+   "day": -2.87,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,72 +338,72 @@
     }
    },
    "1w": {
-    "pct": 3.23,
+    "pct": 3.26,
     "since_listing": false
    },
    "1m": {
-    "pct": -36.69,
+    "pct": -36.68,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.31,
+    "pct": -26.29,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.39,
+    "pct": -49.37,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.49,
+    "pct": -46.48,
     "since_listing": false
    }
   },
   {
    "name": "Crude oil",
    "note": "USO ETF",
-   "state": "closed",
-   "price": 136.33,
-   "day": null,
+   "state": "pre",
+   "price": 129.62,
+   "day": -4.92,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 4,
+     "days": 5,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 24,
+     "days": 25,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 14,
+     "days": 15,
      "more": false
     },
     "50_200": {
      "side": "above",
-     "days": 60,
+     "days": 61,
      "more": true
     }
    },
    "1w": {
-    "pct": -2.75,
+    "pct": -7.53,
     "since_listing": false
    },
    "1m": {
-    "pct": -3.62,
+    "pct": -8.36,
     "since_listing": false
    },
    "6m": {
-    "pct": 5.82,
+    "pct": 0.61,
     "since_listing": false
    },
    "1y": {
-    "pct": 93.27,
+    "pct": 83.75,
     "since_listing": false
    },
    "ytd": {
-    "pct": 97.12,
+    "pct": 87.42,
     "since_listing": false
    }
   },
@@ -508,49 +508,49 @@
   {
    "name": "SMH",
    "note": "Semis ETF",
-   "state": "closed",
-   "price": 413.49,
-   "day": null,
+   "state": "pre",
+   "price": 417.08,
+   "day": 0.87,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 4,
+     "days": 5,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 40,
+     "days": 41,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 28,
+     "days": 29,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 4,
+     "days": 5,
      "more": false
     }
    },
    "1w": {
-    "pct": -11.87,
+    "pct": -11.1,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.5,
+    "pct": -13.76,
     "since_listing": false
    },
    "6m": {
-    "pct": -32.15,
+    "pct": -31.56,
     "since_listing": false
    },
    "1y": {
-    "pct": 10.53,
+    "pct": 11.49,
     "since_listing": false
    },
    "ytd": {
-    "pct": 14.82,
+    "pct": 15.81,
     "since_listing": false
    }
   },
@@ -662,13 +662,20 @@
   "ANT": [
    117.46,
    1796991722
+  ],
+  "SMH": [
+   417.08,
+   1796991970
+  ],
+  "USO": [
+   129.62,
+   1796992000
   ]
  },
  "ws": {
   "symbols": [
-   "ANT",
-   "NVDA",
-   "QQQ"
+   "SMH",
+   "USO"
   ],
   "error": null
  },
