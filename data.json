@@ -1,5 +1,5 @@
 {
- "updated": 1796989241,
+ "updated": 1796989488,
  "news": [
   {
    "t": 1796981237,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 635.44,
-   "day": 0.45,
+   "price": 635.95,
+   "day": 0.53,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -5.46,
+    "pct": -5.39,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.83,
+    "pct": -5.75,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.39,
+    "pct": -11.32,
     "since_listing": false
    },
    "1y": {
-    "pct": 1.25,
+    "pct": 1.33,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.44,
+    "pct": 3.52,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46933.63,
-   "day": -2.62,
+   "price": 46929.63,
+   "day": -2.58,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,7 +338,7 @@
     }
    },
    "1w": {
-    "pct": 3.47,
+    "pct": 3.46,
     "since_listing": false
    },
    "1m": {
@@ -346,7 +346,7 @@
     "since_listing": false
    },
    "6m": {
-    "pct": -26.14,
+    "pct": -26.15,
     "since_listing": false
    },
    "1y": {
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 341.8,
-   "day": 1.08,
+   "price": 342.17,
+   "day": 1.19,
    "ma": {
     "3_8": {
      "side": "above",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -0.3,
+    "pct": -0.19,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.46,
+    "pct": -7.36,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.52,
+    "pct": -11.43,
     "since_listing": false
    },
    "1y": {
-    "pct": -12.14,
+    "pct": -12.05,
     "since_listing": false
    },
    "ytd": {
-    "pct": -13.75,
+    "pct": -13.66,
     "since_listing": false
    }
   },
@@ -652,12 +652,12 @@
    1796988782
   ],
   "QQQ": [
-   635.44,
-   1796989053
+   635.95,
+   1796989508
   ],
   "GLD": [
-   341.8,
-   1796988053
+   342.17,
+   1796989514
   ],
   "ANT": [
    118.1,
@@ -665,7 +665,10 @@
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "GLD",
+   "QQQ"
+  ],
   "error": null
  },
  "errors": []
