@@ -1,6 +1,13 @@
 {
- "updated": 1797090237,
+ "updated": 1797090423,
  "news": [
+  {
+   "t": 1797089594,
+   "source": "CNBC",
+   "headline": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+   "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+   "tag": "Macro"
+  },
   {
    "t": 1797043124,
    "source": "Benzinga",
@@ -49,13 +56,6 @@
    "headline": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1797010801,
-   "source": "Yahoo",
-   "headline": "Nvidia Stock Is Down for 2026. Is It a Buy Heading Into 2027?",
-   "url": "https://finnhub.io/api/news?id=91d1c04b50bf094503e8c5ccbeb7582d20045495b0c9710ad34b152aae0bfc62",
-   "tag": "NVDA +2.2%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48100,
-   "day": 3.72,
+   "price": 48093.09,
+   "day": 3.52,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,15 +338,15 @@
     }
    },
    "1w": {
-    "pct": 11.81,
+    "pct": 11.8,
     "since_listing": false
    },
    "1m": {
-    "pct": -32.58,
+    "pct": -32.59,
     "since_listing": false
    },
    "6m": {
-    "pct": -25.33,
+    "pct": -25.35,
     "since_listing": false
    },
    "1y": {
@@ -354,7 +354,7 @@
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.03,
+    "pct": -45.04,
     "since_listing": false
    }
   },
