@@ -1,6 +1,20 @@
 {
- "updated": 1797037657,
+ "updated": 1797037844,
  "news": [
+  {
+   "t": 1797033152,
+   "source": "Yahoo",
+   "headline": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+   "url": "https://finnhub.io/api/news?id=510c30d0ddcba06c3f06d43ed53835d913f22fbe8c68c1facffbe32a65eb3962",
+   "tag": "ANT +4.7%"
+  },
+  {
+   "t": 1797027840,
+   "source": "Yahoo",
+   "headline": "Anthropic Is Joining the Nasdaq 100. Who Else Will Make the Cut?",
+   "url": "https://finnhub.io/api/news?id=21a54223caeadfbfcc546c56996286ebd486d120e31841fedebcadb21adf9660",
+   "tag": "ANT +4.7%"
+  },
   {
    "t": 1797026504,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
    "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
    "tag": "Macro"
-  },
-  {
-   "t": 1797003329,
-   "source": "Yahoo",
-   "headline": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review",
-   "url": "https://finnhub.io/api/news?id=528b8028b82812a4d2f1cd35653e578e0a5e25bd3443d5b83c0f515e29638ce1",
-   "tag": "NVDA +2.0%"
-  },
-  {
-   "t": 1797002652,
-   "source": "Yahoo",
-   "headline": "One Nvidia chart that should terrify investors",
-   "url": "https://finnhub.io/api/news?id=081f7dfac8c92699a4d10fb5098175840b1dbd9dcbdc717d13a9426f9704161d",
-   "tag": "NVDA +2.0%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47385.02,
-   "day": 0.15,
+   "price": 47319.7,
+   "day": 0.05,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 10.15,
+    "pct": 10.0,
     "since_listing": false
    },
    "1m": {
-    "pct": -33.58,
+    "pct": -33.67,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.44,
+    "pct": -26.55,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.51,
+    "pct": -47.58,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.85,
+    "pct": -45.93,
     "since_listing": false
    }
   },
