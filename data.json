@@ -1,6 +1,13 @@
 {
- "updated": 1797056093,
+ "updated": 1797089596,
  "news": [
+  {
+   "t": 1797043124,
+   "source": "Benzinga",
+   "headline": "Elon Musk Says 'Bravo' as Anthropic Co-Founder Pledges Personal Shares to Nearly 20 Million Kids Through Trump Accounts, Scott Bessent Hails 'American Dream'",
+   "url": "https://finnhub.io/api/news?id=8855faa140ab75707c276169a70fad4eef9ba205740cfc4921a99b384f0c348f",
+   "tag": "ANT +4.7%"
+  },
   {
    "t": 1797033152,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Nvidia Stock Is Down for 2026. Is It a Buy Heading Into 2027?",
    "url": "https://finnhub.io/api/news?id=91d1c04b50bf094503e8c5ccbeb7582d20045495b0c9710ad34b152aae0bfc62",
    "tag": "NVDA +2.2%"
-  },
-  {
-   "t": 1797006224,
-   "source": "CNBC",
-   "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47499.75,
-   "day": 1.93,
+   "price": 48160.85,
+   "day": 3.97,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 10.42,
+    "pct": 11.96,
     "since_listing": false
    },
    "1m": {
-    "pct": -33.42,
+    "pct": -32.49,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.27,
+    "pct": -25.24,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.38,
+    "pct": -46.65,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.72,
+    "pct": -44.96,
     "since_listing": false
    }
   },
