@@ -1,6 +1,27 @@
 {
- "updated": 1797163873,
+ "updated": 1797202002,
  "news": [
+  {
+   "t": 1797183320,
+   "source": "CNBC",
+   "headline": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+   "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797167700,
+   "source": "Yahoo",
+   "headline": "Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code",
+   "url": "https://finnhub.io/api/news?id=1ed3e717882efa0c74304d53d2574201cb92624bf72580fc923d5aad2d051a4b",
+   "tag": "ANT +4.7%"
+  },
+  {
+   "t": 1797167240,
+   "source": "Yahoo",
+   "headline": "Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That\u2019s Great News for Alphabet",
+   "url": "https://finnhub.io/api/news?id=e6abd328019e1e4ab5bed0e45bb5158365000d12dcbfcaf7909d781a7c1c79a1",
+   "tag": "ANT +4.7%"
+  },
   {
    "t": 1797122220,
    "source": "Yahoo",
@@ -14,20 +35,6 @@
    "headline": "OpenAI and Anthropic \u201cAre IBM and Oracle,\u201d per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
    "url": "https://finnhub.io/api/news?id=a090b15251d205fe01dabb962b1ba809d63b884511f830786952c17707a7ad2b",
    "tag": "ANT +4.7%"
-  },
-  {
-   "t": 1797107294,
-   "source": "CNBC",
-   "headline": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797089594,
-   "source": "CNBC",
-   "headline": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-   "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -285,8 +292,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47627.74,
-   "day": -0.07,
+   "price": 47809.3,
+   "day": -0.56,
    "ma": {
     "3_8": {
      "side": "below",
@@ -310,23 +317,23 @@
     }
    },
    "1w": {
-    "pct": 2.63,
+    "pct": 3.02,
     "since_listing": false
    },
    "1m": {
-    "pct": -30.21,
+    "pct": -29.95,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.52,
+    "pct": -27.24,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.26,
+    "pct": -47.05,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.57,
+    "pct": -45.37,
     "since_listing": false
    }
   },
