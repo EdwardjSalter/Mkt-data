@@ -1,6 +1,13 @@
 {
- "updated": 1797202847,
+ "updated": 1797203034,
  "news": [
+  {
+   "t": 1797196529,
+   "source": "Reuters",
+   "headline": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797183320,
    "source": "CNBC",
@@ -292,8 +299,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47816.1,
-   "day": -0.45,
+   "price": 47888.49,
+   "day": 0.1,
    "ma": {
     "3_8": {
      "side": "below",
@@ -317,23 +324,23 @@
     }
    },
    "1w": {
-    "pct": 3.03,
+    "pct": 3.19,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.94,
+    "pct": -29.83,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.23,
+    "pct": -27.12,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.05,
+    "pct": -46.97,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.36,
+    "pct": -45.28,
     "since_listing": false
    }
   },
