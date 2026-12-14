@@ -1,6 +1,20 @@
 {
- "updated": 1797212284,
+ "updated": 1797212471,
  "news": [
+  {
+   "t": 1797200431,
+   "source": "Yahoo",
+   "headline": "TeraWulf Wins From Nscale\u2019s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
+   "url": "https://finnhub.io/api/news?id=da1fa4c88356e9e88c17bd66bc20438efe2d8ae19de8b0f7a42acb0920b5665f",
+   "tag": "ANT +4.7%"
+  },
+  {
+   "t": 1797197041,
+   "source": "Yahoo",
+   "headline": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031.",
+   "url": "https://finnhub.io/api/news?id=65d9c49bc0838785967e1590304a97a74e6d8c31947d30ac894ee68a29833bd0",
+   "tag": "ANT +4.7%"
+  },
   {
    "t": 1797196529,
    "source": "Reuters",
@@ -285,8 +299,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47552.4,
-   "day": -0.57,
+   "price": 47494.51,
+   "day": -0.61,
    "ma": {
     "3_8": {
      "side": "below",
@@ -310,23 +324,23 @@
     }
    },
    "1w": {
-    "pct": 0.32,
+    "pct": 0.19,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.85,
+    "pct": -25.94,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.27,
+    "pct": -28.35,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.07,
+    "pct": -46.14,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.66,
+    "pct": -45.73,
     "since_listing": false
    }
   },
