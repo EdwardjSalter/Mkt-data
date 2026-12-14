@@ -1,5 +1,5 @@
 {
- "updated": 1797248718,
+ "updated": 1797248965,
  "news": [
   {
    "t": 1797245109,
@@ -13,7 +13,7 @@
    "source": "Yahoo",
    "headline": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
    "url": "https://finnhub.io/api/news?id=3a4a01380421c58457ebdf3bb45ca98543ac7416962f176d22d3823cdff5d447",
-   "tag": "ANT -3.5%"
+   "tag": "ANT -3.2%"
   },
   {
    "t": 1797233001,
@@ -27,7 +27,7 @@
    "source": "Yahoo",
    "headline": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
    "url": "https://finnhub.io/api/news?id=7e6860af1fa155b565d8dc56e3dc8fbb315b75a70b713108c88e984ab7259cce",
-   "tag": "ANT -3.5%"
+   "tag": "ANT -3.2%"
   },
   {
    "t": 1797220997,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 641.73,
-   "day": 0.18,
+   "price": 642.43,
+   "day": 0.29,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -1.94,
+    "pct": -1.83,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.05,
+    "pct": -6.95,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.04,
+    "pct": -10.94,
     "since_listing": false
    },
    "1y": {
-    "pct": 2.58,
+    "pct": 2.69,
     "since_listing": false
    },
    "ytd": {
-    "pct": 4.46,
+    "pct": 4.58,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46838.91,
-   "day": -1.63,
+   "price": 46879.33,
+   "day": -1.68,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.19,
+    "pct": -1.1,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.96,
+    "pct": -26.9,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.34,
+    "pct": -29.28,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.88,
+    "pct": -46.83,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.48,
+    "pct": -46.43,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 117.4,
-   "day": -3.49,
+   "price": 117.79,
+   "day": -3.17,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -6.83,
+    "pct": -6.52,
     "since_listing": false
    },
    "1m": {
-    "pct": 20.82,
+    "pct": 21.22,
     "since_listing": true
    },
    "6m": {
-    "pct": 20.82,
+    "pct": 21.22,
     "since_listing": true
    },
    "1y": {
-    "pct": 20.82,
+    "pct": 21.22,
     "since_listing": true
    },
    "ytd": {
-    "pct": 20.82,
+    "pct": 21.22,
     "since_listing": true
    }
   },
@@ -648,8 +648,8 @@
  ],
  "pre": {
   "ANT": [
-   117.4,
-   1797246941
+   117.79,
+   1797249004
   ],
   "GLD": [
    337.65,
@@ -660,12 +660,15 @@
    1797246412
   ],
   "QQQ": [
-   641.73,
-   1797248264
+   642.43,
+   1797248996
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "ANT",
+   "QQQ"
+  ],
   "error": null
  },
  "errors": []
