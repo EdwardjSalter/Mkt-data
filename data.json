@@ -1,5 +1,5 @@
 {
- "updated": 1797255932,
+ "updated": 1797256179,
  "news": [
   {
    "t": 1797246655,
@@ -20,7 +20,7 @@
    "source": "Yahoo",
    "headline": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
    "url": "https://finnhub.io/api/news?id=3a4a01380421c58457ebdf3bb45ca98543ac7416962f176d22d3823cdff5d447",
-   "tag": "ANT -3.6%"
+   "tag": "ANT -3.8%"
   },
   {
    "t": 1797233001,
@@ -34,7 +34,7 @@
    "source": "Yahoo",
    "headline": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
    "url": "https://finnhub.io/api/news?id=7e6860af1fa155b565d8dc56e3dc8fbb315b75a70b713108c88e984ab7259cce",
-   "tag": "ANT -3.6%"
+   "tag": "ANT -3.8%"
   },
   {
    "t": 1797200431,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46947.64,
-   "day": -2.11,
+   "price": 47058.99,
+   "day": -1.93,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.96,
+    "pct": -0.73,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.79,
+    "pct": -26.62,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.18,
+    "pct": -29.01,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.76,
+    "pct": -46.63,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.35,
+    "pct": -46.22,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 339.35,
-   "day": -0.42,
+   "price": 339.4,
+   "day": -0.41,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -2.18,
+    "pct": -2.16,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.07,
+    "pct": -7.06,
     "since_listing": false
    },
    "6m": {
-    "pct": -12.21,
+    "pct": -12.2,
     "since_listing": false
    },
    "1y": {
-    "pct": -13.7,
+    "pct": -13.69,
     "since_listing": false
    },
    "ytd": {
-    "pct": -14.37,
+    "pct": -14.36,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 117.2,
-   "day": -3.65,
+   "price": 117.06,
+   "day": -3.77,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -6.98,
+    "pct": -7.1,
     "since_listing": false
    },
    "1m": {
-    "pct": 20.61,
+    "pct": 20.47,
     "since_listing": true
    },
    "6m": {
-    "pct": 20.61,
+    "pct": 20.47,
     "since_listing": true
    },
    "1y": {
-    "pct": 20.61,
+    "pct": 20.47,
     "since_listing": true
    },
    "ytd": {
-    "pct": 20.61,
+    "pct": 20.47,
     "since_listing": true
    }
   },
@@ -648,16 +648,16 @@
  ],
  "pre": {
   "ANT": [
-   117.2,
-   1797255979
+   117.06,
+   1797256216
   ],
   "GLD": [
-   339.35,
-   1797255947
+   339.4,
+   1797256193
   ],
   "NVDA": [
    127.5,
-   1797255973
+   1797256228
   ],
   "QQQ": [
    641.64,
@@ -672,9 +672,7 @@
   "symbols": [
    "ANT",
    "GLD",
-   "NVDA",
-   "QQQ",
-   "SPY"
+   "NVDA"
   ],
   "error": null
  },
