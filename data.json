@@ -1,5 +1,5 @@
 {
- "updated": 1797246637,
+ "updated": 1797246885,
  "news": [
   {
    "t": 1797245109,
@@ -13,7 +13,7 @@
    "source": "Yahoo",
    "headline": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
    "url": "https://finnhub.io/api/news?id=3a4a01380421c58457ebdf3bb45ca98543ac7416962f176d22d3823cdff5d447",
-   "tag": "ANT -3.1%"
+   "tag": "ANT -3.5%"
   },
   {
    "t": 1797233001,
@@ -27,7 +27,7 @@
    "source": "Yahoo",
    "headline": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
    "url": "https://finnhub.io/api/news?id=7e6860af1fa155b565d8dc56e3dc8fbb315b75a70b713108c88e984ab7259cce",
-   "tag": "ANT -3.1%"
+   "tag": "ANT -3.5%"
   },
   {
    "t": 1797220997,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46924.36,
-   "day": -1.57,
+   "price": 46882.28,
+   "day": -1.77,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.01,
+    "pct": -1.1,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.83,
+    "pct": -26.89,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.21,
+    "pct": -29.28,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.78,
+    "pct": -46.83,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.38,
+    "pct": -46.43,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 117.83,
-   "day": -3.13,
+   "price": 117.4,
+   "day": -3.49,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -6.48,
+    "pct": -6.83,
     "since_listing": false
    },
    "1m": {
-    "pct": 21.26,
+    "pct": 20.82,
     "since_listing": true
    },
    "6m": {
-    "pct": 21.26,
+    "pct": 20.82,
     "since_listing": true
    },
    "1y": {
-    "pct": 21.26,
+    "pct": 20.82,
     "since_listing": true
    },
    "ytd": {
-    "pct": 21.26,
+    "pct": 20.82,
     "since_listing": true
    }
   },
@@ -648,8 +648,8 @@
  ],
  "pre": {
   "ANT": [
-   117.83,
-   1797246428
+   117.4,
+   1797246941
   ],
   "GLD": [
    337.23,
@@ -665,7 +665,9 @@
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "ANT"
+  ],
   "error": null
  },
  "errors": []
