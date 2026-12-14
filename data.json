@@ -1,8 +1,8 @@
 {
- "updated": 1797246143,
+ "updated": 1797246390,
  "news": [
   {
-   "t": 1797238848,
+   "t": 1797245109,
    "source": "Reuters",
    "headline": "Oil rebounds from 4-month lows on continued attacks in Middle East - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
@@ -13,7 +13,7 @@
    "source": "Yahoo",
    "headline": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
    "url": "https://finnhub.io/api/news?id=3a4a01380421c58457ebdf3bb45ca98543ac7416962f176d22d3823cdff5d447",
-   "tag": "ANT -3.4%"
+   "tag": "ANT -3.1%"
   },
   {
    "t": 1797233001,
@@ -27,7 +27,7 @@
    "source": "Yahoo",
    "headline": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
    "url": "https://finnhub.io/api/news?id=7e6860af1fa155b565d8dc56e3dc8fbb315b75a70b713108c88e984ab7259cce",
-   "tag": "ANT -3.4%"
+   "tag": "ANT -3.1%"
   },
   {
    "t": 1797220997,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 640.15,
-   "day": -0.07,
+   "price": 641.5,
+   "day": 0.15,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -2.18,
+    "pct": -1.97,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.28,
+    "pct": -7.08,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.26,
+    "pct": -11.07,
     "since_listing": false
    },
    "1y": {
-    "pct": 2.33,
+    "pct": 2.54,
     "since_listing": false
    },
    "ytd": {
-    "pct": 4.21,
+    "pct": 4.43,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46836.71,
-   "day": -1.93,
+   "price": 46977.54,
+   "day": -1.51,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.19,
+    "pct": -0.9,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.96,
+    "pct": -26.74,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.35,
+    "pct": -29.13,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.88,
+    "pct": -46.72,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.48,
+    "pct": -46.32,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 117.55,
-   "day": -3.36,
+   "price": 117.83,
+   "day": -3.13,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -6.71,
+    "pct": -6.48,
     "since_listing": false
    },
    "1m": {
-    "pct": 20.97,
+    "pct": 21.26,
     "since_listing": true
    },
    "6m": {
-    "pct": 20.97,
+    "pct": 21.26,
     "since_listing": true
    },
    "1y": {
-    "pct": 20.97,
+    "pct": 21.26,
     "since_listing": true
    },
    "ytd": {
-    "pct": 20.97,
+    "pct": 21.26,
     "since_listing": true
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 127.5,
-   "day": -0.02,
+   "price": 128,
+   "day": 0.37,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,48 +625,50 @@
     }
    },
    "1w": {
-    "pct": -8.15,
+    "pct": -7.79,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.61,
+    "pct": -26.32,
     "since_listing": false
    },
    "6m": {
-    "pct": -37.86,
+    "pct": -37.62,
     "since_listing": false
    },
    "1y": {
-    "pct": -29.53,
+    "pct": -29.25,
     "since_listing": false
    },
    "ytd": {
-    "pct": -31.64,
+    "pct": -31.37,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   117.55,
-   1797245699
+   117.83,
+   1797246428
   ],
   "GLD": [
    337.23,
    1797244874
   ],
   "NVDA": [
-   127.5,
-   1797246149
+   128,
+   1797246412
   ],
   "QQQ": [
-   640.15,
-   1797245405
+   641.5,
+   1797246420
   ]
  },
  "ws": {
   "symbols": [
-   "NVDA"
+   "ANT",
+   "NVDA",
+   "QQQ"
   ],
   "error": null
  },
