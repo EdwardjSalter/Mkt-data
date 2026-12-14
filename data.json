@@ -1,6 +1,13 @@
 {
- "updated": 1797257663,
+ "updated": 1797257995,
  "news": [
+  {
+   "t": 1797256844,
+   "source": "CNBC",
+   "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "tag": "Macro"
+  },
   {
    "t": 1797246655,
    "source": "Reuters",
@@ -20,7 +27,14 @@
    "source": "Benzinga",
    "headline": "Vanda Pharmaceuticals, Anthropic, Johnson Outdoors And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
    "url": "https://finnhub.io/api/news?id=ecf27afb6916a901cfde95e3150ae97ac3fcfd5dc6281f2f9d71d301748afc42",
-   "tag": "ANT -3.4%"
+   "tag": "ANT -3.8%"
+  },
+  {
+   "t": 1797235811,
+   "source": "Benzinga",
+   "headline": "Bill Ackman Calls SpaceX 'Most Differentiated' Among OpenAI, Anthropic, Says He 'Wouldn't Bet Against' Elon Musk",
+   "url": "https://finnhub.io/api/news?id=c6e4d3b231c90dd0be3f070c237d4016f42c422718b8a656a1efdf2387f53794",
+   "tag": "ANT -3.8%"
   },
   {
    "t": 1797234624,
@@ -42,20 +56,6 @@
    "headline": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
    "url": "https://finnhub.io/api/news?id=7e6860af1fa155b565d8dc56e3dc8fbb315b75a70b713108c88e984ab7259cce",
    "tag": "ANT -3.6%"
-  },
-  {
-   "t": 1797200431,
-   "source": "Yahoo",
-   "headline": "TeraWulf Wins From Nscale\u2019s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
-   "url": "https://finnhub.io/api/news?id=da1fa4c88356e9e88c17bd66bc20438efe2d8ae19de8b0f7a42acb0920b5665f",
-   "tag": "ANT +4.7%"
-  },
-  {
-   "t": 1797197041,
-   "source": "Yahoo",
-   "headline": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031.",
-   "url": "https://finnhub.io/api/news?id=65d9c49bc0838785967e1590304a97a74e6d8c31947d30ac894ee68a29833bd0",
-   "tag": "ANT +4.7%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 642.11,
-   "day": 0.24,
+   "price": 641.76,
+   "day": 0.19,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -1.88,
+    "pct": -1.93,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.99,
+    "pct": -7.04,
     "since_listing": false
    },
    "6m": {
-    "pct": -10.98,
+    "pct": -11.03,
     "since_listing": false
    },
    "1y": {
-    "pct": 2.64,
+    "pct": 2.59,
     "since_listing": false
    },
    "ytd": {
-    "pct": 4.53,
+    "pct": 4.47,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46882.93,
-   "day": -2.1,
+   "price": 46835.54,
+   "day": -2.21,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.1,
+    "pct": -1.2,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.89,
+    "pct": -26.97,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.28,
+    "pct": -29.35,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.83,
+    "pct": -46.88,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.43,
+    "pct": -46.48,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 339.18,
-   "day": -0.47,
+   "price": 338.95,
+   "day": -0.54,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -2.23,
+    "pct": -2.29,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.12,
+    "pct": -7.18,
     "since_listing": false
    },
    "6m": {
-    "pct": -12.25,
+    "pct": -12.31,
     "since_listing": false
    },
    "1y": {
-    "pct": -13.75,
+    "pct": -13.81,
     "since_listing": false
    },
    "ytd": {
-    "pct": -14.42,
+    "pct": -14.47,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 117.5,
-   "day": -3.4,
+   "price": 117.06,
+   "day": -3.77,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -6.75,
+    "pct": -7.1,
     "since_listing": false
    },
    "1m": {
-    "pct": 20.92,
+    "pct": 20.47,
     "since_listing": true
    },
    "6m": {
-    "pct": 20.92,
+    "pct": 20.47,
     "since_listing": true
    },
    "1y": {
-    "pct": 20.92,
+    "pct": 20.47,
     "since_listing": true
    },
    "ytd": {
-    "pct": 20.92,
+    "pct": 20.47,
     "since_listing": true
    }
   },
@@ -648,20 +648,20 @@
  ],
  "pre": {
   "ANT": [
-   117.5,
-   1797257683
+   117.06,
+   1797258050
   ],
   "GLD": [
-   339.18,
-   1797257720
+   338.95,
+   1797258030
   ],
   "NVDA": [
    127.31,
    1797257698
   ],
   "QQQ": [
-   642.11,
-   1797257674
+   641.76,
+   1797258051
   ],
   "SPY": [
    707.69,
@@ -676,7 +676,6 @@
   "symbols": [
    "ANT",
    "GLD",
-   "NVDA",
    "QQQ"
   ],
   "error": null
