@@ -1,6 +1,13 @@
 {
- "updated": 1797220873,
+ "updated": 1797221060,
  "news": [
+  {
+   "t": 1797213413,
+   "source": "Reuters",
+   "headline": "Oil rebounds from four-month lows on fear of more Houthi attacks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797200431,
    "source": "Yahoo",
@@ -299,8 +306,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47381.01,
-   "day": -1.2,
+   "price": 47370.15,
+   "day": -1.21,
    "ma": {
     "3_8": {
      "side": "below",
@@ -324,23 +331,23 @@
     }
    },
    "1w": {
-    "pct": -0.05,
+    "pct": -0.07,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.11,
+    "pct": -26.13,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.52,
+    "pct": -28.54,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.26,
+    "pct": -46.28,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.86,
+    "pct": -45.87,
     "since_listing": false
    }
   },
