@@ -1,6 +1,13 @@
 {
- "updated": 1797251286,
+ "updated": 1797251533,
  "news": [
+  {
+   "t": 1797246655,
+   "source": "Reuters",
+   "headline": "Gold falls as rising oil prices stoke rate hike fears - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797245109,
    "source": "Reuters",
@@ -28,13 +35,6 @@
    "headline": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
    "url": "https://finnhub.io/api/news?id=7e6860af1fa155b565d8dc56e3dc8fbb315b75a70b713108c88e984ab7259cce",
    "tag": "ANT -3.5%"
-  },
-  {
-   "t": 1797220997,
-   "source": "Reuters",
-   "headline": "Gold slips on Fed rate-hike fears; inflation data in focus - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1797200431,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 640.85,
-   "day": 0.04,
+   "price": 640.63,
+   "day": 0.01,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -2.07,
+    "pct": -2.11,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.17,
+    "pct": -7.21,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.16,
+    "pct": -11.19,
     "since_listing": false
    },
    "1y": {
-    "pct": 2.44,
+    "pct": 2.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": 4.32,
+    "pct": 4.28,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46847.79,
-   "day": -1.7,
+   "price": 46784.15,
+   "day": -1.93,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.17,
+    "pct": -1.31,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.95,
+    "pct": -27.05,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.33,
+    "pct": -29.43,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.87,
+    "pct": -46.94,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.47,
+    "pct": -46.54,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 117.42,
-   "day": -3.47,
+   "price": 117.37,
+   "day": -3.51,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -6.81,
+    "pct": -6.85,
     "since_listing": false
    },
    "1m": {
-    "pct": 20.84,
+    "pct": 20.79,
     "since_listing": true
    },
    "6m": {
-    "pct": 20.84,
+    "pct": 20.79,
     "since_listing": true
    },
    "1y": {
-    "pct": 20.84,
+    "pct": 20.79,
     "since_listing": true
    },
    "ytd": {
-    "pct": 20.84,
+    "pct": 20.79,
     "since_listing": true
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 127.48,
-   "day": -0.04,
+   "price": 127.28,
+   "day": -0.2,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,49 +625,50 @@
     }
    },
    "1w": {
-    "pct": -8.16,
+    "pct": -8.31,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.62,
+    "pct": -26.74,
     "since_listing": false
    },
    "6m": {
-    "pct": -37.87,
+    "pct": -37.97,
     "since_listing": false
    },
    "1y": {
-    "pct": -29.54,
+    "pct": -29.65,
     "since_listing": false
    },
    "ytd": {
-    "pct": -31.65,
+    "pct": -31.75,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   117.42,
-   1797251060
+   117.37,
+   1797251582
   ],
   "GLD": [
    339.25,
    1797251305
   ],
   "NVDA": [
-   127.48,
-   1797251345
+   127.28,
+   1797251558
   ],
   "QQQ": [
-   640.85,
-   1797251089
+   640.63,
+   1797251585
   ]
  },
  "ws": {
   "symbols": [
-   "GLD",
-   "NVDA"
+   "ANT",
+   "NVDA",
+   "QQQ"
   ],
   "error": null
  },
