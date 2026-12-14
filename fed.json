@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:28:03+00:00",
+ "updated": "2026-12-14T09:43:03+00:00",
  "trade_date": "14 Dec 2026",
  "base": {
   "rate": 4.14,
@@ -54,10 +54,10 @@
   "code": "Z7",
   "month": "Dec 27",
   "q": "Dec 27\u2013Mar 28",
-  "price": 95.365,
-  "prior": null,
-  "rate": 4.635,
-  "chg": 0.0,
+  "price": 95.345,
+  "prior": 95.37,
+  "rate": 4.655,
+  "chg": -0.025,
   "traded": true
  },
  "peak": {
