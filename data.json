@@ -1,5 +1,5 @@
 {
- "updated": 1797208553,
+ "updated": 1797208739,
  "news": [
   {
    "t": 1797196529,
@@ -27,13 +27,6 @@
    "source": "Yahoo",
    "headline": "Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That\u2019s Great News for Alphabet",
    "url": "https://finnhub.io/api/news?id=e6abd328019e1e4ab5bed0e45bb5158365000d12dcbfcaf7909d781a7c1c79a1",
-   "tag": "ANT +4.7%"
-  },
-  {
-   "t": 1797122220,
-   "source": "Yahoo",
-   "headline": "Anthropic raises a red flag weeks before training its next model",
-   "url": "https://finnhub.io/api/news?id=29f109b6b17947e21639c0e20fbdab7478f041397f777c82a4afe17d7056b5ff",
    "tag": "ANT +4.7%"
   }
  ],
@@ -292,8 +285,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47791.43,
-   "day": 0.1,
+   "price": 47697,
+   "day": -0.15,
    "ma": {
     "3_8": {
      "side": "below",
@@ -317,23 +310,23 @@
     }
    },
    "1w": {
-    "pct": 0.82,
+    "pct": 0.62,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.47,
+    "pct": -25.62,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.91,
+    "pct": -28.05,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.8,
+    "pct": -45.91,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.39,
+    "pct": -45.49,
     "since_listing": false
    }
   },
