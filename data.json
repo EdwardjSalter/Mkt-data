@@ -1,5 +1,5 @@
 {
- "updated": 1797250544,
+ "updated": 1797250792,
  "news": [
   {
    "t": 1797245109,
@@ -13,7 +13,7 @@
    "source": "Yahoo",
    "headline": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
    "url": "https://finnhub.io/api/news?id=3a4a01380421c58457ebdf3bb45ca98543ac7416962f176d22d3823cdff5d447",
-   "tag": "ANT -3.0%"
+   "tag": "ANT -3.3%"
   },
   {
    "t": 1797233001,
@@ -27,7 +27,7 @@
    "source": "Yahoo",
    "headline": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
    "url": "https://finnhub.io/api/news?id=7e6860af1fa155b565d8dc56e3dc8fbb315b75a70b713108c88e984ab7259cce",
-   "tag": "ANT -3.0%"
+   "tag": "ANT -3.3%"
   },
   {
    "t": 1797220997,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46838.6,
-   "day": -1.81,
+   "price": 46828.16,
+   "day": -1.72,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.19,
+    "pct": -1.21,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.96,
+    "pct": -26.98,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.34,
+    "pct": -29.36,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.88,
+    "pct": -46.89,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.48,
+    "pct": -46.49,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 118,
-   "day": -2.99,
+   "price": 117.605,
+   "day": -3.32,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -6.35,
+    "pct": -6.66,
     "since_listing": false
    },
    "1m": {
-    "pct": 21.44,
+    "pct": 21.03,
     "since_listing": true
    },
    "6m": {
-    "pct": 21.44,
+    "pct": 21.03,
     "since_listing": true
    },
    "1y": {
-    "pct": 21.44,
+    "pct": 21.03,
     "since_listing": true
    },
    "ytd": {
-    "pct": 21.44,
+    "pct": 21.03,
     "since_listing": true
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 127.6,
-   "day": 0.05,
+   "price": 127.65,
+   "day": 0.09,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,39 +625,39 @@
     }
    },
    "1w": {
-    "pct": -8.08,
+    "pct": -8.04,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.55,
+    "pct": -26.52,
     "since_listing": false
    },
    "6m": {
-    "pct": -37.81,
+    "pct": -37.79,
     "since_listing": false
    },
    "1y": {
-    "pct": -29.48,
+    "pct": -29.45,
     "since_listing": false
    },
    "ytd": {
-    "pct": -31.58,
+    "pct": -31.55,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   118,
-   1797250592
+   117.605,
+   1797250841
   ],
   "GLD": [
    337.65,
    1797247189
   ],
   "NVDA": [
-   127.6,
-   1797250011
+   127.65,
+   1797250834
   ],
   "QQQ": [
    641.46,
@@ -667,7 +667,7 @@
  "ws": {
   "symbols": [
    "ANT",
-   "QQQ"
+   "NVDA"
   ],
   "error": null
  },
