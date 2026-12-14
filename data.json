@@ -1,11 +1,39 @@
 {
- "updated": 1797222832,
+ "updated": 1797244816,
  "news": [
   {
-   "t": 1797213413,
+   "t": 1797238848,
    "source": "Reuters",
-   "headline": "Oil rebounds from four-month lows on fear of more Houthi attacks - Reuters",
+   "headline": "Oil rebounds from 4-month lows on continued attacks in Middle East - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797234624,
+   "source": "Yahoo",
+   "headline": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
+   "url": "https://finnhub.io/api/news?id=3a4a01380421c58457ebdf3bb45ca98543ac7416962f176d22d3823cdff5d447",
+   "tag": "ANT -2.9%"
+  },
+  {
+   "t": 1797233001,
+   "source": "Reuters",
+   "headline": "Bank of England set to raise rates again to tackle Iran war inflation risks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797232017,
+   "source": "Yahoo",
+   "headline": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
+   "url": "https://finnhub.io/api/news?id=7e6860af1fa155b565d8dc56e3dc8fbb315b75a70b713108c88e984ab7259cce",
+   "tag": "ANT -2.9%"
+  },
+  {
+   "t": 1797220997,
+   "source": "Reuters",
+   "headline": "Gold slips on Fed rate-hike fears; inflation data in focus - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
    "tag": "Macro"
   },
   {
@@ -28,34 +56,13 @@
    "headline": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1797183320,
-   "source": "CNBC",
-   "headline": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-   "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797167700,
-   "source": "Yahoo",
-   "headline": "Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code",
-   "url": "https://finnhub.io/api/news?id=1ed3e717882efa0c74304d53d2574201cb92624bf72580fc923d5aad2d051a4b",
-   "tag": "ANT +4.7%"
-  },
-  {
-   "t": 1797167240,
-   "source": "Yahoo",
-   "headline": "Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That\u2019s Great News for Alphabet",
-   "url": "https://finnhub.io/api/news?id=e6abd328019e1e4ab5bed0e45bb5158365000d12dcbfcaf7909d781a7c1c79a1",
-   "tag": "ANT +4.7%"
   }
  ],
  "sofr": {
   "rate": 4.15,
   "date": "2026-12-10"
  },
- "session": "closed",
+ "session": "pre",
  "rows": [
   {
    "name": "Nasdaq 100",
@@ -306,7 +313,7 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47214.69,
+   "price": 46921.86,
    "day": -1.67,
    "ma": {
     "3_8": {
@@ -331,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.4,
+    "pct": -1.01,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.37,
+    "pct": -26.83,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.78,
+    "pct": -29.22,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.45,
+    "pct": -46.79,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.05,
+    "pct": -46.38,
     "since_listing": false
    }
   },
@@ -403,49 +410,49 @@
   {
    "name": "Gold",
    "note": "GLD ETF",
-   "state": "closed",
-   "price": 340.79,
-   "day": null,
+   "state": "pre",
+   "price": 337.23,
+   "day": -1.04,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 0,
+     "days": 1,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 65,
+     "days": 66,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 51,
+     "days": 52,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 61,
+     "days": 62,
      "more": true
     }
    },
    "1w": {
-    "pct": -1.76,
+    "pct": -2.79,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.68,
+    "pct": -7.65,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.84,
+    "pct": -12.76,
     "since_listing": false
    },
    "1y": {
-    "pct": -13.34,
+    "pct": -14.24,
     "since_listing": false
    },
    "ytd": {
-    "pct": -14.01,
+    "pct": -14.91,
     "since_listing": false
    }
   },
@@ -555,13 +562,13 @@
   {
    "name": "ANT",
    "note": "Anthropic",
-   "state": "closed",
-   "price": 121.64,
-   "day": null,
+   "state": "pre",
+   "price": 118.15,
+   "day": -2.87,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 9,
+     "days": 10,
      "more": true
     },
     "8_21": null,
@@ -569,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -3.46,
+    "pct": -6.23,
     "since_listing": false
    },
    "1m": {
-    "pct": 25.18,
+    "pct": 21.59,
     "since_listing": true
    },
    "6m": {
-    "pct": 25.18,
+    "pct": 21.59,
     "since_listing": true
    },
    "1y": {
-    "pct": 25.18,
+    "pct": 21.59,
     "since_listing": true
    },
    "ytd": {
-    "pct": 25.18,
+    "pct": 21.59,
     "since_listing": true
    }
   },
@@ -639,7 +646,22 @@
    }
   }
  ],
- "pre": {},
- "ws": null,
+ "pre": {
+  "ANT": [
+   118.15,
+   1797244832
+  ],
+  "GLD": [
+   337.23,
+   1797244874
+  ]
+ },
+ "ws": {
+  "symbols": [
+   "ANT",
+   "GLD"
+  ],
+  "error": null
+ },
  "errors": []
 }
