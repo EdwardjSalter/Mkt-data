@@ -1,5 +1,5 @@
 {
- "updated": 1797252877,
+ "updated": 1797253124,
  "news": [
   {
    "t": 1797246655,
@@ -20,7 +20,7 @@
    "source": "Yahoo",
    "headline": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
    "url": "https://finnhub.io/api/news?id=3a4a01380421c58457ebdf3bb45ca98543ac7416962f176d22d3823cdff5d447",
-   "tag": "ANT -3.5%"
+   "tag": "ANT -3.8%"
   },
   {
    "t": 1797233001,
@@ -34,7 +34,7 @@
    "source": "Yahoo",
    "headline": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
    "url": "https://finnhub.io/api/news?id=7e6860af1fa155b565d8dc56e3dc8fbb315b75a70b713108c88e984ab7259cce",
-   "tag": "ANT -3.5%"
+   "tag": "ANT -3.8%"
   },
   {
    "t": 1797200431,
@@ -59,8 +59,8 @@
   }
  ],
  "sofr": {
-  "rate": 4.15,
-  "date": "2026-12-10"
+  "rate": 4.13,
+  "date": "2026-12-11"
  },
  "session": "pre",
  "rows": [
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 641.55,
-   "day": 0.15,
+   "price": 641.78,
+   "day": 0.19,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -1.97,
+    "pct": -1.93,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.07,
+    "pct": -7.04,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.06,
+    "pct": -11.03,
     "since_listing": false
    },
    "1y": {
-    "pct": 2.55,
+    "pct": 2.59,
     "since_listing": false
    },
    "ytd": {
-    "pct": 4.43,
+    "pct": 4.47,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46867.61,
-   "day": -1.79,
+   "price": 46837.71,
+   "day": -1.95,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.13,
+    "pct": -1.19,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.92,
+    "pct": -26.96,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.3,
+    "pct": -29.34,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.85,
+    "pct": -46.88,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.44,
+    "pct": -46.48,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 117.37,
-   "day": -3.51,
+   "price": 117,
+   "day": -3.81,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": -6.85,
+    "pct": -7.14,
     "since_listing": false
    },
    "1m": {
-    "pct": 20.79,
+    "pct": 20.41,
     "since_listing": true
    },
    "6m": {
-    "pct": 20.79,
+    "pct": 20.41,
     "since_listing": true
    },
    "1y": {
-    "pct": 20.79,
+    "pct": 20.41,
     "since_listing": true
    },
    "ytd": {
-    "pct": 20.79,
+    "pct": 20.41,
     "since_listing": true
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 127.19,
-   "day": -0.27,
+   "price": 127.32,
+   "day": -0.16,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,47 +625,51 @@
     }
    },
    "1w": {
-    "pct": -8.37,
+    "pct": -8.28,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.79,
+    "pct": -26.71,
     "since_listing": false
    },
    "6m": {
-    "pct": -38.01,
+    "pct": -37.95,
     "since_listing": false
    },
    "1y": {
-    "pct": -29.7,
+    "pct": -29.63,
     "since_listing": false
    },
    "ytd": {
-    "pct": -31.8,
+    "pct": -31.73,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   117.37,
-   1797252572
+   117,
+   1797253157
   ],
   "GLD": [
    339.25,
    1797251305
   ],
   "NVDA": [
-   127.19,
-   1797252527
+   127.32,
+   1797253146
   ],
   "QQQ": [
-   641.55,
-   1797252552
+   641.78,
+   1797253184
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "ANT",
+   "NVDA",
+   "QQQ"
+  ],
   "error": null
  },
  "errors": []
