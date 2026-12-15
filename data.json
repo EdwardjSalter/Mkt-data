@@ -1,5 +1,5 @@
 {
- "updated": 1797326585,
+ "updated": 1797326832,
  "news": [
   {
    "t": 1797320520,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44645.01,
-   "day": -5.02,
+   "price": 44633.59,
+   "day": -4.88,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -5.9,
+    "pct": -5.93,
     "since_listing": false
    },
    "1m": {
-    "pct": -31.64,
+    "pct": -31.65,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.94,
+    "pct": -31.96,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.34,
+    "pct": -48.35,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.98,
+    "pct": -49.0,
     "since_listing": false
    }
   },
@@ -410,49 +410,49 @@
   {
    "name": "Gold",
    "note": "GLD ETF",
-   "state": "closed",
-   "price": 335.36,
-   "day": null,
+   "state": "pre",
+   "price": 338.92,
+   "day": 1.06,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 1,
+     "days": 2,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 66,
+     "days": 67,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 52,
+     "days": 53,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 62,
+     "days": 63,
      "more": true
     }
    },
    "1w": {
-    "pct": -3.18,
+    "pct": -2.15,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.65,
+    "pct": -4.65,
     "since_listing": false
    },
    "6m": {
-    "pct": -15.43,
+    "pct": -14.53,
     "since_listing": false
    },
    "1y": {
-    "pct": -15.19,
+    "pct": -14.29,
     "since_listing": false
    },
    "ytd": {
-    "pct": -15.38,
+    "pct": -14.48,
     "since_listing": false
    }
   },
@@ -654,10 +654,16 @@
   "QQQ": [
    636.54,
    1797326126
+  ],
+  "GLD": [
+   338.92,
+   1797326855
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "GLD"
+  ],
   "error": null
  },
  "errors": []
