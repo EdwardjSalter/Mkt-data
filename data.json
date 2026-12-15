@@ -1,5 +1,5 @@
 {
- "updated": 1797325058,
+ "updated": 1797325245,
  "news": [
   {
    "t": 1797320520,
@@ -14,6 +14,20 @@
    "headline": "Warren Buffett\u2019s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
    "url": "https://finnhub.io/api/news?id=c2a7418044830208751c98c8c17ad8fbded3d320b01aba8dabe4f5a27277e8e8",
    "tag": "NVDA -3.1%"
+  },
+  {
+   "t": 1797296154,
+   "source": "Yahoo",
+   "headline": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+   "url": "https://finnhub.io/api/news?id=20917ed444a3510e55f6b4c7f7b5cbc122cfab9d65f6a9dcf3808e3441736cda",
+   "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1797290091,
+   "source": "Yahoo",
+   "headline": "Wall Street bets on Anthropic widening its AI lead",
+   "url": "https://finnhub.io/api/news?id=9141d88b9a4a36c94fa647cfafd92d38447579c17263790289a80ee6f931fb04",
+   "tag": "ANT +2.7%"
   },
   {
    "t": 1797275973,
@@ -42,27 +56,13 @@
    "headline": "Fed's Musalem tells CNBC that interest rates need to rise - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmxKZTlFX0w5cHpFejMtRnZjSGlDazF6X1E3Rkl2bF9WQ0hpYmk3Z0c3X1NYaUJMU0h4Z3F3U0lFQmthNm5rNXh3b0dTblU3S1FnekpsU0NSeUhPM1VwYUVMQzd0ZDQtSGNmWmhiTG9BdXNoUV9YenJZZ28zU3BzQ1ZSRHA3TzB5WndaV0lDdzZ4NUd3UUZXa1FmWVE0M1dHaXc?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1797256844,
-   "source": "CNBC",
-   "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797252064,
-   "source": "Reuters",
-   "headline": "Oil rebounds from 4-month lows on continued attacks in Middle East - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
   "rate": 4.13,
   "date": "2026-12-11"
  },
- "session": "closed",
+ "session": "pre",
  "rows": [
   {
    "name": "Nasdaq 100",
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44581.82,
-   "day": -5.21,
+   "price": 44636.71,
+   "day": -4.87,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -6.04,
+    "pct": -5.92,
     "since_listing": false
    },
    "1m": {
-    "pct": -31.73,
+    "pct": -31.65,
     "since_listing": false
    },
    "6m": {
-    "pct": -32.04,
+    "pct": -31.96,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.41,
+    "pct": -48.35,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.05,
+    "pct": -48.99,
     "since_listing": false
    }
   },
@@ -562,13 +562,13 @@
   {
    "name": "ANT",
    "note": "Anthropic",
-   "state": "closed",
-   "price": 123.21,
-   "day": null,
+   "state": "pre",
+   "price": 126.54,
+   "day": 2.7,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 10,
+     "days": 11,
      "more": true
     },
     "8_21": null,
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 6.51,
+    "pct": 9.39,
     "since_listing": false
    },
    "1m": {
-    "pct": 26.8,
+    "pct": 30.23,
     "since_listing": true
    },
    "6m": {
-    "pct": 26.8,
+    "pct": 30.23,
     "since_listing": true
    },
    "1y": {
-    "pct": 26.8,
+    "pct": 30.23,
     "since_listing": true
    },
    "ytd": {
-    "pct": 26.8,
+    "pct": 30.23,
     "since_listing": true
    }
   },
@@ -646,7 +646,17 @@
    }
   }
  ],
- "pre": {},
- "ws": null,
+ "pre": {
+  "ANT": [
+   126.54,
+   1797325302
+  ]
+ },
+ "ws": {
+  "symbols": [
+   "ANT"
+  ],
+  "error": null
+ },
  "errors": []
 }
