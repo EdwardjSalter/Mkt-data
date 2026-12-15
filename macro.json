@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:31:23+00:00",
+ "updated": "2026-12-15T08:35:56+00:00",
  "groups": [
   {
    "title": "Headline inflation (CB target 2%)",
@@ -205,7 +205,6 @@
      "kind": "rate",
      "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
      "value": 2.5,
-     "stale": true,
      "last": "2026-10-29",
      "next": "2026-12-17"
     },
@@ -348,22 +347,22 @@
      "bbg": "UKAWMWHO",
      "kind": "yoy",
      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/kac3/lms",
-     "value": 3.6,
-     "prev": 3.8,
-     "period": "Sep 26",
-     "last": "2026-11-17",
-     "next": "2026-12-15"
+     "value": 3.3,
+     "prev": 3.7,
+     "period": "Oct 26",
+     "last": "2026-12-15",
+     "next": "2027-01-19"
     },
     {
      "name": "UK unemployment",
      "bbg": "UKUEILOR",
      "kind": "pct",
      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
-     "value": 4.6,
-     "prev": 4.7,
-     "period": "Aug 26",
-     "last": "2026-11-17",
-     "next": "2026-12-15"
+     "value": 4.7,
+     "prev": 4.6,
+     "period": "Sep 26",
+     "last": "2026-12-15",
+     "next": "2027-01-19"
     }
    ]
   }
