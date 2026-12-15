@@ -1,6 +1,13 @@
 {
- "updated": 1797328896,
+ "updated": 1797329144,
  "news": [
+  {
+   "t": 1797325958,
+   "source": "Reuters",
+   "headline": "UK job market softens ahead of BoE decision, data worries resurface - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNWk3X2NYblhMdmhIc1B6MlZXWnJBREI4SkZEa3V5ckVQUklhNE9oR25NcVRJTUNUQVUxZlVlY0p3UE1wcTRkVzB3dkNSQWFhZHdBbjJtYW5OSm5ka043a09GTG1KUVdTTmVDR3A0cGxUNHQ2bkRqbWhGQUNtellRakxreE0zR2lFbEpRRzgyZw?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797320520,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Reuters",
    "headline": "Saudi Arabia cuts oil production sharply in November - Reuters",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWhXcWNydDNIdl9Ld2l5WmJIRHpzV2wyOGtxVEU0NWdqZUI1N09lM2tST0h1MEFHdXZIanlzOWU0WU5LX1FHMGxQcmRaVmtILWpZR1VseE1ja2JBMXpwb3UwRFRqODFwN2xnRU1QejVjQzhGT2FwTWd5QUx0czRyU1V2UzlnUHF3T0dYU3IwTnpDaDA1QVQtQU9GWUJBVnJVbXY5RzZ3?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797259303,
-   "source": "Reuters",
-   "headline": "Fed's Musalem tells CNBC that interest rates need to rise - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmxKZTlFX0w5cHpFejMtRnZjSGlDazF6X1E3Rkl2bF9WQ0hpYmk3Z0c3X1NYaUJMU0h4Z3F3U0lFQmthNm5rNXh3b0dTblU3S1FnekpsU0NSeUhPM1VwYUVMQzd0ZDQtSGNmWmhiTG9BdXNoUV9YenJZZ28zU3BzQ1ZSRHA3TzB5WndaV0lDdzZ4NUd3UUZXa1FmWVE0M1dHaXc?oc=5",
    "tag": "Macro"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44943.52,
-   "day": -4.23,
+   "price": 45073.37,
+   "day": -3.87,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -5.27,
+    "pct": -5.0,
     "since_listing": false
    },
    "1m": {
-    "pct": -31.18,
+    "pct": -30.98,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.49,
+    "pct": -31.29,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.99,
+    "pct": -47.84,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.64,
+    "pct": -48.49,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 124.09,
-   "day": 0.38,
+   "price": 123.92,
+   "day": 0.24,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,23 +625,23 @@
     }
    },
    "1w": {
-    "pct": -5.18,
+    "pct": -5.31,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.8,
+    "pct": -23.91,
     "since_listing": false
    },
    "6m": {
-    "pct": -41.59,
+    "pct": -41.67,
     "since_listing": false
    },
    "1y": {
-    "pct": -29.1,
+    "pct": -29.2,
     "since_listing": false
    },
    "ytd": {
-    "pct": -33.46,
+    "pct": -33.55,
     "since_listing": false
    }
   }
@@ -660,12 +660,14 @@
    1797326855
   ],
   "NVDA": [
-   124.09,
-   1797328365
+   123.92,
+   1797329192
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "NVDA"
+  ],
   "error": null
  },
  "errors": []
