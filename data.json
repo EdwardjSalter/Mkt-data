@@ -1,5 +1,5 @@
 {
- "updated": 1797335506,
+ "updated": 1797335753,
  "news": [
   {
    "t": 1797325958,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45334.07,
-   "day": -3.38,
+   "price": 45335.93,
+   "day": -3.48,
    "ma": {
     "3_8": {
      "side": "below",
@@ -665,9 +665,7 @@
   ]
  },
  "ws": {
-  "symbols": [
-   "GLD"
-  ],
+  "symbols": [],
   "error": null
  },
  "errors": []
