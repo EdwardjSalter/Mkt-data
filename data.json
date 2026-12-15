@@ -1,6 +1,20 @@
 {
- "updated": 1797339656,
+ "updated": 1797339903,
  "news": [
+  {
+   "t": 1797337525,
+   "source": "Reuters",
+   "headline": "Gold gains 1% as US yields ease ahead of inflation data - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797326881,
+   "source": "Reuters",
+   "headline": "Oil prices edge lower on surplus concerns, even as Saudi Arabia cuts output - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797325958,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Oil steady, near 4-month lows on forecasts of oil surplus - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1797275973,
-   "source": "Reuters",
-   "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797265886,
-   "source": "Reuters",
-   "headline": "India, US likely to sign trade deal on Monday afternoon, ANI reports - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 638.83,
-   "day": 1.11,
+   "price": 638.92,
+   "day": 1.13,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -0.83,
+    "pct": -0.81,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.04,
+    "pct": -6.03,
     "since_listing": false
    },
    "6m": {
-    "pct": -14.14,
+    "pct": -14.12,
     "since_listing": false
    },
    "1y": {
-    "pct": 4.11,
+    "pct": 4.12,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.99,
+    "pct": 4.01,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45878.77,
-   "day": -2.04,
+   "price": 45944.83,
+   "day": -1.81,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.3,
+    "pct": -3.16,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.75,
+    "pct": -29.65,
     "since_listing": false
    },
    "6m": {
-    "pct": -30.06,
+    "pct": -29.96,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.91,
+    "pct": -46.84,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.57,
+    "pct": -47.5,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 123.8,
-   "day": 0.48,
+   "price": 124.16,
+   "day": 0.77,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 7.02,
+    "pct": 7.33,
     "since_listing": false
    },
    "1m": {
-    "pct": 27.41,
+    "pct": 27.78,
     "since_listing": true
    },
    "6m": {
-    "pct": 27.41,
+    "pct": 27.78,
     "since_listing": true
    },
    "1y": {
-    "pct": 27.41,
+    "pct": 27.78,
     "since_listing": true
    },
    "ytd": {
-    "pct": 27.41,
+    "pct": 27.78,
     "since_listing": true
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 124.48,
-   "day": 0.7,
+   "price": 124.4,
+   "day": 0.63,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,43 +625,43 @@
     }
    },
    "1w": {
-    "pct": -4.88,
+    "pct": -4.94,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.56,
+    "pct": -23.61,
     "since_listing": false
    },
    "6m": {
-    "pct": -41.41,
+    "pct": -41.45,
     "since_listing": false
    },
    "1y": {
-    "pct": -28.88,
+    "pct": -28.92,
     "since_listing": false
    },
    "ytd": {
-    "pct": -33.25,
+    "pct": -33.3,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   123.8,
-   1797339699
+   124.16,
+   1797339947
   ],
   "QQQ": [
-   638.83,
-   1797339456
+   638.92,
+   1797339908
   ],
   "GLD": [
    339.42,
    1797339462
   ],
   "NVDA": [
-   124.48,
-   1797339450
+   124.4,
+   1797339934
   ],
   "SPY": [
    703.46,
@@ -674,7 +674,9 @@
  },
  "ws": {
   "symbols": [
-   "ANT"
+   "ANT",
+   "NVDA",
+   "QQQ"
   ],
   "error": null
  },
