@@ -1,5 +1,5 @@
 {
- "updated": 1797325245,
+ "updated": 1797325493,
  "news": [
   {
    "t": 1797320520,
@@ -67,49 +67,49 @@
   {
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
-   "state": "closed",
-   "price": 631.8,
-   "day": null,
+   "state": "pre",
+   "price": 636.95,
+   "day": 0.82,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 5,
+     "days": 6,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 40,
+     "days": 41,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 28,
+     "days": 29,
      "more": false
     },
     "50_200": {
-     "side": "above",
-     "days": 62,
-     "more": true
+     "side": "below",
+     "days": 0,
+     "more": false
     }
    },
    "1w": {
-    "pct": -1.92,
+    "pct": -1.12,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.07,
+    "pct": -6.32,
     "since_listing": false
    },
    "6m": {
-    "pct": -15.08,
+    "pct": -14.39,
     "since_listing": false
    },
    "1y": {
-    "pct": 2.96,
+    "pct": 3.8,
     "since_listing": false
    },
    "ytd": {
-    "pct": 2.85,
+    "pct": 3.69,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44636.71,
-   "day": -4.87,
+   "price": 44681.29,
+   "day": -4.68,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -5.92,
+    "pct": -5.83,
     "since_listing": false
    },
    "1m": {
-    "pct": -31.65,
+    "pct": -31.58,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.96,
+    "pct": -31.89,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.35,
+    "pct": -48.3,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.99,
+    "pct": -48.94,
     "since_listing": false
    }
   },
@@ -650,11 +650,15 @@
   "ANT": [
    126.54,
    1797325302
+  ],
+  "QQQ": [
+   636.95,
+   1797325499
   ]
  },
  "ws": {
   "symbols": [
-   "ANT"
+   "QQQ"
   ],
   "error": null
  },
