@@ -1,6 +1,20 @@
 {
- "updated": 1797408738,
+ "updated": 1797408924,
  "news": [
+  {
+   "t": 1797407076,
+   "source": "Yahoo",
+   "headline": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports \u2014 Nvidia Misses BofA\u2019s Top 5 For 2027",
+   "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d",
+   "tag": "NVDA -3.6%"
+  },
+  {
+   "t": 1797406041,
+   "source": "Yahoo",
+   "headline": "Nvidia\u2019s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight \u2014 Lutnick Defends Export Controls",
+   "url": "https://finnhub.io/api/news?id=f378f07b124cfef1aedad7c1244a657f2106695129901a04d3e235811742ab8e",
+   "tag": "NVDA -3.6%"
+  },
   {
    "t": 1797398402,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
    "url": "https://finnhub.io/api/news?id=5456536b1f85d3d1b56d06cc3baab521be40efd24564e06326d6f912a6fbd232",
    "tag": "ANT +4.9%"
-  },
-  {
-   "t": 1797371521,
-   "source": "Yahoo",
-   "headline": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic",
-   "url": "https://finnhub.io/api/news?id=1f4e71e5d0bf39c260a7c8fbd36cd328395ca4b14f1bfb961af4b4c3d75ce06f",
-   "tag": "ANT +4.9%"
-  },
-  {
-   "t": 1797366463,
-   "source": "Reuters",
-   "headline": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44421.82,
-   "day": 0.82,
+   "price": 44388.19,
+   "day": 0.73,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -11.16,
+    "pct": -11.23,
     "since_listing": false
    },
    "1m": {
-    "pct": -31.51,
+    "pct": -31.56,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.04,
+    "pct": -31.09,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.43,
+    "pct": -49.47,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.24,
+    "pct": -49.28,
     "since_listing": false
    }
   },
