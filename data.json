@@ -1,5 +1,5 @@
 {
- "updated": 1797412106,
+ "updated": 1797412352,
  "news": [
   {
    "t": 1797407076,
@@ -48,14 +48,14 @@
    "source": "SeekingAlpha",
    "headline": "Market Brief: Anthropic's First Major Unlock Meets The Index Buyers",
    "url": "https://finnhub.io/api/news?id=7a80987a188e6e250c83bc0196968ced19902eafbc3e7ed5fdbd61d7237b7078",
-   "tag": "ANT +4.2%"
+   "tag": "ANT +3.9%"
   },
   {
    "t": 1797378893,
    "source": "Yahoo",
    "headline": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
    "url": "https://finnhub.io/api/news?id=5456536b1f85d3d1b56d06cc3baab521be40efd24564e06326d6f912a6fbd232",
-   "tag": "ANT +4.2%"
+   "tag": "ANT +3.9%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44181.81,
-   "day": -1.1,
+   "price": 44185.1,
+   "day": -1.13,
    "ma": {
     "3_8": {
      "side": "below",
@@ -342,7 +342,7 @@
     "since_listing": false
    },
    "1m": {
-    "pct": -31.88,
+    "pct": -31.87,
     "since_listing": false
    },
    "6m": {
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 134.63,
-   "day": 4.19,
+   "price": 134.3,
+   "day": 3.93,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 15.27,
+    "pct": 14.98,
     "since_listing": false
    },
    "1m": {
-    "pct": 38.55,
+    "pct": 38.21,
     "since_listing": true
    },
    "6m": {
-    "pct": 38.55,
+    "pct": 38.21,
     "since_listing": true
    },
    "1y": {
-    "pct": 38.55,
+    "pct": 38.21,
     "since_listing": true
    },
    "ytd": {
-    "pct": 38.55,
+    "pct": 38.21,
     "since_listing": true
    }
   },
@@ -648,8 +648,8 @@
  ],
  "pre": {
   "ANT": [
-   134.63,
-   1797411879
+   134.3,
+   1797412403
   ],
   "QQQ": [
    634.17,
@@ -666,8 +666,7 @@
  },
  "ws": {
   "symbols": [
-   "GLD",
-   "QQQ"
+   "ANT"
   ],
   "error": null
  },
