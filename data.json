@@ -1,5 +1,5 @@
 {
- "updated": 1797411613,
+ "updated": 1797411860,
  "news": [
   {
    "t": 1797407076,
@@ -48,14 +48,14 @@
    "source": "SeekingAlpha",
    "headline": "Market Brief: Anthropic's First Major Unlock Meets The Index Buyers",
    "url": "https://finnhub.io/api/news?id=7a80987a188e6e250c83bc0196968ced19902eafbc3e7ed5fdbd61d7237b7078",
-   "tag": "ANT +3.7%"
+   "tag": "ANT +4.2%"
   },
   {
    "t": 1797378893,
    "source": "Yahoo",
    "headline": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
    "url": "https://finnhub.io/api/news?id=5456536b1f85d3d1b56d06cc3baab521be40efd24564e06326d6f912a6fbd232",
-   "tag": "ANT +3.7%"
+   "tag": "ANT +4.2%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 633.89,
-   "day": 1.17,
+   "price": 634.34,
+   "day": 1.25,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -2.44,
+    "pct": -2.37,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.77,
+    "pct": -6.7,
     "since_listing": false
    },
    "6m": {
-    "pct": -13.15,
+    "pct": -13.09,
     "since_listing": false
    },
    "1y": {
-    "pct": 3.82,
+    "pct": 3.9,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.19,
+    "pct": 3.26,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44271.46,
-   "day": -0.91,
+   "price": 44183.18,
+   "day": -1.1,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -11.46,
+    "pct": -11.64,
     "since_listing": false
    },
    "1m": {
-    "pct": -31.74,
+    "pct": -31.87,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.27,
+    "pct": -31.41,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.6,
+    "pct": -49.7,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.41,
+    "pct": -49.51,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 133.97,
-   "day": 3.68,
+   "price": 134.63,
+   "day": 4.19,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 14.7,
+    "pct": 15.27,
     "since_listing": false
    },
    "1m": {
-    "pct": 37.87,
+    "pct": 38.55,
     "since_listing": true
    },
    "6m": {
-    "pct": 37.87,
+    "pct": 38.55,
     "since_listing": true
    },
    "1y": {
-    "pct": 37.87,
+    "pct": 38.55,
     "since_listing": true
    },
    "ytd": {
-    "pct": 37.87,
+    "pct": 38.55,
     "since_listing": true
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 121.28,
-   "day": 1.73,
+   "price": 121.4,
+   "day": 1.83,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,39 +625,39 @@
     }
    },
    "1w": {
-    "pct": -6.61,
+    "pct": -6.51,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.53,
+    "pct": -25.45,
     "since_listing": false
    },
    "6m": {
-    "pct": -41.53,
+    "pct": -41.47,
     "since_listing": false
    },
    "1y": {
-    "pct": -31.2,
+    "pct": -31.14,
     "since_listing": false
    },
    "ytd": {
-    "pct": -34.97,
+    "pct": -34.91,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   133.97,
-   1797411651
+   134.63,
+   1797411879
   ],
   "QQQ": [
-   633.89,
-   1797411653
+   634.34,
+   1797411864
   ],
   "NVDA": [
-   121.28,
-   1797411657
+   121.4,
+   1797411862
   ]
  },
  "ws": {
