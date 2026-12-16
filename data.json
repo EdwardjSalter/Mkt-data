@@ -1,6 +1,20 @@
 {
- "updated": 1797457359,
+ "updated": 1797462097,
  "news": [
+  {
+   "t": 1797457141,
+   "source": "Yahoo",
+   "headline": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now.",
+   "url": "https://finnhub.io/api/news?id=971044b27f42ad32327fce65d6f0060c432d254e94f4f15a09815edabeb94477",
+   "tag": "NVDA +3.4%"
+  },
+  {
+   "t": 1797456780,
+   "source": "Yahoo",
+   "headline": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
+   "url": "https://finnhub.io/api/news?id=7ded866927ea83ef5d81c234fb88dec077646c819ee20fdb5f9ab8f42ef938bd",
+   "tag": "NVDA +3.4%"
+  },
   {
    "t": 1797452154,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - Reuters",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1797425849,
-   "source": "SeekingAlpha",
-   "headline": "What Happens To Anthropic In 2027: TheTechTalk Podcast Episode 4",
-   "url": "https://finnhub.io/api/news?id=afaa0b07d225e8585a65a9685ca8a2f0a0b1a78ff73de31d0656ca6609d199ba",
-   "tag": "ANT +2.3%"
-  },
-  {
-   "t": 1797424809,
-   "source": "SeekingAlpha",
-   "headline": "Anthropic: The Ride Has Just Begun",
-   "url": "https://finnhub.io/api/news?id=f3893abd7b505db3d05354ec14e3d301340da56125973a3e2665c9c0b1449ec0",
-   "tag": "ANT +2.3%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44036.79,
-   "day": -2.73,
+   "price": 43967.19,
+   "day": -2.29,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -11.93,
+    "pct": -12.07,
     "since_listing": false
    },
    "1m": {
-    "pct": -32.1,
+    "pct": -32.21,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.64,
+    "pct": -31.75,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.87,
+    "pct": -49.95,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.68,
+    "pct": -49.76,
     "since_listing": false
    }
   },
