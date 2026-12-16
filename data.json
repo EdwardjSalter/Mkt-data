@@ -1,5 +1,5 @@
 {
- "updated": 1797411860,
+ "updated": 1797412106,
  "news": [
   {
    "t": 1797407076,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 634.34,
-   "day": 1.25,
+   "price": 634.17,
+   "day": 1.22,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -2.37,
+    "pct": -2.39,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.7,
+    "pct": -6.72,
     "since_listing": false
    },
    "6m": {
-    "pct": -13.09,
+    "pct": -13.11,
     "since_listing": false
    },
    "1y": {
-    "pct": 3.9,
+    "pct": 3.87,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.26,
+    "pct": 3.23,
     "since_listing": false
    }
   },
@@ -313,7 +313,7 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44183.18,
+   "price": 44181.81,
    "day": -1.1,
    "ma": {
     "3_8": {
@@ -342,7 +342,7 @@
     "since_listing": false
    },
    "1m": {
-    "pct": -31.87,
+    "pct": -31.88,
     "since_listing": false
    },
    "6m": {
@@ -410,49 +410,49 @@
   {
    "name": "Gold",
    "note": "GLD ETF",
-   "state": "closed",
-   "price": 339.13,
-   "day": null,
+   "state": "pre",
+   "price": 335.49,
+   "day": -1.07,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 2,
+     "days": 3,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 67,
+     "days": 68,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 53,
+     "days": 54,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 63,
+     "days": 64,
      "more": true
     }
    },
    "1w": {
-    "pct": -1.59,
+    "pct": -2.65,
     "since_listing": false
    },
    "1m": {
-    "pct": -4.59,
+    "pct": -5.62,
     "since_listing": false
    },
    "6m": {
-    "pct": -14.71,
+    "pct": -15.63,
     "since_listing": false
    },
    "1y": {
-    "pct": -14.32,
+    "pct": -15.24,
     "since_listing": false
    },
    "ytd": {
-    "pct": -14.43,
+    "pct": -15.35,
     "since_listing": false
    }
   },
@@ -652,18 +652,21 @@
    1797411879
   ],
   "QQQ": [
-   634.34,
-   1797411864
+   634.17,
+   1797412143
   ],
   "NVDA": [
    121.4,
    1797411862
+  ],
+  "GLD": [
+   335.49,
+   1797412124
   ]
  },
  "ws": {
   "symbols": [
-   "ANT",
-   "NVDA",
+   "GLD",
    "QQQ"
   ],
   "error": null
