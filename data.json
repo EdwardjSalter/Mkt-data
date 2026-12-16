@@ -1,5 +1,5 @@
 {
- "updated": 1797413420,
+ "updated": 1797413666,
  "news": [
   {
    "t": 1797407076,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 43826.11,
-   "day": -2.02,
+   "price": 43891,
+   "day": -1.85,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -12.35,
+    "pct": -12.22,
     "since_listing": false
    },
    "1m": {
-    "pct": -32.43,
+    "pct": -32.33,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.97,
+    "pct": -31.87,
     "since_listing": false
    },
    "1y": {
-    "pct": -50.11,
+    "pct": -50.04,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.92,
+    "pct": -49.84,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 121.35,
-   "day": 1.79,
+   "price": 121.36,
+   "day": 1.8,
    "ma": {
     "3_8": {
      "side": "below",
@@ -656,8 +656,8 @@
    1797412722
   ],
   "NVDA": [
-   121.35,
-   1797413427
+   121.36,
+   1797413678
   ],
   "GLD": [
    334.97,
@@ -666,8 +666,6 @@
  },
  "ws": {
   "symbols": [
-   "ANT",
-   "GLD",
    "NVDA"
   ],
   "error": null
