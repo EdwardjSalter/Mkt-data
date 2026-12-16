@@ -1,5 +1,5 @@
 {
- "updated": 1797414651,
+ "updated": 1797414897,
  "news": [
   {
    "t": 1797407076,
@@ -48,14 +48,14 @@
    "source": "SeekingAlpha",
    "headline": "Market Brief: Anthropic's First Major Unlock Meets The Index Buyers",
    "url": "https://finnhub.io/api/news?id=7a80987a188e6e250c83bc0196968ced19902eafbc3e7ed5fdbd61d7237b7078",
-   "tag": "ANT +3.5%"
+   "tag": "ANT +3.3%"
   },
   {
    "t": 1797378893,
    "source": "Yahoo",
    "headline": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
    "url": "https://finnhub.io/api/news?id=5456536b1f85d3d1b56d06cc3baab521be40efd24564e06326d6f912a6fbd232",
-   "tag": "ANT +3.5%"
+   "tag": "ANT +3.3%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 43873.91,
-   "day": -2.16,
+   "price": 43861.2,
+   "day": -2.28,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -12.26,
+    "pct": -12.28,
     "since_listing": false
    },
    "1m": {
-    "pct": -32.35,
+    "pct": -32.37,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.89,
+    "pct": -31.91,
     "since_listing": false
    },
    "1y": {
-    "pct": -50.05,
+    "pct": -50.07,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.86,
+    "pct": -49.88,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 133.79,
-   "day": 3.54,
+   "price": 133.54,
+   "day": 3.34,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 14.55,
+    "pct": 14.33,
     "since_listing": false
    },
    "1m": {
-    "pct": 37.69,
+    "pct": 37.43,
     "since_listing": true
    },
    "6m": {
-    "pct": 37.69,
+    "pct": 37.43,
     "since_listing": true
    },
    "1y": {
-    "pct": 37.69,
+    "pct": 37.43,
     "since_listing": true
    },
    "ytd": {
-    "pct": 37.69,
+    "pct": 37.43,
     "since_listing": true
    }
   },
@@ -648,8 +648,8 @@
  ],
  "pre": {
   "ANT": [
-   133.79,
-   1797414418
+   133.54,
+   1797414913
   ],
   "QQQ": [
    633.75,
@@ -665,7 +665,9 @@
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "ANT"
+  ],
   "error": null
  },
  "errors": []
