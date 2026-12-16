@@ -1,6 +1,13 @@
 {
- "updated": 1797454832,
+ "updated": 1797455020,
  "news": [
+  {
+   "t": 1797452154,
+   "source": "Reuters",
+   "headline": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797450454,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "SeekingAlpha",
    "headline": "Anthropic: The Ride Has Just Begun",
    "url": "https://finnhub.io/api/news?id=f3893abd7b505db3d05354ec14e3d301340da56125973a3e2665c9c0b1449ec0",
-   "tag": "ANT +2.3%"
-  },
-  {
-   "t": 1797419612,
-   "source": "SeekingAlpha",
-   "headline": "Anthropic: Hypergrowth Cannot Hide These Risks Forever",
-   "url": "https://finnhub.io/api/news?id=c26f40bd6ef3bd3f4695b68b77997b5689ca1fc635a6310ca253ec899d74d610",
    "tag": "ANT +2.3%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 43782.28,
-   "day": -3.67,
+   "price": 43829.71,
+   "day": -3.41,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -12.44,
+    "pct": -12.35,
     "since_listing": false
    },
    "1m": {
-    "pct": -32.49,
+    "pct": -32.42,
     "since_listing": false
    },
    "6m": {
-    "pct": -32.03,
+    "pct": -31.96,
     "since_listing": false
    },
    "1y": {
-    "pct": -50.16,
+    "pct": -50.11,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.97,
+    "pct": -49.91,
     "since_listing": false
    }
   },
