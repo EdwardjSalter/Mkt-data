@@ -1,5 +1,5 @@
 {
- "updated": 1797407356,
+ "updated": 1797407542,
  "news": [
   {
    "t": 1797398402,
@@ -30,6 +30,13 @@
    "tag": "NVDA -3.6%"
   },
   {
+   "t": 1797388200,
+   "source": "SeekingAlpha",
+   "headline": "Market Brief: Anthropic's First Major Unlock Meets The Index Buyers",
+   "url": "https://finnhub.io/api/news?id=7a80987a188e6e250c83bc0196968ced19902eafbc3e7ed5fdbd61d7237b7078",
+   "tag": "ANT +4.9%"
+  },
+  {
    "t": 1797378893,
    "source": "Yahoo",
    "headline": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
@@ -48,13 +55,6 @@
    "source": "Reuters",
    "headline": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797364558,
-   "source": "CNBC",
-   "headline": "How falling oil prices can take pressure off the Fed and help stocks",
-   "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
    "tag": "Macro"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44399.59,
-   "day": 0.17,
+   "price": 44537.27,
+   "day": 0.66,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -11.21,
+    "pct": -10.93,
     "since_listing": false
    },
    "1m": {
-    "pct": -31.54,
+    "pct": -31.33,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.08,
+    "pct": -30.86,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.46,
+    "pct": -49.3,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.26,
+    "pct": -49.11,
     "since_listing": false
    }
   },
