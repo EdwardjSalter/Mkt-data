@@ -1,6 +1,20 @@
 {
- "updated": 1797401508,
+ "updated": 1797401694,
  "news": [
+  {
+   "t": 1797398402,
+   "source": "Yahoo",
+   "headline": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
+   "url": "https://finnhub.io/api/news?id=00a3e18d3def7ca4745578c916a77a7adc7c3fc863872161a4cb7c91116dc0b3",
+   "tag": "NVDA -3.6%"
+  },
+  {
+   "t": 1797397380,
+   "source": "Yahoo",
+   "headline": "Bank of America aggressively revamps Nvidia stock target for 2027",
+   "url": "https://finnhub.io/api/news?id=dcf145e96f3193921f619e197281a1c43169c449d1ad36d753c894db3461c221",
+   "tag": "NVDA -3.6%"
+  },
   {
    "t": 1797392751,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "CNBC",
    "headline": "How falling oil prices can take pressure off the Fed and help stocks",
    "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797362362,
-   "source": "Reuters",
-   "headline": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797325958,
-   "source": "Reuters",
-   "headline": "UK job market softens ahead of BoE decision, data worries resurface - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNWk3X2NYblhMdmhIc1B6MlZXWnJBREI4SkZEa3V5ckVQUklhNE9oR25NcVRJTUNUQVUxZlVlY0p3UE1wcTRkVzB3dkNSQWFhZHdBbjJtYW5OSm5ka043a09GTG1KUVdTTmVDR3A0cGxUNHQ2bkRqbWhGQUNtellRakxreE0zR2lFbEpRRzgyZw?oc=5",
    "tag": "Macro"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44739.46,
-   "day": 1.02,
+   "price": 44717.17,
+   "day": 0.76,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -10.53,
+    "pct": -10.57,
     "since_listing": false
    },
    "1m": {
-    "pct": -31.02,
+    "pct": -31.05,
     "since_listing": false
    },
    "6m": {
-    "pct": -30.55,
+    "pct": -30.58,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.07,
+    "pct": -49.09,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.87,
+    "pct": -48.9,
     "since_listing": false
    }
   },
