@@ -1,6 +1,13 @@
 {
- "updated": 1797471068,
+ "updated": 1797471256,
  "news": [
+  {
+   "t": 1797466525,
+   "source": "Reuters",
+   "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797465005,
    "source": "Yahoo",
@@ -21,13 +28,6 @@
    "headline": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
    "url": "https://finnhub.io/api/news?id=62859701a0a7fb7ea71cf3be417513423576c7a654a1823624cbf7f034fb7dc0",
    "tag": "NVDA +3.4%"
-  },
-  {
-   "t": 1797461761,
-   "source": "Reuters",
-   "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1797457141,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44770.6,
-   "day": 0.54,
+   "price": 44764.53,
+   "day": 0.36,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.61,
+    "pct": -4.62,
     "since_listing": false
    },
    "1m": {
-    "pct": -31.01,
+    "pct": -31.02,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.82,
+    "pct": -28.83,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.03,
+    "pct": -48.04,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.84,
+    "pct": -48.85,
     "since_listing": false
    }
   },
