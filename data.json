@@ -1,5 +1,5 @@
 {
- "updated": 1797512277,
+ "updated": 1797512524,
  "news": [
   {
    "t": 1797509313,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal",
    "url": "https://finnhub.io/api/news?id=5c63782bf7ebad6dc55803dc3b8055b625b5d24ffec668c16b3ea6b9f38e8f56",
-   "tag": "NVDA +4.8%"
+   "tag": "NVDA +5.0%"
   },
   {
    "t": 1797507902,
    "source": "Yahoo",
    "headline": "Is Nvidia Stock Worth Buying Right Now?",
    "url": "https://finnhub.io/api/news?id=93342a7241f35a0d891688399231ee44a4159f162ed9a39757e66cb55c5f8172",
-   "tag": "NVDA +4.8%"
+   "tag": "NVDA +5.0%"
   },
   {
    "t": 1797507538,
@@ -59,8 +59,8 @@
   }
  ],
  "sofr": {
-  "rate": 4.2,
-  "date": "2026-12-15"
+  "rate": 4.18,
+  "date": "2026-12-16"
  },
  "session": "pre",
  "rows": [
@@ -117,8 +117,8 @@
    "name": "S&P 500",
    "note": "SPY ETF",
    "state": "pre",
-   "price": 705.3,
-   "day": 1.31,
+   "price": 705.54,
+   "day": 1.35,
    "ma": {
     "3_8": {
      "side": "below",
@@ -142,23 +142,23 @@
     }
    },
    "1w": {
-    "pct": -2.68,
+    "pct": -2.65,
     "since_listing": false
    },
    "1m": {
-    "pct": -4.68,
+    "pct": -4.65,
     "since_listing": false
    },
    "6m": {
-    "pct": -4.81,
+    "pct": -4.78,
     "since_listing": false
    },
    "1y": {
-    "pct": 3.89,
+    "pct": 3.93,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.43,
+    "pct": 3.46,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45618.69,
-   "day": 3.32,
+   "price": 45530.15,
+   "day": 3.26,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.8,
+    "pct": -2.99,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.7,
+    "pct": -29.84,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.47,
+    "pct": -27.61,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.04,
+    "pct": -47.15,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.87,
+    "pct": -47.97,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 129.23,
-   "day": 4.83,
+   "price": 129.43,
+   "day": 4.99,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,23 +625,23 @@
     }
    },
    "1w": {
-    "pct": -2.7,
+    "pct": -2.55,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.23,
+    "pct": -17.11,
     "since_listing": false
    },
    "6m": {
-    "pct": -36.85,
+    "pct": -36.76,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.28,
+    "pct": -27.17,
     "since_listing": false
    },
    "ytd": {
-    "pct": -30.71,
+    "pct": -30.6,
     "since_listing": false
    }
   }
@@ -652,12 +652,12 @@
    1797512088
   ],
   "NVDA": [
-   129.23,
-   1797512333
+   129.43,
+   1797512583
   ],
   "SPY": [
-   705.3,
-   1797510046
+   705.54,
+   1797512568
   ],
   "USO": [
    135.05,
@@ -678,8 +678,8 @@
  },
  "ws": {
   "symbols": [
-   "ANT",
-   "NVDA"
+   "NVDA",
+   "SPY"
   ],
   "error": null
  },
