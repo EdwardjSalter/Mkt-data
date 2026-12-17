@@ -1,6 +1,13 @@
 {
- "updated": 1797465834,
+ "updated": 1797466022,
  "news": [
+  {
+   "t": 1797461761,
+   "source": "Reuters",
+   "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797457141,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship",
    "url": "https://finnhub.io/api/news?id=293b981e7fab1be89a0fa28fde68146e023b8efbd68d10109b63a96d0b5c3645",
    "tag": "NVDA +3.2%"
-  },
-  {
-   "t": 1797440417,
-   "source": "Reuters",
-   "headline": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44020,
-   "day": -0.9,
+   "price": 44000.01,
+   "day": -0.78,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -6.21,
+    "pct": -6.25,
     "since_listing": false
    },
    "1m": {
-    "pct": -32.17,
+    "pct": -32.2,
     "since_listing": false
    },
    "6m": {
-    "pct": -30.01,
+    "pct": -30.04,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.9,
+    "pct": -48.92,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.7,
+    "pct": -49.72,
     "since_listing": false
    }
   },
