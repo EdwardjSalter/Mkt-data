@@ -1,5 +1,5 @@
 {
- "updated": 1797478248,
+ "updated": 1797478436,
  "news": [
   {
    "t": 1797471481,
@@ -7,6 +7,13 @@
    "headline": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027.",
    "url": "https://finnhub.io/api/news?id=1c49e69a25a06ebe79033f7aff03411fb229d1315d36dcd4381dad2ff467cbc1",
    "tag": "NVDA +3.4%"
+  },
+  {
+   "t": 1797470898,
+   "source": "Reuters",
+   "headline": "Oil prices rise as Middle East tanker attacks revive supply concerns - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+   "tag": "Macro"
   },
   {
    "t": 1797469955,
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now.",
    "url": "https://finnhub.io/api/news?id=971044b27f42ad32327fce65d6f0060c432d254e94f4f15a09815edabeb94477",
-   "tag": "NVDA +3.4%"
-  },
-  {
-   "t": 1797456780,
-   "source": "Yahoo",
-   "headline": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
-   "url": "https://finnhub.io/api/news?id=7ded866927ea83ef5d81c234fb88dec077646c819ee20fdb5f9ab8f42ef938bd",
    "tag": "NVDA +3.4%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44899.54,
-   "day": 0.5,
+   "price": 44901.16,
+   "day": 0.28,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,7 +338,7 @@
     }
    },
    "1w": {
-    "pct": -4.34,
+    "pct": -4.33,
     "since_listing": false
    },
    "1m": {
