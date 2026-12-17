@@ -1,5 +1,5 @@
 {
- "updated": 1797511286,
+ "updated": 1797511533,
  "news": [
   {
    "t": 1797509313,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal",
    "url": "https://finnhub.io/api/news?id=5c63782bf7ebad6dc55803dc3b8055b625b5d24ffec668c16b3ea6b9f38e8f56",
-   "tag": "NVDA +4.9%"
+   "tag": "NVDA +5.0%"
   },
   {
    "t": 1797507902,
    "source": "Yahoo",
    "headline": "Is Nvidia Stock Worth Buying Right Now?",
    "url": "https://finnhub.io/api/news?id=93342a7241f35a0d891688399231ee44a4159f162ed9a39757e66cb55c5f8172",
-   "tag": "NVDA +4.9%"
+   "tag": "NVDA +5.0%"
   },
   {
    "t": 1797507538,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 651.59,
-   "day": 1.98,
+   "price": 651.66,
+   "day": 1.99,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -0.32,
+    "pct": -0.31,
     "since_listing": false
    },
    "1m": {
-    "pct": -1.54,
+    "pct": -1.52,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.82,
+    "pct": -9.81,
     "since_listing": false
    },
    "1y": {
-    "pct": 6.51,
+    "pct": 6.52,
     "since_listing": false
    },
    "ytd": {
-    "pct": 6.07,
+    "pct": 6.08,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45764.37,
-   "day": 3.47,
+   "price": 45739.85,
+   "day": 3.36,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.49,
+    "pct": -2.55,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.48,
+    "pct": -29.52,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.24,
+    "pct": -27.28,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.87,
+    "pct": -46.9,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.7,
+    "pct": -47.73,
     "since_listing": false
    }
   },
@@ -410,49 +410,49 @@
   {
    "name": "Gold",
    "note": "GLD ETF",
-   "state": "closed",
-   "price": 335.09,
-   "day": null,
+   "state": "pre",
+   "price": 337.2,
+   "day": 0.63,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 3,
+     "days": 4,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 68,
+     "days": 69,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 54,
+     "days": 55,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 64,
+     "days": 65,
      "more": true
     }
    },
    "1w": {
-    "pct": -5.0,
+    "pct": -4.4,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.05,
+    "pct": -4.46,
     "since_listing": false
    },
    "6m": {
-    "pct": -13.77,
+    "pct": -13.23,
     "since_listing": false
    },
    "1y": {
-    "pct": -15.36,
+    "pct": -14.82,
     "since_listing": false
    },
    "ytd": {
-    "pct": -15.45,
+    "pct": -14.92,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 129.28,
-   "day": 4.87,
+   "price": 129.5,
+   "day": 5.05,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,35 +625,35 @@
     }
    },
    "1w": {
-    "pct": -2.67,
+    "pct": -2.5,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.2,
+    "pct": -17.06,
     "since_listing": false
    },
    "6m": {
-    "pct": -36.83,
+    "pct": -36.72,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.26,
+    "pct": -27.13,
     "since_listing": false
    },
    "ytd": {
-    "pct": -30.68,
+    "pct": -30.56,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "QQQ": [
-   651.59,
-   1797509791
+   651.66,
+   1797511535
   ],
   "NVDA": [
-   129.28,
-   1797511307
+   129.5,
+   1797511593
   ],
   "SPY": [
    705.3,
@@ -670,11 +670,17 @@
   "ANT": [
    135.45,
    1797511084
+  ],
+  "GLD": [
+   337.2,
+   1797511563
   ]
  },
  "ws": {
   "symbols": [
-   "NVDA"
+   "GLD",
+   "NVDA",
+   "QQQ"
   ],
   "error": null
  },
