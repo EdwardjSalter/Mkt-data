@@ -1,5 +1,5 @@
 {
- "updated": 1797505972,
+ "updated": 1797506219,
  "news": [
   {
    "t": 1797500597,
@@ -13,14 +13,14 @@
    "source": "Yahoo",
    "headline": "My Ranking of the \u201cMagnificent Seven\u201d Stocks for 2027: Here\u2019s Where Nvidia Stands.",
    "url": "https://finnhub.io/api/news?id=2272b7010266f9d6dbb691a1d80660b43a717f183737b7accfdb9c38e90780e2",
-   "tag": "NVDA +5.5%"
+   "tag": "NVDA +5.8%"
   },
   {
    "t": 1797499561,
    "source": "Yahoo",
    "headline": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain of the Decade?",
    "url": "https://finnhub.io/api/news?id=0c9e3a6515aa8ed4ee209d91e3a722c99038e656329aa9086909bb4da6b4cdcf",
-   "tag": "NVDA +5.5%"
+   "tag": "NVDA +5.8%"
   },
   {
    "t": 1797492186,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 651.05,
-   "day": 1.9,
+   "price": 650.61,
+   "day": 1.83,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -0.4,
+    "pct": -0.47,
     "since_listing": false
    },
    "1m": {
-    "pct": -1.62,
+    "pct": -1.68,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.89,
+    "pct": -9.95,
     "since_listing": false
    },
    "1y": {
-    "pct": 6.42,
+    "pct": 6.35,
     "since_listing": false
    },
    "ytd": {
-    "pct": 5.98,
+    "pct": 5.91,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45790.48,
-   "day": 4.49,
+   "price": 45762.02,
+   "day": 4.62,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.44,
+    "pct": -2.5,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.44,
+    "pct": -29.48,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.2,
+    "pct": -27.24,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.84,
+    "pct": -46.88,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.67,
+    "pct": -47.71,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 130.11,
-   "day": 5.54,
+   "price": 130.4,
+   "day": 5.78,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,40 +625,41 @@
     }
    },
    "1w": {
-    "pct": -2.04,
+    "pct": -1.82,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.67,
+    "pct": -16.49,
     "since_listing": false
    },
    "6m": {
-    "pct": -36.42,
+    "pct": -36.28,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.79,
+    "pct": -26.63,
     "since_listing": false
    },
    "ytd": {
-    "pct": -30.24,
+    "pct": -30.08,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "QQQ": [
-   651.05,
-   1797505784
+   650.61,
+   1797506250
   ],
   "NVDA": [
-   130.11,
-   1797506027
+   130.4,
+   1797506273
   ]
  },
  "ws": {
   "symbols": [
-   "NVDA"
+   "NVDA",
+   "QQQ"
   ],
   "error": null
  },
