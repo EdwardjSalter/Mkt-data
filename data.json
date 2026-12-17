@@ -1,5 +1,5 @@
 {
- "updated": 1797541970,
+ "updated": 1797542157,
  "news": [
   {
    "t": 1797537695,
@@ -13,14 +13,14 @@
    "source": "Yahoo",
    "headline": "Washington Is Restricting China's Access To Nvidia Chips. Alibaba And Tencent Are Eyeing US Data Centers Instead.",
    "url": "https://finnhub.io/api/news?id=2fa70418b36fb71f8e6126fe931f1b52303b76ef08986701249e14248b74b338",
-   "tag": "NVDA +11.9%"
+   "tag": "NVDA +11.8%"
   },
   {
    "t": 1797536342,
    "source": "Yahoo",
    "headline": "Should You Buy Nvidia Stock Before Jan. 5?",
    "url": "https://finnhub.io/api/news?id=28163cdf5ad3419ccf49e5e83a9ca761b1d921f0a6b4d028d1d69bc5bb8ee093",
-   "tag": "NVDA +11.9%"
+   "tag": "NVDA +11.8%"
   },
   {
    "t": 1797531476,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46031.19,
-   "day": 4.97,
+   "price": 46044.56,
+   "day": 5.03,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.93,
+    "pct": -1.9,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.07,
+    "pct": -29.05,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.81,
+    "pct": -26.79,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.56,
+    "pct": -46.55,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.4,
+    "pct": -47.38,
     "since_listing": false
    }
   },
@@ -600,7 +600,7 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "closed",
-   "price": 137.945,
+   "price": 137.77,
    "day": null,
    "ma": {
     "3_8": {
@@ -625,23 +625,23 @@
     }
    },
    "1w": {
-    "pct": 9.83,
+    "pct": 9.69,
     "since_listing": false
    },
    "1m": {
-    "pct": -11.27,
+    "pct": -11.38,
     "since_listing": false
    },
    "6m": {
-    "pct": -34.53,
+    "pct": -34.61,
     "since_listing": false
    },
    "1y": {
-    "pct": -19.3,
+    "pct": -19.4,
     "since_listing": false
    },
    "ytd": {
-    "pct": -26.03,
+    "pct": -26.13,
     "since_listing": false
    }
   }
