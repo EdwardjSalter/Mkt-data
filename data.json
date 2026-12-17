@@ -1,5 +1,5 @@
 {
- "updated": 1797511038,
+ "updated": 1797511286,
  "news": [
   {
    "t": 1797509313,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal",
    "url": "https://finnhub.io/api/news?id=5c63782bf7ebad6dc55803dc3b8055b625b5d24ffec668c16b3ea6b9f38e8f56",
-   "tag": "NVDA +4.7%"
+   "tag": "NVDA +4.9%"
   },
   {
    "t": 1797507902,
    "source": "Yahoo",
    "headline": "Is Nvidia Stock Worth Buying Right Now?",
    "url": "https://finnhub.io/api/news?id=93342a7241f35a0d891688399231ee44a4159f162ed9a39757e66cb55c5f8172",
-   "tag": "NVDA +4.7%"
+   "tag": "NVDA +4.9%"
   },
   {
    "t": 1797507538,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45783.74,
-   "day": 3.57,
+   "price": 45764.37,
+   "day": 3.47,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.45,
+    "pct": -2.49,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.45,
+    "pct": -29.48,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.21,
+    "pct": -27.24,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.85,
+    "pct": -46.87,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.68,
+    "pct": -47.7,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 129.12,
-   "day": 4.74,
+   "price": 129.28,
+   "day": 4.87,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,23 +625,23 @@
     }
    },
    "1w": {
-    "pct": -2.79,
+    "pct": -2.67,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.3,
+    "pct": -17.2,
     "since_listing": false
    },
    "6m": {
-    "pct": -36.91,
+    "pct": -36.83,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.35,
+    "pct": -27.26,
     "since_listing": false
    },
    "ytd": {
-    "pct": -30.77,
+    "pct": -30.68,
     "since_listing": false
    }
   }
@@ -652,8 +652,8 @@
    1797509791
   ],
   "NVDA": [
-   129.12,
-   1797511089
+   129.28,
+   1797511307
   ],
   "SPY": [
    705.3,
@@ -674,7 +674,6 @@
  },
  "ws": {
   "symbols": [
-   "ANT",
    "NVDA"
   ],
   "error": null
