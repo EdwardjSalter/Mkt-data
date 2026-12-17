@@ -1,5 +1,5 @@
 {
- "updated": 1797499487,
+ "updated": 1797499735,
  "news": [
   {
    "t": 1797493411,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
    "url": "https://finnhub.io/api/news?id=b6c188c163d9114aa6dc4011279ff077a33374f58a4338703d08632897c416d6",
-   "tag": "NVDA +4.5%"
+   "tag": "NVDA +4.6%"
   },
   {
    "t": 1797489722,
    "source": "Yahoo",
    "headline": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
    "url": "https://finnhub.io/api/news?id=0af98c6e20085612ea5185075230294bc0f76b1ef69183837dbd502430d3ec67",
-   "tag": "NVDA +4.5%"
+   "tag": "NVDA +4.6%"
   },
   {
    "t": 1797486320,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44901.6,
-   "day": 2.54,
+   "price": 44977.24,
+   "day": 2.74,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.33,
+    "pct": -4.17,
     "since_listing": false
    },
    "1m": {
-    "pct": -30.81,
+    "pct": -30.69,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.61,
+    "pct": -28.49,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.88,
+    "pct": -47.79,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.69,
+    "pct": -48.6,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 128.76,
-   "day": 4.45,
+   "price": 129,
+   "day": 4.64,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,23 +625,23 @@
     }
    },
    "1w": {
-    "pct": -3.06,
+    "pct": -2.88,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.54,
+    "pct": -17.38,
     "since_listing": false
    },
    "6m": {
-    "pct": -37.08,
+    "pct": -36.97,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.55,
+    "pct": -27.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": -30.96,
+    "pct": -30.83,
     "since_listing": false
    }
   }
@@ -652,14 +652,13 @@
    1797499514
   ],
   "NVDA": [
-   128.76,
-   1797499505
+   129,
+   1797499752
   ]
  },
  "ws": {
   "symbols": [
-   "NVDA",
-   "QQQ"
+   "NVDA"
   ],
   "error": null
  },
