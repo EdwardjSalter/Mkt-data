@@ -1,19 +1,19 @@
 {
- "updated": 1797533069,
+ "updated": 1797533257,
  "news": [
   {
    "t": 1797529519,
    "source": "Yahoo",
    "headline": "Nvidia Received US Licenses To Sell 127K H200 Chips To China, Highlights Lutnick \u2013 Says Jensen Huang Should Not Be Indicted",
    "url": "https://finnhub.io/api/news?id=3850148e705d849bdc01742f6f6c901ee5c0c6c0c204ca6df4dfb336252292f4",
-   "tag": "NVDA +11.5%"
+   "tag": "NVDA +11.7%"
   },
   {
    "t": 1797528449,
    "source": "Yahoo",
    "headline": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
    "url": "https://finnhub.io/api/news?id=f9d3bb8904298b6c07a64a8694c07f4992a1ecdca6f75fbe75e22ecea1421e0d",
-   "tag": "NVDA +11.5%"
+   "tag": "NVDA +11.7%"
   },
   {
    "t": 1797527822,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "open",
-   "price": 664.83,
-   "day": 4.05,
+   "price": 665.14,
+   "day": 4.1,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 5.09,
+    "pct": 5.14,
     "since_listing": false
    },
    "1m": {
-    "pct": 1.2,
+    "pct": 1.25,
     "since_listing": false
    },
    "6m": {
-    "pct": -10.23,
+    "pct": -10.19,
     "since_listing": false
    },
    "1y": {
-    "pct": 10.73,
+    "pct": 10.78,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.22,
+    "pct": 8.27,
     "since_listing": false
    }
   },
@@ -117,8 +117,8 @@
    "name": "S&P 500",
    "note": "SPY ETF",
    "state": "open",
-   "price": 716.78,
-   "day": 2.96,
+   "price": 717.01,
+   "day": 3.0,
    "ma": {
     "3_8": {
      "side": "below",
@@ -142,23 +142,23 @@
     }
    },
    "1w": {
-    "pct": 1.88,
+    "pct": 1.91,
     "since_listing": false
    },
    "1m": {
-    "pct": -2.14,
+    "pct": -2.11,
     "since_listing": false
    },
    "6m": {
-    "pct": -4.01,
+    "pct": -3.98,
     "since_listing": false
    },
    "1y": {
-    "pct": 6.76,
+    "pct": 6.79,
     "since_listing": false
    },
    "ytd": {
-    "pct": 5.11,
+    "pct": 5.15,
     "since_listing": false
    }
   },
@@ -166,8 +166,8 @@
    "name": "FTSE 100",
    "note": "EWU ETF, USD",
    "state": "open",
-   "price": 44.66,
-   "day": 0.95,
+   "price": 44.67,
+   "day": 0.97,
    "ma": {
     "3_8": {
      "side": "below",
@@ -191,23 +191,23 @@
     }
    },
    "1w": {
-    "pct": -4.35,
+    "pct": -4.33,
     "since_listing": false
    },
    "1m": {
-    "pct": -4.86,
+    "pct": -4.84,
     "since_listing": false
    },
    "6m": {
-    "pct": -1.76,
+    "pct": -1.74,
     "since_listing": false
    },
    "1y": {
-    "pct": 4.01,
+    "pct": 4.03,
     "since_listing": false
    },
    "ytd": {
-    "pct": 1.55,
+    "pct": 1.57,
     "since_listing": false
    }
   },
@@ -264,8 +264,8 @@
    "name": "DAX",
    "note": "EWG ETF, USD",
    "state": "open",
-   "price": 39.19,
-   "day": 1.27,
+   "price": 39.2,
+   "day": 1.29,
    "ma": {
     "3_8": {
      "side": "below",
@@ -289,23 +289,23 @@
     }
    },
    "1w": {
-    "pct": -0.99,
+    "pct": -0.96,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.95,
+    "pct": -5.93,
     "since_listing": false
    },
    "6m": {
-    "pct": -5.61,
+    "pct": -5.59,
     "since_listing": false
    },
    "1y": {
-    "pct": -5.82,
+    "pct": -5.79,
     "since_listing": false
    },
    "ytd": {
-    "pct": -7.79,
+    "pct": -7.76,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46088.76,
-   "day": 7.19,
+   "price": 46177.26,
+   "day": 6.95,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.8,
+    "pct": -1.61,
     "since_listing": false
    },
    "1m": {
-    "pct": -28.98,
+    "pct": -28.84,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.72,
+    "pct": -26.58,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.5,
+    "pct": -46.4,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.33,
+    "pct": -47.23,
     "since_listing": false
    }
   },
@@ -362,8 +362,8 @@
    "name": "Crude oil",
    "note": "USO ETF",
    "state": "open",
-   "price": 136.04,
-   "day": 2.8,
+   "price": 135.9,
+   "day": 2.69,
    "ma": {
     "3_8": {
      "side": "below",
@@ -387,23 +387,23 @@
     }
    },
    "1w": {
-    "pct": -0.23,
+    "pct": -0.34,
     "since_listing": false
    },
    "1m": {
-    "pct": -2.99,
+    "pct": -3.09,
     "since_listing": false
    },
    "6m": {
-    "pct": 18.43,
+    "pct": 18.31,
     "since_listing": false
    },
    "1y": {
-    "pct": 100.12,
+    "pct": 99.91,
     "since_listing": false
    },
    "ytd": {
-    "pct": 96.7,
+    "pct": 96.5,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "open",
-   "price": 339.18,
-   "day": 1.22,
+   "price": 339.14,
+   "day": 1.21,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": 0.3,
+    "pct": 0.28,
     "since_listing": false
    },
    "1m": {
-    "pct": -3.77,
+    "pct": -3.78,
     "since_listing": false
    },
    "6m": {
-    "pct": -12.38,
+    "pct": -12.39,
     "since_listing": false
    },
    "1y": {
-    "pct": -15.05,
+    "pct": -15.06,
     "since_listing": false
    },
    "ytd": {
-    "pct": -14.42,
+    "pct": -14.43,
     "since_listing": false
    }
   },
@@ -509,8 +509,8 @@
    "name": "SMH",
    "note": "Semis ETF",
    "state": "open",
-   "price": 464.04,
-   "day": 7.34,
+   "price": 464.48,
+   "day": 7.45,
    "ma": {
     "3_8": {
      "side": "above",
@@ -534,23 +534,23 @@
     }
    },
    "1w": {
-    "pct": 12.21,
+    "pct": 12.32,
     "since_listing": false
    },
    "1m": {
-    "pct": 0.86,
+    "pct": 0.95,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.68,
+    "pct": -29.61,
     "since_listing": false
    },
    "1y": {
-    "pct": 36.79,
+    "pct": 36.92,
     "since_listing": false
    },
    "ytd": {
-    "pct": 28.85,
+    "pct": 28.98,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "open",
-   "price": 137.09,
-   "day": 4.33,
+   "price": 137.01,
+   "day": 4.27,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 17.95,
+    "pct": 17.88,
     "since_listing": false
    },
    "1m": {
-    "pct": 41.08,
+    "pct": 41.0,
     "since_listing": true
    },
    "6m": {
-    "pct": 41.08,
+    "pct": 41.0,
     "since_listing": true
    },
    "1y": {
-    "pct": 41.08,
+    "pct": 41.0,
     "since_listing": true
    },
    "ytd": {
-    "pct": 41.08,
+    "pct": 41.0,
     "since_listing": true
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "open",
-   "price": 137.41,
-   "day": 11.46,
+   "price": 137.68,
+   "day": 11.68,
    "ma": {
     "3_8": {
      "side": "above",
@@ -625,23 +625,23 @@
     }
    },
    "1w": {
-    "pct": 9.4,
+    "pct": 9.62,
     "since_listing": false
    },
    "1m": {
-    "pct": -11.61,
+    "pct": -11.44,
     "since_listing": false
    },
    "6m": {
-    "pct": -34.78,
+    "pct": -34.65,
     "since_listing": false
    },
    "1y": {
-    "pct": -19.62,
+    "pct": -19.46,
     "since_listing": false
    },
    "ytd": {
-    "pct": -26.32,
+    "pct": -26.18,
     "since_listing": false
    }
   }
