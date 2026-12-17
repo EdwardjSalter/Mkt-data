@@ -1,6 +1,20 @@
 {
- "updated": 1797480810,
+ "updated": 1797480997,
  "news": [
+  {
+   "t": 1797479401,
+   "source": "Yahoo",
+   "headline": "Nvidia's Best Quarter Ever Came With a List of Warnings. Here Are 3 Worth Reading.",
+   "url": "https://finnhub.io/api/news?id=69d58dbc0d894459c13660a02fb478e391425775a2c9e8e5fabff98ec81da7c3",
+   "tag": "NVDA +3.4%"
+  },
+  {
+   "t": 1797478433,
+   "source": "Yahoo",
+   "headline": "Michael Burry Calls PLTR A \u2018Bubble Stock With A Cult Following\u2019 \u2014 Eyes The \u2018Other Side\u2019 Of Cathie Wood\u2019s NVDA Sale",
+   "url": "https://finnhub.io/api/news?id=14d509b6c00ec5efcc60c92394c51421dcf29a91f2138830c77ae8362455e29b",
+   "tag": "NVDA +3.4%"
+  },
   {
    "t": 1797471481,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
    "url": "https://finnhub.io/api/news?id=1a7eaf0b3aeaa11c41b1a1ac707c28d9a9a7db90768f314f1899d3b79de6fa92",
-   "tag": "NVDA +3.4%"
-  },
-  {
-   "t": 1797463314,
-   "source": "Yahoo",
-   "headline": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
-   "url": "https://finnhub.io/api/news?id=62859701a0a7fb7ea71cf3be417513423576c7a654a1823624cbf7f034fb7dc0",
-   "tag": "NVDA +3.4%"
-  },
-  {
-   "t": 1797457141,
-   "source": "Yahoo",
-   "headline": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now.",
-   "url": "https://finnhub.io/api/news?id=971044b27f42ad32327fce65d6f0060c432d254e94f4f15a09815edabeb94477",
    "tag": "NVDA +3.4%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44968.77,
-   "day": -0.07,
+   "price": 45022.05,
+   "day": -0.22,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.19,
+    "pct": -4.08,
     "since_listing": false
    },
    "1m": {
-    "pct": -30.7,
+    "pct": -30.62,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.5,
+    "pct": -28.42,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.8,
+    "pct": -47.74,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.61,
+    "pct": -48.55,
     "since_listing": false
    }
   },
