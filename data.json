@@ -1,6 +1,13 @@
 {
- "updated": 1797468527,
+ "updated": 1797468714,
  "news": [
+  {
+   "t": 1797465005,
+   "source": "Yahoo",
+   "headline": "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
+   "url": "https://finnhub.io/api/news?id=0b1a8ee7a8ecd87275d75e5dcc6fc75c634bd5f0d334b69c08c3a31aa757dc6d",
+   "tag": "NVDA +3.4%"
+  },
   {
    "t": 1797463483,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "S&P Tech Is \u201cSupposed to Grow 44%\u201d in Earnings Next Year, per CNBC\u2019s Closing Bell. Can Nvidia, Microsoft Deliver?",
    "url": "https://finnhub.io/api/news?id=00f2c57c390183497c5c6646d0029e950454cf9f781a5dff2bd83c079b398080",
-   "tag": "NVDA +3.4%"
-  },
-  {
-   "t": 1797449801,
-   "source": "Yahoo",
-   "headline": "Nvidia's board faces growing scrutiny over the decision to reinstate Jensen Huang",
-   "url": "https://finnhub.io/api/news?id=c4c1115895835f5337656df5c1b1d9a5cb9edd7ad77eb43ec1834e33b887a4dc",
    "tag": "NVDA +3.4%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44461.03,
-   "day": -0.09,
+   "price": 44370.22,
+   "day": 0.1,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -5.27,
+    "pct": -5.46,
     "since_listing": false
    },
    "1m": {
-    "pct": -31.49,
+    "pct": -31.63,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.31,
+    "pct": -29.45,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.39,
+    "pct": -48.49,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.19,
+    "pct": -49.3,
     "since_listing": false
    }
   },
