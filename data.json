@@ -1,5 +1,5 @@
 {
- "updated": 1797491043,
+ "updated": 1797491319,
  "news": [
   {
    "t": 1797486320,
@@ -9,18 +9,18 @@
    "tag": "NVDA +3.4%"
   },
   {
+   "t": 1797486107,
+   "source": "Reuters",
+   "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+   "tag": "Macro"
+  },
+  {
    "t": 1797484802,
    "source": "Yahoo",
    "headline": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
    "url": "https://finnhub.io/api/news?id=036ea2355046bfba2d1c351e1230192fcf098dbd017cea231f84328e94197145",
    "tag": "NVDA +3.4%"
-  },
-  {
-   "t": 1797479810,
-   "source": "Reuters",
-   "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1797479401,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45093.09,
-   "day": 2.06,
+   "price": 45133.09,
+   "day": 2.55,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.92,
+    "pct": -3.84,
     "since_listing": false
    },
    "1m": {
-    "pct": -30.51,
+    "pct": -30.45,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.31,
+    "pct": -28.24,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.65,
+    "pct": -47.61,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.47,
+    "pct": -48.42,
     "since_listing": false
    }
   },
