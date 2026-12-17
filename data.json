@@ -1,6 +1,20 @@
 {
- "updated": 1797545733,
+ "updated": 1797545920,
  "news": [
+  {
+   "t": 1797544399,
+   "source": "Yahoo",
+   "headline": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
+   "url": "https://finnhub.io/api/news?id=95458439b594f2b39e6be3d6a52f981afb403ab366013c7f79bb7596853caed9",
+   "tag": "NVDA +11.8%"
+  },
+  {
+   "t": 1797542520,
+   "source": "Yahoo",
+   "headline": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today\u2019s Market",
+   "url": "https://finnhub.io/api/news?id=5b3a763038a573f74342fd61a8087e3c429fad32b29a0ef01693ce97064afffb",
+   "tag": "NVDA +11.8%"
+  },
   {
    "t": 1797537695,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
    "url": "https://finnhub.io/api/news?id=f9d3bb8904298b6c07a64a8694c07f4992a1ecdca6f75fbe75e22ecea1421e0d",
    "tag": "NVDA +12.2%"
-  },
-  {
-   "t": 1797523478,
-   "source": "CNBC",
-   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797522534,
-   "source": "Yahoo",
-   "headline": "Sen. Kennedy presses Lutnick on China's reliance on Nvidia chips",
-   "url": "https://finnhub.io/api/news?id=cb4547a91888f0941989b9a75bfa976ed00a500d002ca54f318fe37c17f9ea4a",
-   "tag": "NVDA +11.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45859.81,
-   "day": 4.0,
+   "price": 45879.33,
+   "day": 4.12,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.29,
+    "pct": -2.25,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.33,
+    "pct": -29.3,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.09,
+    "pct": -27.06,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.76,
+    "pct": -46.74,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.59,
+    "pct": -47.57,
     "since_listing": false
    }
   },
