@@ -1,6 +1,20 @@
 {
- "updated": 1797496384,
+ "updated": 1797496571,
  "news": [
+  {
+   "t": 1797493411,
+   "source": "Reuters",
+   "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797492186,
+   "source": "Reuters",
+   "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797492002,
    "source": "Yahoo",
@@ -23,13 +37,6 @@
    "tag": "NVDA +3.4%"
   },
   {
-   "t": 1797486107,
-   "source": "Reuters",
-   "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-   "tag": "Macro"
-  },
-  {
    "t": 1797484802,
    "source": "Yahoo",
    "headline": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Michael Burry Calls PLTR A \u2018Bubble Stock With A Cult Following\u2019 \u2014 Eyes The \u2018Other Side\u2019 Of Cathie Wood\u2019s NVDA Sale",
    "url": "https://finnhub.io/api/news?id=14d509b6c00ec5efcc60c92394c51421dcf29a91f2138830c77ae8362455e29b",
-   "tag": "NVDA +3.4%"
-  },
-  {
-   "t": 1797471481,
-   "source": "Yahoo",
-   "headline": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027.",
-   "url": "https://finnhub.io/api/news?id=1c49e69a25a06ebe79033f7aff03411fb229d1315d36dcd4381dad2ff467cbc1",
    "tag": "NVDA +3.4%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45172.12,
-   "day": 1.45,
+   "price": 45239.99,
+   "day": 1.64,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.76,
+    "pct": -3.61,
     "since_listing": false
    },
    "1m": {
-    "pct": -30.39,
+    "pct": -30.29,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.18,
+    "pct": -28.07,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.56,
+    "pct": -47.48,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.38,
+    "pct": -48.3,
     "since_listing": false
    }
   },
