@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:08:52+00:00",
+ "updated": "2026-12-17T00:42:38+00:00",
  "groups": [
   {
    "title": "Headline inflation (CB target 2%)",
@@ -205,6 +205,7 @@
      "kind": "rate",
      "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
      "value": 2.5,
+     "stale": true,
      "last": "2026-10-29",
      "next": "2026-12-17"
     },
