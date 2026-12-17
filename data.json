@@ -1,6 +1,20 @@
 {
- "updated": 1797473455,
+ "updated": 1797473643,
  "news": [
+  {
+   "t": 1797471481,
+   "source": "Yahoo",
+   "headline": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027.",
+   "url": "https://finnhub.io/api/news?id=1c49e69a25a06ebe79033f7aff03411fb229d1315d36dcd4381dad2ff467cbc1",
+   "tag": "NVDA +3.4%"
+  },
+  {
+   "t": 1797469955,
+   "source": "Yahoo",
+   "headline": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
+   "url": "https://finnhub.io/api/news?id=1d4208098733ba9d63d86e9cdbc3d7411b1a4380088ea84451362b42cbb4b2cb",
+   "tag": "NVDA +3.4%"
+  },
   {
    "t": 1797466525,
    "source": "Reuters",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
    "url": "https://finnhub.io/api/news?id=7ded866927ea83ef5d81c234fb88dec077646c819ee20fdb5f9ab8f42ef938bd",
-   "tag": "NVDA +3.4%"
-  },
-  {
-   "t": 1797452154,
-   "source": "Reuters",
-   "headline": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797450454,
-   "source": "Yahoo",
-   "headline": "S&P Tech Is \u201cSupposed to Grow 44%\u201d in Earnings Next Year, per CNBC\u2019s Closing Bell. Can Nvidia, Microsoft Deliver?",
-   "url": "https://finnhub.io/api/news?id=00f2c57c390183497c5c6646d0029e950454cf9f781a5dff2bd83c079b398080",
    "tag": "NVDA +3.4%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44916.41,
-   "day": 0.58,
+   "price": 44890.63,
+   "day": 0.64,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.3,
+    "pct": -4.36,
     "since_listing": false
    },
    "1m": {
-    "pct": -30.78,
+    "pct": -30.82,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.59,
+    "pct": -28.63,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.86,
+    "pct": -47.89,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.67,
+    "pct": -48.7,
     "since_listing": false
    }
   },
