@@ -1,5 +1,5 @@
 {
- "updated": 1797505725,
+ "updated": 1797505972,
  "news": [
   {
    "t": 1797500597,
@@ -13,14 +13,14 @@
    "source": "Yahoo",
    "headline": "My Ranking of the \u201cMagnificent Seven\u201d Stocks for 2027: Here\u2019s Where Nvidia Stands.",
    "url": "https://finnhub.io/api/news?id=2272b7010266f9d6dbb691a1d80660b43a717f183737b7accfdb9c38e90780e2",
-   "tag": "NVDA +5.3%"
+   "tag": "NVDA +5.5%"
   },
   {
    "t": 1797499561,
    "source": "Yahoo",
    "headline": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain of the Decade?",
    "url": "https://finnhub.io/api/news?id=0c9e3a6515aa8ed4ee209d91e3a722c99038e656329aa9086909bb4da6b4cdcf",
-   "tag": "NVDA +5.3%"
+   "tag": "NVDA +5.5%"
   },
   {
    "t": 1797492186,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45699.64,
-   "day": 4.12,
+   "price": 45790.48,
+   "day": 4.49,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.63,
+    "pct": -2.44,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.58,
+    "pct": -29.44,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.34,
+    "pct": -27.2,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.95,
+    "pct": -46.84,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.78,
+    "pct": -47.67,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 129.83,
-   "day": 5.31,
+   "price": 130.11,
+   "day": 5.54,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,23 +625,23 @@
     }
    },
    "1w": {
-    "pct": -2.25,
+    "pct": -2.04,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.85,
+    "pct": -16.67,
     "since_listing": false
    },
    "6m": {
-    "pct": -36.56,
+    "pct": -36.42,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.95,
+    "pct": -26.79,
     "since_listing": false
    },
    "ytd": {
-    "pct": -30.39,
+    "pct": -30.24,
     "since_listing": false
    }
   }
@@ -652,14 +652,13 @@
    1797505784
   ],
   "NVDA": [
-   129.83,
-   1797505742
+   130.11,
+   1797506027
   ]
  },
  "ws": {
   "symbols": [
-   "NVDA",
-   "QQQ"
+   "NVDA"
   ],
   "error": null
  },
