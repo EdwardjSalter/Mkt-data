@@ -1,5 +1,5 @@
 {
- "updated": 1797512029,
+ "updated": 1797512277,
  "news": [
   {
    "t": 1797509313,
@@ -48,7 +48,7 @@
    "source": "Yahoo",
    "headline": "Prediction: Wall Street's Largest-Ever IPO, Anthropic, Will Plunge to This Share Price in 2027",
    "url": "https://finnhub.io/api/news?id=2cdf69f8c0b94f28954aa773e6a6dcb3539b42bf860d041853b0f978440a0b83",
-   "tag": "ANT +3.0%"
+   "tag": "ANT +2.9%"
   },
   {
    "t": 1797502978,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45660,
-   "day": 3.39,
+   "price": 45618.69,
+   "day": 3.32,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.72,
+    "pct": -2.8,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.64,
+    "pct": -29.7,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.4,
+    "pct": -27.47,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.0,
+    "pct": -47.04,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.82,
+    "pct": -47.87,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 135.4,
-   "day": 3.04,
+   "price": 135.25,
+   "day": 2.93,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 14.29,
+    "pct": 14.16,
     "since_listing": false
    },
    "1m": {
-    "pct": 39.34,
+    "pct": 39.19,
     "since_listing": true
    },
    "6m": {
-    "pct": 39.34,
+    "pct": 39.19,
     "since_listing": true
    },
    "1y": {
-    "pct": 39.34,
+    "pct": 39.19,
     "since_listing": true
    },
    "ytd": {
-    "pct": 39.34,
+    "pct": 39.19,
     "since_listing": true
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 129.26,
-   "day": 4.85,
+   "price": 129.23,
+   "day": 4.83,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,23 +625,23 @@
     }
    },
    "1w": {
-    "pct": -2.68,
+    "pct": -2.7,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.22,
+    "pct": -17.23,
     "since_listing": false
    },
    "6m": {
-    "pct": -36.84,
+    "pct": -36.85,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.27,
+    "pct": -27.28,
     "since_listing": false
    },
    "ytd": {
-    "pct": -30.69,
+    "pct": -30.71,
     "since_listing": false
    }
   }
@@ -652,8 +652,8 @@
    1797512088
   ],
   "NVDA": [
-   129.26,
-   1797512077
+   129.23,
+   1797512333
   ],
   "SPY": [
    705.3,
@@ -668,8 +668,8 @@
    1797509813
   ],
   "ANT": [
-   135.4,
-   1797511786
+   135.25,
+   1797512280
   ],
   "GLD": [
    337.2,
@@ -678,8 +678,8 @@
  },
  "ws": {
   "symbols": [
-   "NVDA",
-   "QQQ"
+   "ANT",
+   "NVDA"
   ],
   "error": null
  },
