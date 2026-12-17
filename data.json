@@ -1,12 +1,19 @@
 {
- "updated": 1797509519,
+ "updated": 1797509767,
  "news": [
+  {
+   "t": 1797508800,
+   "source": "Yahoo",
+   "headline": "Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal",
+   "url": "https://finnhub.io/api/news?id=5c63782bf7ebad6dc55803dc3b8055b625b5d24ffec668c16b3ea6b9f38e8f56",
+   "tag": "NVDA +4.8%"
+  },
   {
    "t": 1797507902,
    "source": "Yahoo",
    "headline": "Is Nvidia Stock Worth Buying Right Now?",
    "url": "https://finnhub.io/api/news?id=93342a7241f35a0d891688399231ee44a4159f162ed9a39757e66cb55c5f8172",
-   "tag": "NVDA +4.5%"
+   "tag": "NVDA +4.8%"
   },
   {
    "t": 1797507538,
@@ -49,13 +56,6 @@
    "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1797492002,
-   "source": "Yahoo",
-   "headline": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
-   "url": "https://finnhub.io/api/news?id=b6c188c163d9114aa6dc4011279ff077a33374f58a4338703d08632897c416d6",
-   "tag": "NVDA +4.7%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 651.32,
-   "day": 1.94,
+   "price": 651.59,
+   "day": 1.98,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -0.36,
+    "pct": -0.32,
     "since_listing": false
    },
    "1m": {
-    "pct": -1.58,
+    "pct": -1.54,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.85,
+    "pct": -9.82,
     "since_listing": false
    },
    "1y": {
-    "pct": 6.47,
+    "pct": 6.51,
     "since_listing": false
    },
    "ytd": {
-    "pct": 6.02,
+    "pct": 6.07,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45748.12,
-   "day": 3.85,
+   "price": 45761.6,
+   "day": 4.02,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.53,
+    "pct": -2.5,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.5,
+    "pct": -29.48,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.26,
+    "pct": -27.24,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.89,
+    "pct": -46.88,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.72,
+    "pct": -47.71,
     "since_listing": false
    }
   },
@@ -508,49 +508,49 @@
   {
    "name": "SMH",
    "note": "Semis ETF",
-   "state": "closed",
-   "price": 432.29,
-   "day": null,
+   "state": "pre",
+   "price": 447.42,
+   "day": 3.5,
    "ma": {
     "3_8": {
-     "side": "below",
-     "days": 8,
+     "side": "above",
+     "days": 0,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 44,
+     "days": 45,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 32,
+     "days": 33,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 8,
+     "days": 9,
      "more": false
     }
    },
    "1w": {
-    "pct": -0.8,
+    "pct": 2.68,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.41,
+    "pct": -3.13,
     "since_listing": false
    },
    "6m": {
-    "pct": -30.72,
+    "pct": -28.29,
     "since_listing": false
    },
    "1y": {
-    "pct": 22.83,
+    "pct": 27.13,
     "since_listing": false
    },
    "ytd": {
-    "pct": 20.04,
+    "pct": 24.24,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 128.875,
-   "day": 4.54,
+   "price": 129.19,
+   "day": 4.79,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,35 +625,35 @@
     }
    },
    "1w": {
-    "pct": -2.97,
+    "pct": -2.73,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.46,
+    "pct": -17.26,
     "since_listing": false
    },
    "6m": {
-    "pct": -37.03,
+    "pct": -36.87,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.48,
+    "pct": -27.31,
     "since_listing": false
    },
    "ytd": {
-    "pct": -30.9,
+    "pct": -30.73,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "QQQ": [
-   651.32,
-   1797509568
+   651.59,
+   1797509791
   ],
   "NVDA": [
-   128.875,
-   1797509575
+   129.19,
+   1797509822
   ],
   "SPY": [
    704.95,
@@ -662,12 +662,17 @@
   "USO": [
    135.05,
    1797509025
+  ],
+  "SMH": [
+   447.42,
+   1797509813
   ]
  },
  "ws": {
   "symbols": [
    "NVDA",
-   "QQQ"
+   "QQQ",
+   "SMH"
   ],
   "error": null
  },
