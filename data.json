@@ -1,5 +1,5 @@
 {
- "updated": 1797500728,
+ "updated": 1797500975,
  "news": [
   {
    "t": 1797493411,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
    "url": "https://finnhub.io/api/news?id=b6c188c163d9114aa6dc4011279ff077a33374f58a4338703d08632897c416d6",
-   "tag": "NVDA +4.7%"
+   "tag": "NVDA +5.0%"
   },
   {
    "t": 1797489722,
    "source": "Yahoo",
    "headline": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
    "url": "https://finnhub.io/api/news?id=0af98c6e20085612ea5185075230294bc0f76b1ef69183837dbd502430d3ec67",
-   "tag": "NVDA +4.7%"
+   "tag": "NVDA +5.0%"
   },
   {
    "t": 1797486320,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 650.99,
-   "day": 1.89,
+   "price": 651.34,
+   "day": 1.94,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -0.41,
+    "pct": -0.36,
     "since_listing": false
    },
    "1m": {
-    "pct": -1.63,
+    "pct": -1.57,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.9,
+    "pct": -9.85,
     "since_listing": false
    },
    "1y": {
-    "pct": 6.41,
+    "pct": 6.47,
     "since_listing": false
    },
    "ytd": {
-    "pct": 5.97,
+    "pct": 6.03,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44998.88,
-   "day": 2.62,
+   "price": 45034.96,
+   "day": 2.67,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.13,
+    "pct": -4.05,
     "since_listing": false
    },
    "1m": {
-    "pct": -30.66,
+    "pct": -30.6,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.46,
+    "pct": -28.4,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.76,
+    "pct": -47.72,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.58,
+    "pct": -48.54,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 129.03,
-   "day": 4.66,
+   "price": 129.44,
+   "day": 5.0,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,35 +625,35 @@
     }
    },
    "1w": {
-    "pct": -2.85,
+    "pct": -2.54,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.36,
+    "pct": -17.1,
     "since_listing": false
    },
    "6m": {
-    "pct": -36.95,
+    "pct": -36.75,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.4,
+    "pct": -27.17,
     "since_listing": false
    },
    "ytd": {
-    "pct": -30.82,
+    "pct": -30.6,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "QQQ": [
-   650.99,
-   1797500773
+   651.34,
+   1797500979
   ],
   "NVDA": [
-   129.03,
-   1797500763
+   129.44,
+   1797501031
   ]
  },
  "ws": {
