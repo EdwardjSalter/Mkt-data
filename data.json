@@ -1,5 +1,5 @@
 {
- "updated": 1797497972,
+ "updated": 1797498160,
  "news": [
   {
    "t": 1797493411,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
    "url": "https://finnhub.io/api/news?id=b6c188c163d9114aa6dc4011279ff077a33374f58a4338703d08632897c416d6",
-   "tag": "NVDA +3.4%"
+   "tag": "NVDA +4.0%"
   },
   {
    "t": 1797489722,
    "source": "Yahoo",
    "headline": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
    "url": "https://finnhub.io/api/news?id=0af98c6e20085612ea5185075230294bc0f76b1ef69183837dbd502430d3ec67",
-   "tag": "NVDA +3.4%"
+   "tag": "NVDA +4.0%"
   },
   {
    "t": 1797486320,
@@ -62,54 +62,54 @@
   "rate": 4.2,
   "date": "2026-12-15"
  },
- "session": "closed",
+ "session": "pre",
  "rows": [
   {
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
-   "state": "closed",
-   "price": 638.94,
-   "day": null,
+   "state": "pre",
+   "price": 648.3,
+   "day": 1.46,
    "ma": {
     "3_8": {
-     "side": "below",
-     "days": 7,
+     "side": "above",
+     "days": 0,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 42,
+     "days": 43,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 30,
+     "days": 31,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 1,
+     "days": 2,
      "more": false
     }
    },
    "1w": {
-    "pct": -2.26,
+    "pct": -0.82,
     "since_listing": false
    },
    "1m": {
-    "pct": -3.45,
+    "pct": -2.03,
     "since_listing": false
    },
    "6m": {
-    "pct": -11.57,
+    "pct": -10.27,
     "since_listing": false
    },
    "1y": {
-    "pct": 4.44,
+    "pct": 5.97,
     "since_listing": false
    },
    "ytd": {
-    "pct": 4.01,
+    "pct": 5.53,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44916.81,
-   "day": 1.43,
+   "price": 44945.36,
+   "day": 1.58,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.3,
+    "pct": -4.24,
     "since_listing": false
    },
    "1m": {
-    "pct": -30.78,
+    "pct": -30.74,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.59,
+    "pct": -28.54,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.86,
+    "pct": -47.83,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.67,
+    "pct": -48.64,
     "since_listing": false
    }
   },
@@ -599,54 +599,69 @@
   {
    "name": "NVDA",
    "note": "Nvidia",
-   "state": "closed",
-   "price": 123.28,
-   "day": null,
+   "state": "pre",
+   "price": 128.24,
+   "day": 4.02,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 10,
+     "days": 11,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 43,
+     "days": 44,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 32,
+     "days": 33,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 13,
+     "days": 14,
      "more": false
     }
    },
    "1w": {
-    "pct": -7.18,
+    "pct": -3.45,
     "since_listing": false
    },
    "1m": {
-    "pct": -21.05,
+    "pct": -17.87,
     "since_listing": false
    },
    "6m": {
-    "pct": -39.76,
+    "pct": -37.34,
     "since_listing": false
    },
    "1y": {
-    "pct": -30.63,
+    "pct": -27.84,
     "since_listing": false
    },
    "ytd": {
-    "pct": -33.9,
+    "pct": -31.24,
     "since_listing": false
    }
   }
  ],
- "pre": {},
- "ws": null,
+ "pre": {
+  "QQQ": [
+   648.3,
+   1797498202
+  ],
+  "NVDA": [
+   128.24,
+   1797498206
+  ]
+ },
+ "ws": {
+  "symbols": [
+   "NVDA",
+   "QQQ"
+  ],
+  "error": null
+ },
  "errors": []
 }
