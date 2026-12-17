@@ -1,5 +1,5 @@
 {
- "updated": 1797514845,
+ "updated": 1797515093,
  "news": [
   {
    "t": 1797509313,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal",
    "url": "https://finnhub.io/api/news?id=5c63782bf7ebad6dc55803dc3b8055b625b5d24ffec668c16b3ea6b9f38e8f56",
-   "tag": "NVDA +4.3%"
+   "tag": "NVDA +4.6%"
   },
   {
    "t": 1797507902,
    "source": "Yahoo",
    "headline": "Is Nvidia Stock Worth Buying Right Now?",
    "url": "https://finnhub.io/api/news?id=93342a7241f35a0d891688399231ee44a4159f162ed9a39757e66cb55c5f8172",
-   "tag": "NVDA +4.3%"
+   "tag": "NVDA +4.6%"
   },
   {
    "t": 1797507538,
@@ -48,7 +48,7 @@
    "source": "Yahoo",
    "headline": "Prediction: Wall Street's Largest-Ever IPO, Anthropic, Will Plunge to This Share Price in 2027",
    "url": "https://finnhub.io/api/news?id=2cdf69f8c0b94f28954aa773e6a6dcb3539b42bf860d041853b0f978440a0b83",
-   "tag": "ANT +2.9%"
+   "tag": "ANT +2.6%"
   },
   {
    "t": 1797502978,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 648.85,
-   "day": 1.55,
+   "price": 648.36,
+   "day": 1.47,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -0.74,
+    "pct": -0.82,
     "since_listing": false
    },
    "1m": {
-    "pct": -1.95,
+    "pct": -2.02,
     "since_listing": false
    },
    "6m": {
-    "pct": -10.2,
+    "pct": -10.26,
     "since_listing": false
    },
    "1y": {
-    "pct": 6.06,
+    "pct": 5.98,
     "since_listing": false
    },
    "ytd": {
-    "pct": 5.62,
+    "pct": 5.54,
     "since_listing": false
    }
   },
@@ -117,8 +117,8 @@
    "name": "S&P 500",
    "note": "SPY ETF",
    "state": "pre",
-   "price": 704.85,
-   "day": 1.25,
+   "price": 703.5,
+   "day": 1.06,
    "ma": {
     "3_8": {
      "side": "below",
@@ -142,23 +142,23 @@
     }
    },
    "1w": {
-    "pct": -2.75,
+    "pct": -2.93,
     "since_listing": false
    },
    "1m": {
-    "pct": -4.74,
+    "pct": -4.93,
     "since_listing": false
    },
    "6m": {
-    "pct": -4.87,
+    "pct": -5.06,
     "since_listing": false
    },
    "1y": {
-    "pct": 3.83,
+    "pct": 3.63,
     "since_listing": false
    },
    "ytd": {
-    "pct": 3.36,
+    "pct": 3.16,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45492.88,
-   "day": 3.97,
+   "price": 45507,
+   "day": 3.81,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.07,
+    "pct": -3.04,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.9,
+    "pct": -29.87,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.67,
+    "pct": -27.65,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.19,
+    "pct": -47.17,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.01,
+    "pct": -48.0,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 337.98,
-   "day": 0.86,
+   "price": 336.71,
+   "day": 0.48,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -4.18,
+    "pct": -4.54,
     "since_listing": false
    },
    "1m": {
-    "pct": -4.24,
+    "pct": -4.6,
     "since_listing": false
    },
    "6m": {
-    "pct": -13.03,
+    "pct": -13.35,
     "since_listing": false
    },
    "1y": {
-    "pct": -14.63,
+    "pct": -14.95,
     "since_listing": false
    },
    "ytd": {
-    "pct": -14.72,
+    "pct": -15.04,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 135.16,
-   "day": 2.86,
+   "price": 134.86,
+   "day": 2.63,
    "ma": {
     "3_8": {
      "side": "above",
@@ -576,23 +576,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 14.09,
+    "pct": 13.83,
     "since_listing": false
    },
    "1m": {
-    "pct": 39.1,
+    "pct": 38.79,
     "since_listing": true
    },
    "6m": {
-    "pct": 39.1,
+    "pct": 38.79,
     "since_listing": true
    },
    "1y": {
-    "pct": 39.1,
+    "pct": 38.79,
     "since_listing": true
    },
    "ytd": {
-    "pct": 39.1,
+    "pct": 38.79,
     "since_listing": true
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 128.63,
-   "day": 4.34,
+   "price": 129,
+   "day": 4.64,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,39 +625,39 @@
     }
    },
    "1w": {
-    "pct": -3.15,
+    "pct": -2.88,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.62,
+    "pct": -17.38,
     "since_listing": false
    },
    "6m": {
-    "pct": -37.15,
+    "pct": -36.97,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.62,
+    "pct": -27.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": -31.03,
+    "pct": -30.83,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "QQQ": [
-   648.85,
-   1797514855
+   648.36,
+   1797515133
   ],
   "NVDA": [
-   128.63,
-   1797514903
+   129,
+   1797515153
   ],
   "SPY": [
-   704.85,
-   1797513633
+   703.5,
+   1797515094
   ],
   "USO": [
    135.05,
@@ -668,18 +668,21 @@
    1797512916
   ],
   "ANT": [
-   135.16,
-   1797513914
+   134.86,
+   1797515121
   ],
   "GLD": [
-   337.98,
-   1797514115
+   336.71,
+   1797515137
   ]
  },
  "ws": {
   "symbols": [
+   "ANT",
+   "GLD",
    "NVDA",
-   "QQQ"
+   "QQQ",
+   "SPY"
   ],
   "error": null
  },
