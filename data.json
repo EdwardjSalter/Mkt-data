@@ -1,5 +1,5 @@
 {
- "updated": 1797513112,
+ "updated": 1797513359,
  "news": [
   {
    "t": 1797509313,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal",
    "url": "https://finnhub.io/api/news?id=5c63782bf7ebad6dc55803dc3b8055b625b5d24ffec668c16b3ea6b9f38e8f56",
-   "tag": "NVDA +4.6%"
+   "tag": "NVDA +4.7%"
   },
   {
    "t": 1797507902,
    "source": "Yahoo",
    "headline": "Is Nvidia Stock Worth Buying Right Now?",
    "url": "https://finnhub.io/api/news?id=93342a7241f35a0d891688399231ee44a4159f162ed9a39757e66cb55c5f8172",
-   "tag": "NVDA +4.6%"
+   "tag": "NVDA +4.7%"
   },
   {
    "t": 1797507538,
@@ -68,7 +68,7 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 650.81,
+   "price": 650.8,
    "day": 1.86,
    "ma": {
     "3_8": {
@@ -101,7 +101,7 @@
     "since_listing": false
    },
    "6m": {
-    "pct": -9.92,
+    "pct": -9.93,
     "since_listing": false
    },
    "1y": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45574.39,
-   "day": 3.67,
+   "price": 45573.66,
+   "day": 3.82,
    "ma": {
     "3_8": {
      "side": "below",
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 128.99,
-   "day": 4.63,
+   "price": 129.04,
+   "day": 4.67,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,35 +625,35 @@
     }
    },
    "1w": {
-    "pct": -2.88,
+    "pct": -2.85,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.39,
+    "pct": -17.36,
     "since_listing": false
    },
    "6m": {
-    "pct": -36.97,
+    "pct": -36.95,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.42,
+    "pct": -27.39,
     "since_listing": false
    },
    "ytd": {
-    "pct": -30.84,
+    "pct": -30.81,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "QQQ": [
-   650.81,
-   1797513121
+   650.8,
+   1797513417
   ],
   "NVDA": [
-   128.99,
-   1797513167
+   129.04,
+   1797513416
   ],
   "SPY": [
    705.54,
@@ -678,8 +678,6 @@
  },
  "ws": {
   "symbols": [
-   "ANT",
-   "GLD",
    "NVDA",
    "QQQ"
   ],
