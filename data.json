@@ -1,11 +1,32 @@
 {
- "updated": 1797508776,
+ "updated": 1797509025,
  "news": [
   {
-   "t": 1797500597,
+   "t": 1797507902,
+   "source": "Yahoo",
+   "headline": "Is Nvidia Stock Worth Buying Right Now?",
+   "url": "https://finnhub.io/api/news?id=93342a7241f35a0d891688399231ee44a4159f162ed9a39757e66cb55c5f8172",
+   "tag": "NVDA +4.5%"
+  },
+  {
+   "t": 1797507538,
+   "source": "Yahoo",
+   "headline": "Cathie Wood Dumps $42 Million in Nvidia Stock, Buys 2 Others",
+   "url": "https://finnhub.io/api/news?id=d04b94ff9539431f50e5a221a2455d866ee9f04eec57188850461aa57bd048eb",
+   "tag": "NVDA +4.5%"
+  },
+  {
+   "t": 1797506317,
    "source": "Reuters",
    "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797502978,
+   "source": "Reuters",
+   "headline": "Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
    "tag": "Macro"
   },
   {
@@ -35,27 +56,6 @@
    "headline": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
    "url": "https://finnhub.io/api/news?id=b6c188c163d9114aa6dc4011279ff077a33374f58a4338703d08632897c416d6",
    "tag": "NVDA +4.7%"
-  },
-  {
-   "t": 1797489722,
-   "source": "Yahoo",
-   "headline": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
-   "url": "https://finnhub.io/api/news?id=0af98c6e20085612ea5185075230294bc0f76b1ef69183837dbd502430d3ec67",
-   "tag": "NVDA +4.7%"
-  },
-  {
-   "t": 1797486320,
-   "source": "Yahoo",
-   "headline": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
-   "url": "https://finnhub.io/api/news?id=b67604f47f97e1df96509ca3818a42484fd319d86f3a5df973f5b5d71da33633",
-   "tag": "NVDA +3.4%"
-  },
-  {
-   "t": 1797484802,
-   "source": "Yahoo",
-   "headline": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now?",
-   "url": "https://finnhub.io/api/news?id=036ea2355046bfba2d1c351e1230192fcf098dbd017cea231f84328e94197145",
-   "tag": "NVDA +3.4%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 651.02,
-   "day": 1.89,
+   "price": 651.31,
+   "day": 1.94,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -0.41,
+    "pct": -0.36,
     "since_listing": false
    },
    "1m": {
-    "pct": -1.62,
+    "pct": -1.58,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.89,
+    "pct": -9.85,
     "since_listing": false
    },
    "1y": {
-    "pct": 6.42,
+    "pct": 6.47,
     "since_listing": false
    },
    "ytd": {
-    "pct": 5.98,
+    "pct": 6.02,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45749.03,
-   "day": 4.1,
+   "price": 45726.28,
+   "day": 3.88,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,72 +338,72 @@
     }
    },
    "1w": {
-    "pct": -2.53,
+    "pct": -2.58,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.5,
+    "pct": -29.54,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.26,
+    "pct": -27.3,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.89,
+    "pct": -46.92,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.72,
+    "pct": -47.75,
     "since_listing": false
    }
   },
   {
    "name": "Crude oil",
    "note": "USO ETF",
-   "state": "closed",
-   "price": 132.34,
-   "day": null,
+   "state": "pre",
+   "price": 135.05,
+   "day": 2.05,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 8,
+     "days": 9,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 28,
+     "days": 29,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 18,
+     "days": 19,
      "more": false
     },
     "50_200": {
      "side": "above",
-     "days": 64,
+     "days": 65,
      "more": true
     }
    },
    "1w": {
-    "pct": -3.56,
+    "pct": -1.58,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.49,
+    "pct": -3.56,
     "since_listing": false
    },
    "6m": {
-    "pct": 15.85,
+    "pct": 18.23,
     "since_listing": false
    },
    "1y": {
-    "pct": 100.0,
+    "pct": 104.1,
     "since_listing": false
    },
    "ytd": {
-    "pct": 91.35,
+    "pct": 95.27,
     "since_listing": false
    }
   },
@@ -600,8 +600,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 128.85,
-   "day": 4.52,
+   "price": 128.79,
+   "day": 4.47,
    "ma": {
     "3_8": {
      "side": "below",
@@ -625,46 +625,50 @@
     }
    },
    "1w": {
-    "pct": -2.99,
+    "pct": -3.03,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.48,
+    "pct": -17.52,
     "since_listing": false
    },
    "6m": {
-    "pct": -37.04,
+    "pct": -37.07,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.5,
+    "pct": -27.53,
     "since_listing": false
    },
    "ytd": {
-    "pct": -30.91,
+    "pct": -30.94,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "QQQ": [
-   651.02,
-   1797508813
+   651.31,
+   1797509054
   ],
   "NVDA": [
-   128.85,
-   1797508834
+   128.79,
+   1797509084
   ],
   "SPY": [
    704.95,
    1797508813
+  ],
+  "USO": [
+   135.05,
+   1797509025
   ]
  },
  "ws": {
   "symbols": [
    "NVDA",
    "QQQ",
-   "SPY"
+   "USO"
   ],
   "error": null
  },
