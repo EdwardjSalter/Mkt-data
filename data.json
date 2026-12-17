@@ -1,6 +1,20 @@
 {
- "updated": 1797466707,
+ "updated": 1797466894,
  "news": [
+  {
+   "t": 1797463483,
+   "source": "Yahoo",
+   "headline": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
+   "url": "https://finnhub.io/api/news?id=1a7eaf0b3aeaa11c41b1a1ac707c28d9a9a7db90768f314f1899d3b79de6fa92",
+   "tag": "NVDA +3.4%"
+  },
+  {
+   "t": 1797463314,
+   "source": "Yahoo",
+   "headline": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+   "url": "https://finnhub.io/api/news?id=62859701a0a7fb7ea71cf3be417513423576c7a654a1823624cbf7f034fb7dc0",
+   "tag": "NVDA +3.4%"
+  },
   {
    "t": 1797461761,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Nvidia's board faces growing scrutiny over the decision to reinstate Jensen Huang",
    "url": "https://finnhub.io/api/news?id=c4c1115895835f5337656df5c1b1d9a5cb9edd7ad77eb43ec1834e33b887a4dc",
    "tag": "NVDA +3.4%"
-  },
-  {
-   "t": 1797442964,
-   "source": "Yahoo",
-   "headline": "Nvidia Stock Faces Latest Ugly CEO Revelations",
-   "url": "https://finnhub.io/api/news?id=b55ad56098dee037ab66d73b7723adc2776bff93b4821b7443d1c32ddb9dc18f",
-   "tag": "NVDA +3.2%"
-  },
-  {
-   "t": 1797442729,
-   "source": "Yahoo",
-   "headline": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship",
-   "url": "https://finnhub.io/api/news?id=293b981e7fab1be89a0fa28fde68146e023b8efbd68d10109b63a96d0b5c3645",
-   "tag": "NVDA +3.2%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 43953.23,
-   "day": -0.76,
+   "price": 43984.91,
+   "day": -0.8,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -6.35,
+    "pct": -6.29,
     "since_listing": false
    },
    "1m": {
-    "pct": -32.27,
+    "pct": -32.22,
     "since_listing": false
    },
    "6m": {
-    "pct": -30.12,
+    "pct": -30.07,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.98,
+    "pct": -48.94,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.77,
+    "pct": -49.74,
     "since_listing": false
    }
   },
