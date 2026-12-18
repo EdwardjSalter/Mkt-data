@@ -1,5 +1,5 @@
 {
- "updated": 1797584718,
+ "updated": 1797584965,
  "news": [
   {
    "t": 1797582001,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44655.54,
-   "day": -0.65,
+   "price": 44571.93,
+   "day": -0.73,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.57,
+    "pct": -4.75,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.1,
+    "pct": -29.24,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.72,
+    "pct": -29.85,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.75,
+    "pct": -47.85,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.97,
+    "pct": -49.07,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 334.58,
-   "day": -1.36,
+   "price": 334.92,
+   "day": -1.26,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -1.06,
+    "pct": -0.96,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.08,
+    "pct": -4.98,
     "since_listing": false
    },
    "6m": {
-    "pct": -13.57,
+    "pct": -13.48,
     "since_listing": false
    },
    "1y": {
-    "pct": -16.21,
+    "pct": -16.12,
     "since_listing": false
    },
    "ytd": {
-    "pct": -15.58,
+    "pct": -15.49,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 139,
-   "day": 1.09,
+   "price": 139.1,
+   "day": 1.16,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 19.59,
+    "pct": 19.68,
     "since_listing": false
    },
    "1m": {
-    "pct": 43.05,
+    "pct": 43.15,
     "since_listing": true
    },
    "6m": {
-    "pct": 43.05,
+    "pct": 43.15,
     "since_listing": true
    },
    "1y": {
-    "pct": 43.05,
+    "pct": 43.15,
     "since_listing": true
    },
    "ytd": {
-    "pct": 43.05,
+    "pct": 43.15,
     "since_listing": true
    }
   },
@@ -660,12 +660,12 @@
    1797584523
   ],
   "GLD": [
-   334.58,
-   1797584734
+   334.92,
+   1797584993
   ],
   "ANT": [
-   139,
-   1797584767
+   139.1,
+   1797584992
   ]
  },
  "ws": {
