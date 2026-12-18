@@ -1,6 +1,20 @@
 {
- "updated": 1797559429,
+ "updated": 1797559618,
  "news": [
+  {
+   "t": 1797553762,
+   "source": "Yahoo",
+   "headline": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce \u2014 NVDA, MU, MRNA, GOOG In Focus",
+   "url": "https://finnhub.io/api/news?id=85e3553a05b88b9c32d41c2cef25cfdc1de55e817b2191ae1a433da355ce8116",
+   "tag": "NVDA +11.8%"
+  },
+  {
+   "t": 1797553561,
+   "source": "Yahoo",
+   "headline": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here\u2019s Which One I\u2019d Buy.",
+   "url": "https://finnhub.io/api/news?id=b46a318b1a4241eb5183651ac4cf3d53f1f301a214750d2efa3553e37e2b892e",
+   "tag": "NVDA +11.8%"
+  },
   {
    "t": 1797549602,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today\u2019s Market",
    "url": "https://finnhub.io/api/news?id=5b3a763038a573f74342fd61a8087e3c429fad32b29a0ef01693ce97064afffb",
-   "tag": "NVDA +11.8%"
-  },
-  {
-   "t": 1797537695,
-   "source": "Reuters",
-   "headline": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797536567,
-   "source": "Yahoo",
-   "headline": "Washington Is Restricting China's Access To Nvidia Chips. Alibaba And Tencent Are Eyeing US Data Centers Instead.",
-   "url": "https://finnhub.io/api/news?id=2fa70418b36fb71f8e6126fe931f1b52303b76ef08986701249e14248b74b338",
    "tag": "NVDA +11.8%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45163.67,
-   "day": 0.5,
+   "price": 45063.34,
+   "day": 0.25,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.48,
+    "pct": -3.7,
     "since_listing": false
    },
    "1m": {
-    "pct": -28.3,
+    "pct": -28.46,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.92,
+    "pct": -29.08,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.15,
+    "pct": -47.27,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.39,
+    "pct": -48.5,
     "since_listing": false
    }
   },
