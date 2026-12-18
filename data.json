@@ -1,5 +1,5 @@
 {
- "updated": 1797597682,
+ "updated": 1797597928,
  "news": [
   {
    "t": 1797588601,
@@ -68,7 +68,7 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 664.38,
+   "price": 664.36,
    "day": -0.45,
    "ma": {
     "3_8": {
@@ -93,7 +93,7 @@
     }
    },
    "1w": {
-    "pct": 5.02,
+    "pct": 5.01,
     "since_listing": false
    },
    "1m": {
@@ -101,7 +101,7 @@
     "since_listing": false
    },
    "6m": {
-    "pct": -10.29,
+    "pct": -10.3,
     "since_listing": false
    },
    "1y": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44499.1,
-   "day": -2.75,
+   "price": 44488.86,
+   "day": -2.67,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.9,
+    "pct": -4.93,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.35,
+    "pct": -29.37,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.97,
+    "pct": -29.98,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.93,
+    "pct": -47.94,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.15,
+    "pct": -49.16,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 136.61,
-   "day": -0.84,
+   "price": 136.67,
+   "day": -0.8,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,35 +629,35 @@
     }
    },
    "1w": {
-    "pct": 8.77,
+    "pct": 8.81,
     "since_listing": false
    },
    "1m": {
-    "pct": -12.13,
+    "pct": -12.09,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.16,
+    "pct": -35.13,
     "since_listing": false
    },
    "1y": {
-    "pct": -20.08,
+    "pct": -20.05,
     "since_listing": false
    },
    "ytd": {
-    "pct": -26.75,
+    "pct": -26.72,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   136.61,
-   1797597487
+   136.67,
+   1797597954
   ],
   "QQQ": [
-   664.38,
-   1797597733
+   664.36,
+   1797597946
   ],
   "GLD": [
    334.2,
@@ -678,6 +678,7 @@
  },
  "ws": {
   "symbols": [
+   "NVDA",
    "QQQ"
   ],
   "error": null
