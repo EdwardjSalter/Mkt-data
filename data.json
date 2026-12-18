@@ -1,5 +1,5 @@
 {
- "updated": 1797601800,
+ "updated": 1797602048,
  "news": [
   {
    "t": 1797588601,
@@ -117,8 +117,8 @@
    "name": "S&P 500",
    "note": "SPY ETF",
    "state": "pre",
-   "price": 714.19,
-   "day": -0.69,
+   "price": 714.68,
+   "day": -0.62,
    "ma": {
     "3_8": {
      "side": "above",
@@ -142,23 +142,23 @@
     }
    },
    "1w": {
-    "pct": 1.51,
+    "pct": 1.58,
     "since_listing": false
    },
    "1m": {
-    "pct": -2.49,
+    "pct": -2.42,
     "since_listing": false
    },
    "6m": {
-    "pct": -4.36,
+    "pct": -4.29,
     "since_listing": false
    },
    "1y": {
-    "pct": 6.37,
+    "pct": 6.45,
     "since_listing": false
    },
    "ytd": {
-    "pct": 4.73,
+    "pct": 4.8,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 43906.03,
-   "day": -3.47,
+   "price": 43982.24,
+   "day": -3.48,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -6.17,
+    "pct": -6.01,
     "since_listing": false
    },
    "1m": {
-    "pct": -30.29,
+    "pct": -30.17,
     "since_listing": false
    },
    "6m": {
-    "pct": -30.9,
+    "pct": -30.78,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.63,
+    "pct": -48.54,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.83,
+    "pct": -49.74,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 333.83,
-   "day": -1.58,
+   "price": 333.5,
+   "day": -1.68,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -1.29,
+    "pct": -1.38,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.29,
+    "pct": -5.38,
     "since_listing": false
    },
    "6m": {
-    "pct": -13.77,
+    "pct": -13.85,
     "since_listing": false
    },
    "1y": {
-    "pct": -16.39,
+    "pct": -16.48,
     "since_listing": false
    },
    "ytd": {
-    "pct": -15.77,
+    "pct": -15.85,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 135.35,
-   "day": -1.76,
+   "price": 135.6,
+   "day": -1.58,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,47 +629,47 @@
     }
    },
    "1w": {
-    "pct": 7.76,
+    "pct": 7.96,
     "since_listing": false
    },
    "1m": {
-    "pct": -12.94,
+    "pct": -12.77,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.76,
+    "pct": -35.64,
     "since_listing": false
    },
    "1y": {
-    "pct": -20.82,
+    "pct": -20.67,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.43,
+    "pct": -27.29,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   135.35,
-   1797601843
+   135.6,
+   1797602067
   ],
   "QQQ": [
    662.45,
    1797601850
   ],
   "GLD": [
-   333.83,
-   1797600764
+   333.5,
+   1797602096
   ],
   "ANT": [
    140,
    1797599040
   ],
   "SPY": [
-   714.19,
-   1797601020
+   714.68,
+   1797602087
   ],
   "USO": [
    135.16,
@@ -686,8 +686,9 @@
  },
  "ws": {
   "symbols": [
+   "GLD",
    "NVDA",
-   "QQQ"
+   "SPY"
   ],
   "error": null
  },
