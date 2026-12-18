@@ -1,5 +1,5 @@
 {
- "updated": 1797596744,
+ "updated": 1797596990,
  "news": [
   {
    "t": 1797588601,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44560.69,
-   "day": -2.69,
+   "price": 44547.96,
+   "day": -2.74,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.77,
+    "pct": -4.8,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.25,
+    "pct": -29.27,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.87,
+    "pct": -29.89,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.86,
+    "pct": -47.87,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.08,
+    "pct": -49.09,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 137.35,
-   "day": -0.3,
+   "price": 137.27,
+   "day": -0.36,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,31 +629,31 @@
     }
    },
    "1w": {
-    "pct": 9.36,
+    "pct": 9.29,
     "since_listing": false
    },
    "1m": {
-    "pct": -11.65,
+    "pct": -11.7,
     "since_listing": false
    },
    "6m": {
-    "pct": -34.81,
+    "pct": -34.85,
     "since_listing": false
    },
    "1y": {
-    "pct": -19.65,
+    "pct": -19.7,
     "since_listing": false
    },
    "ytd": {
-    "pct": -26.35,
+    "pct": -26.4,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   137.35,
-   1797596785
+   137.27,
+   1797596999
   ],
   "QQQ": [
    664.85,
@@ -680,7 +680,7 @@
   "symbols": [
    "NVDA"
   ],
-  "error": null
+  "error": "no close frame received or sent"
  },
  "errors": []
 }
