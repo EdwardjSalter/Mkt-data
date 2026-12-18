@@ -1,6 +1,20 @@
 {
- "updated": 1797567225,
+ "updated": 1797567412,
  "news": [
+  {
+   "t": 1797565447,
+   "source": "Yahoo",
+   "headline": "Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027",
+   "url": "https://finnhub.io/api/news?id=9076a62bde440aa5a21f549009f04079812ab14ba9aa2db939d0d006e612d745",
+   "tag": "NVDA +11.8%"
+  },
+  {
+   "t": 1797564876,
+   "source": "Yahoo",
+   "headline": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
+   "url": "https://finnhub.io/api/news?id=648329fc3d84db61da9110d01ad5d07a163136cf7850507f06584b76904534e7",
+   "tag": "NVDA +11.8%"
+  },
   {
    "t": 1797553762,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Anthropic\u2019s stuffed animal-loving Daniela Amodei becomes America\u2019s richest self-made woman",
    "url": "https://finnhub.io/api/news?id=d02100920372ddc233488ead7f38b779e51025846b0f9c3ab6794945d5be88b3",
    "tag": "ANT +4.6%"
-  },
-  {
-   "t": 1797544399,
-   "source": "Yahoo",
-   "headline": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
-   "url": "https://finnhub.io/api/news?id=95458439b594f2b39e6be3d6a52f981afb403ab366013c7f79bb7596853caed9",
-   "tag": "NVDA +11.8%"
-  },
-  {
-   "t": 1797542520,
-   "source": "Yahoo",
-   "headline": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today\u2019s Market",
-   "url": "https://finnhub.io/api/news?id=5b3a763038a573f74342fd61a8087e3c429fad32b29a0ef01693ce97064afffb",
-   "tag": "NVDA +11.8%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44794.22,
-   "day": -0.35,
+   "price": 44722.39,
+   "day": -0.65,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.27,
+    "pct": -4.43,
     "since_listing": false
    },
    "1m": {
-    "pct": -28.88,
+    "pct": -29.0,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.5,
+    "pct": -29.62,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.59,
+    "pct": -47.67,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.81,
+    "pct": -48.89,
     "since_listing": false
    }
   },
