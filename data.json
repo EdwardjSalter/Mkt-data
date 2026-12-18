@@ -1,6 +1,20 @@
 {
- "updated": 1797583724,
+ "updated": 1797583911,
  "news": [
+  {
+   "t": 1797582001,
+   "source": "Yahoo",
+   "headline": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors",
+   "url": "https://finnhub.io/api/news?id=003d1e35669f913bd8eece1f532c8f1873c284da8c4a0585b84584532eb9f5f0",
+   "tag": "NVDA +11.8%"
+  },
+  {
+   "t": 1797581515,
+   "source": "Yahoo",
+   "headline": "\u2018As Serious as Four Heart Attacks\u2019: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA\u2019s Next Move",
+   "url": "https://finnhub.io/api/news?id=d90096f1cea69c2082eaf265c3e3bd989813d127ad6d5ba89b81945937e6cf64",
+   "tag": "NVDA +11.8%"
+  },
   {
    "t": 1797572448,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Jim Cramer gives blunt warning about Anthropic stock",
    "url": "https://finnhub.io/api/news?id=25ff393a36bd280fda43d07b49eb5de4c080bc429fd21dad26e632f7a2dd97c3",
    "tag": "ANT +4.6%"
-  },
-  {
-   "t": 1797553762,
-   "source": "Yahoo",
-   "headline": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce \u2014 NVDA, MU, MRNA, GOOG In Focus",
-   "url": "https://finnhub.io/api/news?id=85e3553a05b88b9c32d41c2cef25cfdc1de55e817b2191ae1a433da355ce8116",
-   "tag": "NVDA +11.8%"
-  },
-  {
-   "t": 1797553561,
-   "source": "Yahoo",
-   "headline": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here\u2019s Which One I\u2019d Buy.",
-   "url": "https://finnhub.io/api/news?id=b46a318b1a4241eb5183651ac4cf3d53f1f301a214750d2efa3553e37e2b892e",
-   "tag": "NVDA +11.8%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44691.61,
-   "day": -1.14,
+   "price": 44745.6,
+   "day": -0.88,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.49,
+    "pct": -4.38,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.05,
+    "pct": -28.96,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.66,
+    "pct": -29.58,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.71,
+    "pct": -47.64,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.93,
+    "pct": -48.87,
     "since_listing": false
    }
   },
