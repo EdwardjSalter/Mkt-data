@@ -1,5 +1,5 @@
 {
- "updated": 1797626001,
+ "updated": 1797626187,
  "news": [
   {
    "t": 1797617723,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "open",
-   "price": 676.22,
-   "day": 1.32,
+   "price": 676.56,
+   "day": 1.37,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 5.57,
+    "pct": 5.62,
     "since_listing": false
    },
    "1m": {
-    "pct": 2.53,
+    "pct": 2.59,
     "since_listing": false
    },
    "6m": {
-    "pct": -8.7,
+    "pct": -8.65,
     "since_listing": false
    },
    "1y": {
-    "pct": 11.02,
+    "pct": 11.07,
     "since_listing": false
    },
    "ytd": {
-    "pct": 10.08,
+    "pct": 10.13,
     "since_listing": false
    }
   },
@@ -117,8 +117,8 @@
    "name": "S&P 500",
    "note": "SPY ETF",
    "state": "open",
-   "price": 726.74,
-   "day": 1.06,
+   "price": 726.97,
+   "day": 1.09,
    "ma": {
     "3_8": {
      "side": "above",
@@ -142,23 +142,23 @@
     }
    },
    "1w": {
-    "pct": 3.04,
+    "pct": 3.07,
     "since_listing": false
    },
    "1m": {
-    "pct": -0.47,
+    "pct": -0.44,
     "since_listing": false
    },
    "6m": {
-    "pct": -2.68,
+    "pct": -2.65,
     "since_listing": false
    },
    "1y": {
-    "pct": 7.43,
+    "pct": 7.47,
     "since_listing": false
    },
    "ytd": {
-    "pct": 6.57,
+    "pct": 6.61,
     "since_listing": false
    }
   },
@@ -166,8 +166,8 @@
    "name": "FTSE 100",
    "note": "EWU ETF, USD",
    "state": "open",
-   "price": 44.99,
-   "day": 0.47,
+   "price": 45,
+   "day": 0.49,
    "ma": {
     "3_8": {
      "side": "below",
@@ -191,23 +191,23 @@
     }
    },
    "1w": {
-    "pct": -2.87,
+    "pct": -2.85,
     "since_listing": false
    },
    "1m": {
-    "pct": -2.39,
+    "pct": -2.36,
     "since_listing": false
    },
    "6m": {
-    "pct": -1.03,
+    "pct": -1.01,
     "since_listing": false
    },
    "1y": {
-    "pct": 4.31,
+    "pct": 4.34,
     "since_listing": false
    },
    "ytd": {
-    "pct": 2.3,
+    "pct": 2.32,
     "since_listing": false
    }
   },
@@ -264,8 +264,8 @@
    "name": "DAX",
    "note": "EWG ETF, USD",
    "state": "open",
-   "price": 39.46,
-   "day": 0.56,
+   "price": 39.49,
+   "day": 0.64,
    "ma": {
     "3_8": {
      "side": "below",
@@ -289,23 +289,23 @@
     }
    },
    "1w": {
-    "pct": 0.13,
+    "pct": 0.2,
     "since_listing": false
    },
    "1m": {
-    "pct": -3.83,
+    "pct": -3.75,
     "since_listing": false
    },
    "6m": {
-    "pct": -4.96,
+    "pct": -4.89,
     "since_listing": false
    },
    "1y": {
-    "pct": -5.91,
+    "pct": -5.84,
     "since_listing": false
    },
    "ytd": {
-    "pct": -7.15,
+    "pct": -7.08,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45628.31,
-   "day": -1.03,
+   "price": 45651.65,
+   "day": -0.99,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.49,
+    "pct": -2.44,
     "since_listing": false
    },
    "1m": {
-    "pct": -27.56,
+    "pct": -27.52,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.19,
+    "pct": -28.15,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.61,
+    "pct": -46.58,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.86,
+    "pct": -47.83,
     "since_listing": false
    }
   },
@@ -362,8 +362,8 @@
    "name": "Crude oil",
    "note": "USO ETF",
    "state": "open",
-   "price": 136.7,
-   "day": 0.5,
+   "price": 136.69,
+   "day": 0.49,
    "ma": {
     "3_8": {
      "side": "above",
@@ -387,7 +387,7 @@
     }
    },
    "1w": {
-    "pct": 6.05,
+    "pct": 6.04,
     "since_listing": false
    },
    "1m": {
@@ -399,11 +399,11 @@
     "since_listing": false
    },
    "1y": {
-    "pct": 103.45,
+    "pct": 103.44,
     "since_listing": false
    },
    "ytd": {
-    "pct": 97.66,
+    "pct": 97.64,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "open",
-   "price": 334.62,
-   "day": -1.35,
+   "price": 334.59,
+   "day": -1.36,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,7 +436,7 @@
     }
    },
    "1w": {
-    "pct": -1.82,
+    "pct": -1.83,
     "since_listing": false
    },
    "1m": {
@@ -444,11 +444,11 @@
     "since_listing": false
    },
    "6m": {
-    "pct": -13.56,
+    "pct": -13.57,
     "since_listing": false
    },
    "1y": {
-    "pct": -16.04,
+    "pct": -16.05,
     "since_listing": false
    },
    "ytd": {
@@ -509,8 +509,8 @@
    "name": "SMH",
    "note": "Semis ETF",
    "state": "open",
-   "price": 468.68,
-   "day": 0.09,
+   "price": 468.87,
+   "day": 0.13,
    "ma": {
     "3_8": {
      "side": "above",
@@ -534,23 +534,23 @@
     }
    },
    "1w": {
-    "pct": 9.74,
+    "pct": 9.79,
     "since_listing": false
    },
    "1m": {
-    "pct": 1.99,
+    "pct": 2.03,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.97,
+    "pct": -28.95,
     "since_listing": false
    },
    "1y": {
-    "pct": 34.97,
+    "pct": 35.02,
     "since_listing": false
    },
    "ytd": {
-    "pct": 30.14,
+    "pct": 30.19,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "open",
-   "price": 140.09,
-   "day": 1.68,
+   "price": 140.06,
+   "day": 1.66,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 9.82,
+    "pct": 9.8,
     "since_listing": false
    },
    "1m": {
-    "pct": -7.2,
+    "pct": -7.22,
     "since_listing": false
    },
    "6m": {
-    "pct": -33.51,
+    "pct": -33.52,
     "since_listing": false
    },
    "1y": {
-    "pct": -19.55,
+    "pct": -19.57,
     "since_listing": false
    },
    "ytd": {
-    "pct": -24.88,
+    "pct": -24.9,
     "since_listing": false
    }
   }
