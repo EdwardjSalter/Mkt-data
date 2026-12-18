@@ -1,6 +1,20 @@
 {
- "updated": 1797553017,
+ "updated": 1797553203,
  "news": [
+  {
+   "t": 1797549602,
+   "source": "Yahoo",
+   "headline": "Is Nvidia Stock a Bargain or a Falling Knife?",
+   "url": "https://finnhub.io/api/news?id=cb7e276dd1f1a66ff0d0ea5c17ae33196ab3ff3166a7e62d4406040823f08f60",
+   "tag": "NVDA +11.8%"
+  },
+  {
+   "t": 1797549443,
+   "source": "Yahoo",
+   "headline": "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
+   "url": "https://finnhub.io/api/news?id=bcc60957081ae420fcdde88bde200a2dc1afe2e7b86a6a8804f1cf82f260aadc",
+   "tag": "NVDA +11.8%"
+  },
   {
    "t": 1797544399,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "FTSE 100 snaps five-day losing streak as BoE holds rates steady - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnpOci1teE9mdXRWc3I4eUxtUXFEeXJlNUpZZzg5SERkQzJNc2YzZWN2Nk9NaHFKcWlvaVlzREFOZnBlSmJYREl3d2NrNHlVWkNGTEF6a3NtZWhSNVRBdkg1ZlRCZ05DQ1JabTdzRFU4Ym4zbzRpd2JKWDRiaEZkanVqSzRucW14dHI0dWxhRjBwcTFGYXNFSGdB?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1797529519,
-   "source": "Yahoo",
-   "headline": "Nvidia Received US Licenses To Sell 127K H200 Chips To China, Highlights Lutnick \u2013 Says Jensen Huang Should Not Be Indicted",
-   "url": "https://finnhub.io/api/news?id=3850148e705d849bdc01742f6f6c901ee5c0c6c0c204ca6df4dfb336252292f4",
-   "tag": "NVDA +12.2%"
-  },
-  {
-   "t": 1797528449,
-   "source": "Yahoo",
-   "headline": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
-   "url": "https://finnhub.io/api/news?id=f9d3bb8904298b6c07a64a8694c07f4992a1ecdca6f75fbe75e22ecea1421e0d",
-   "tag": "NVDA +12.2%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45460,
-   "day": 3.28,
+   "price": 45367.36,
+   "day": 3.31,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.85,
+    "pct": -3.05,
     "since_listing": false
    },
    "1m": {
-    "pct": -27.83,
+    "pct": -27.97,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.46,
+    "pct": -28.6,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.81,
+    "pct": -46.92,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.05,
+    "pct": -48.16,
     "since_listing": false
    }
   },
