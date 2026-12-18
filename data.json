@@ -1,5 +1,5 @@
 {
- "updated": 1797554961,
+ "updated": 1797555148,
  "news": [
   {
    "t": 1797549602,
@@ -14,6 +14,20 @@
    "headline": "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
    "url": "https://finnhub.io/api/news?id=bcc60957081ae420fcdde88bde200a2dc1afe2e7b86a6a8804f1cf82f260aadc",
    "tag": "NVDA +11.8%"
+  },
+  {
+   "t": 1797547800,
+   "source": "Yahoo",
+   "headline": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
+   "url": "https://finnhub.io/api/news?id=efb4efb887d5c1eb926953b620f23c531ec5a3c2174fd26f1caaef42ffa829af",
+   "tag": "ANT +4.6%"
+  },
+  {
+   "t": 1797546188,
+   "source": "Yahoo",
+   "headline": "Anthropic\u2019s stuffed animal-loving Daniela Amodei becomes America\u2019s richest self-made woman",
+   "url": "https://finnhub.io/api/news?id=d02100920372ddc233488ead7f38b779e51025846b0f9c3ab6794945d5be88b3",
+   "tag": "ANT +4.6%"
   },
   {
    "t": 1797544399,
@@ -42,20 +56,6 @@
    "headline": "Washington Is Restricting China's Access To Nvidia Chips. Alibaba And Tencent Are Eyeing US Data Centers Instead.",
    "url": "https://finnhub.io/api/news?id=2fa70418b36fb71f8e6126fe931f1b52303b76ef08986701249e14248b74b338",
    "tag": "NVDA +11.8%"
-  },
-  {
-   "t": 1797536342,
-   "source": "Yahoo",
-   "headline": "Should You Buy Nvidia Stock Before Jan. 5?",
-   "url": "https://finnhub.io/api/news?id=28163cdf5ad3419ccf49e5e83a9ca761b1d921f0a6b4d028d1d69bc5bb8ee093",
-   "tag": "NVDA +11.8%"
-  },
-  {
-   "t": 1797531476,
-   "source": "Reuters",
-   "headline": "FTSE 100 snaps five-day losing streak as BoE holds rates steady - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnpOci1teE9mdXRWc3I4eUxtUXFEeXJlNUpZZzg5SERkQzJNc2YzZWN2Nk9NaHFKcWlvaVlzREFOZnBlSmJYREl3d2NrNHlVWkNGTEF6a3NtZWhSNVRBdkg1ZlRCZ05DQ1JabTdzRFU4Ym4zbzRpd2JKWDRiaEZkanVqSzRucW14dHI0dWxhRjBwcTFGYXNFSGdB?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45226.68,
-   "day": 1.75,
+   "price": 45174.07,
+   "day": 1.83,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.35,
+    "pct": -3.46,
     "since_listing": false
    },
    "1m": {
-    "pct": -28.2,
+    "pct": -28.28,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.82,
+    "pct": -28.91,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.08,
+    "pct": -47.14,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.32,
+    "pct": -48.38,
     "since_listing": false
    }
   },
