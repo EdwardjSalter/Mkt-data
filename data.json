@@ -1,6 +1,20 @@
 {
- "updated": 1797632034,
+ "updated": 1797632221,
  "news": [
+  {
+   "t": 1797629830,
+   "source": "Yahoo",
+   "headline": "Nvidia board talked to administration on Huang return day after removal: NYT",
+   "url": "https://finnhub.io/api/news?id=b628253de262cdd0ae601745149eb89e2abc678deebc74e0c5049e1041bcc4e0",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797629522,
+   "source": "Yahoo",
+   "headline": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+   "url": "https://finnhub.io/api/news?id=1ca0d49a7bd8ef795f5046476f622e4b41af504edea3543b31bbcd8ff67b6799",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797625420,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
    "tag": "Macro"
-  },
-  {
-   "t": 1797602118,
-   "source": "Yahoo",
-   "headline": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-   "url": "https://finnhub.io/api/news?id=63a1a2ba8cc9048176dade9e9f0dcf7d486c43d89ab09105f612b9ae167765c2",
-   "tag": "NVDA -2.0%"
-  },
-  {
-   "t": 1797600734,
-   "source": "Yahoo",
-   "headline": "Nvidia Gains Let A Couple Spend $100,000 Federal Tax-Free",
-   "url": "https://finnhub.io/api/news?id=caf52184566483abf4749af9aeaba2ccd47cce3dde7207677b4dd2ff5b16d05a",
-   "tag": "NVDA -2.0%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45886.61,
-   "day": 0.1,
+   "price": 45960.85,
+   "day": 0.13,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.94,
+    "pct": -1.78,
     "since_listing": false
    },
    "1m": {
-    "pct": -27.15,
+    "pct": -27.03,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.78,
+    "pct": -27.67,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.31,
+    "pct": -46.22,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.56,
+    "pct": -47.48,
     "since_listing": false
    }
   },
