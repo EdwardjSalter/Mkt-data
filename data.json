@@ -1,6 +1,13 @@
 {
- "updated": 1797571702,
+ "updated": 1797571988,
  "news": [
+  {
+   "t": 1797568476,
+   "source": "Reuters",
+   "headline": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797565447,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
    "url": "https://finnhub.io/api/news?id=bcc60957081ae420fcdde88bde200a2dc1afe2e7b86a6a8804f1cf82f260aadc",
    "tag": "NVDA +11.8%"
-  },
-  {
-   "t": 1797547800,
-   "source": "Yahoo",
-   "headline": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
-   "url": "https://finnhub.io/api/news?id=efb4efb887d5c1eb926953b620f23c531ec5a3c2174fd26f1caaef42ffa829af",
-   "tag": "ANT +4.6%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44599.85,
-   "day": -1.08,
+   "price": 44739.42,
+   "day": -0.82,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.69,
+    "pct": -4.39,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.19,
+    "pct": -28.97,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.81,
+    "pct": -29.59,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.81,
+    "pct": -47.65,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.03,
+    "pct": -48.87,
     "since_listing": false
    }
   },
