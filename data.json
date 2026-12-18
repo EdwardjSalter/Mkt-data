@@ -1,5 +1,5 @@
 {
- "updated": 1797592635,
+ "updated": 1797592881,
  "news": [
   {
    "t": 1797582001,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 663.45,
-   "day": -0.59,
+   "price": 663.52,
+   "day": -0.58,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 4.87,
+    "pct": 4.88,
     "since_listing": false
    },
    "1m": {
-    "pct": 0.99,
+    "pct": 1.0,
     "since_listing": false
    },
    "6m": {
-    "pct": -10.42,
+    "pct": -10.41,
     "since_listing": false
    },
    "1y": {
-    "pct": 10.5,
+    "pct": 10.51,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.0,
+    "pct": 8.01,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44608.05,
-   "day": -2.55,
+   "price": 44610.25,
+   "day": -2.57,
    "ma": {
     "3_8": {
      "side": "below",
@@ -346,7 +346,7 @@
     "since_listing": false
    },
    "6m": {
-    "pct": -29.8,
+    "pct": -29.79,
     "since_listing": false
    },
    "1y": {
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 135.57,
-   "day": -1.6,
+   "price": 135.76,
+   "day": -1.46,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,35 +629,35 @@
     }
    },
    "1w": {
-    "pct": 7.94,
+    "pct": 8.09,
     "since_listing": false
    },
    "1m": {
-    "pct": -12.79,
+    "pct": -12.67,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.65,
+    "pct": -35.56,
     "since_listing": false
    },
    "1y": {
-    "pct": -20.69,
+    "pct": -20.58,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.31,
+    "pct": -27.21,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   135.57,
-   1797592161
+   135.76,
+   1797592938
   ],
   "QQQ": [
-   663.45,
-   1797590882
+   663.52,
+   1797592930
   ],
   "GLD": [
    333.96,
@@ -669,7 +669,10 @@
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "NVDA",
+   "QQQ"
+  ],
   "error": null
  },
  "errors": []
