@@ -1,6 +1,13 @@
 {
- "updated": 1797593374,
+ "updated": 1797593706,
  "news": [
+  {
+   "t": 1797588601,
+   "source": "Reuters",
+   "headline": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797582001,
    "source": "Yahoo",
@@ -14,13 +21,6 @@
    "headline": "\u2018As Serious as Four Heart Attacks\u2019: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA\u2019s Next Move",
    "url": "https://finnhub.io/api/news?id=d90096f1cea69c2082eaf265c3e3bd989813d127ad6d5ba89b81945937e6cf64",
    "tag": "NVDA +11.8%"
-  },
-  {
-   "t": 1797581199,
-   "source": "Reuters",
-   "headline": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1797572448,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 663.52,
-   "day": -0.58,
+   "price": 663.83,
+   "day": -0.53,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 4.88,
+    "pct": 4.93,
     "since_listing": false
    },
    "1m": {
-    "pct": 1.0,
+    "pct": 1.05,
     "since_listing": false
    },
    "6m": {
-    "pct": -10.41,
+    "pct": -10.37,
     "since_listing": false
    },
    "1y": {
-    "pct": 10.51,
+    "pct": 10.56,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.01,
+    "pct": 8.06,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44444.41,
-   "day": -2.84,
+   "price": 44487.54,
+   "day": -2.78,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -5.02,
+    "pct": -4.93,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.44,
+    "pct": -29.37,
     "since_listing": false
    },
    "6m": {
-    "pct": -30.05,
+    "pct": -29.99,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.0,
+    "pct": -47.95,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.21,
+    "pct": -49.16,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 135.76,
-   "day": -1.46,
+   "price": 135.9,
+   "day": -1.36,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,35 +629,35 @@
     }
    },
    "1w": {
-    "pct": 8.09,
+    "pct": 8.2,
     "since_listing": false
    },
    "1m": {
-    "pct": -12.67,
+    "pct": -12.58,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.56,
+    "pct": -35.5,
     "since_listing": false
    },
    "1y": {
-    "pct": -20.58,
+    "pct": -20.5,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.21,
+    "pct": -27.13,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   135.76,
-   1797592938
+   135.9,
+   1797593757
   ],
   "QQQ": [
-   663.52,
-   1797592930
+   663.83,
+   1797593765
   ],
   "GLD": [
    333.96,
@@ -669,7 +669,10 @@
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "NVDA",
+   "QQQ"
+  ],
   "error": null
  },
  "errors": []
