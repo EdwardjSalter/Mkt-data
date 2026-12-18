@@ -1,5 +1,5 @@
 {
- "updated": 1797570582,
+ "updated": 1797570769,
  "news": [
   {
    "t": 1797565447,
@@ -14,6 +14,13 @@
    "headline": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
    "url": "https://finnhub.io/api/news?id=648329fc3d84db61da9110d01ad5d07a163136cf7850507f06584b76904534e7",
    "tag": "NVDA +11.8%"
+  },
+  {
+   "t": 1797563820,
+   "source": "Yahoo",
+   "headline": "Jim Cramer gives blunt warning about Anthropic stock",
+   "url": "https://finnhub.io/api/news?id=25ff393a36bd280fda43d07b49eb5de4c080bc429fd21dad26e632f7a2dd97c3",
+   "tag": "ANT +4.6%"
   },
   {
    "t": 1797553762,
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
    "url": "https://finnhub.io/api/news?id=efb4efb887d5c1eb926953b620f23c531ec5a3c2174fd26f1caaef42ffa829af",
-   "tag": "ANT +4.6%"
-  },
-  {
-   "t": 1797546188,
-   "source": "Yahoo",
-   "headline": "Anthropic\u2019s stuffed animal-loving Daniela Amodei becomes America\u2019s richest self-made woman",
-   "url": "https://finnhub.io/api/news?id=d02100920372ddc233488ead7f38b779e51025846b0f9c3ab6794945d5be88b3",
    "tag": "ANT +4.6%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44578.11,
-   "day": -1.09,
+   "price": 44587.3,
+   "day": -0.92,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.73,
+    "pct": -4.71,
     "since_listing": false
    },
    "1m": {
-    "pct": -29.23,
+    "pct": -29.21,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.84,
+    "pct": -29.83,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.84,
+    "pct": -47.83,
     "since_listing": false
    },
    "ytd": {
-    "pct": -49.06,
+    "pct": -49.05,
     "since_listing": false
    }
   },
