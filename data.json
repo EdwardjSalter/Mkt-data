@@ -1,6 +1,20 @@
 {
- "updated": 1797684615,
+ "updated": 1797684802,
  "news": [
+  {
+   "t": 1797683400,
+   "source": "Yahoo",
+   "headline": "Howard Lutnick Grilled Over Nvidia\u2019s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok\u2019s Next Models: Mag 7 Voices This Week",
+   "url": "https://finnhub.io/api/news?id=4e7d77b330be9278fb4899dc388017c327bc70acdcc6d287ed53b79bc5d40fb0",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797680357,
+   "source": "Yahoo",
+   "headline": "Nvidia\u2019s Margin Beats Leaned on Provision Releases. In Three of Four Quarters It \u201cWould Have Missed the Midpoint,\u201d WSJ Says",
+   "url": "https://finnhub.io/api/news?id=f6792a53dcadec485b016c695348cb3d2e3e43707e287a2fe5afaf7fd3e9482e",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797678667,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
    "url": "https://finnhub.io/api/news?id=c90b8035b128b964d6d9dae7046c6e428c90013f38adab1a9c087ad1b5a69812",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797645962,
-   "source": "Yahoo",
-   "headline": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030",
-   "url": "https://finnhub.io/api/news?id=9ff0e115f662841d8787ae2ea4b7272f4769bd079667d7d534af0681654f0e7c",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797641581,
-   "source": "Yahoo",
-   "headline": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
-   "url": "https://finnhub.io/api/news?id=e7b098ca10467712b1ab85a07c4c4ff1e71050b0d1694c5fb2b01576d54f82e6",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47240.84,
-   "day": 6.35,
+   "price": 47222.93,
+   "day": 6.33,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.29,
+    "pct": -1.33,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.68,
+    "pct": -23.71,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.46,
+    "pct": -26.49,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.38,
+    "pct": -46.4,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.02,
+    "pct": -46.04,
     "since_listing": false
    }
   },
