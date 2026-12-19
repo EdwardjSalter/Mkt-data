@@ -1,6 +1,13 @@
 {
- "updated": 1797711156,
+ "updated": 1797711343,
  "news": [
+  {
+   "t": 1797704702,
+   "source": "Yahoo",
+   "headline": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
+   "url": "https://finnhub.io/api/news?id=35ab06808ebc3c4e900a38eaf1a14da66298136c2c7c0f240b75f5752416fbc0",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797702781,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia\u2019s Margin Beats Leaned on Provision Releases. In Three of Four Quarters It \u201cWould Have Missed the Midpoint,\u201d WSJ Says",
    "url": "https://finnhub.io/api/news?id=f6792a53dcadec485b016c695348cb3d2e3e43707e287a2fe5afaf7fd3e9482e",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797678667,
-   "source": "Yahoo",
-   "headline": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40%",
-   "url": "https://finnhub.io/api/news?id=71934ff93ca13ad9c9b808afbd4c7bdec950415834e9b42f891e787a61467b49",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46890.1,
-   "day": 2.76,
+   "price": 46869.66,
+   "day": 2.65,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.03,
+    "pct": -2.07,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.25,
+    "pct": -24.28,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.01,
+    "pct": -27.04,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.78,
+    "pct": -46.8,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.42,
+    "pct": -46.44,
     "since_listing": false
    }
   },
