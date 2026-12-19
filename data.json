@@ -1,6 +1,13 @@
 {
- "updated": 1797653362,
+ "updated": 1797653632,
  "news": [
+  {
+   "t": 1797645962,
+   "source": "Yahoo",
+   "headline": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030",
+   "url": "https://finnhub.io/api/news?id=9ff0e115f662841d8787ae2ea4b7272f4769bd079667d7d534af0681654f0e7c",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797641581,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia board talked to administration on Huang return day after removal: NYT",
    "url": "https://finnhub.io/api/news?id=b628253de262cdd0ae601745149eb89e2abc678deebc74e0c5049e1041bcc4e0",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797629522,
-   "source": "Yahoo",
-   "headline": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
-   "url": "https://finnhub.io/api/news?id=1ca0d49a7bd8ef795f5046476f622e4b41af504edea3543b31bbcd8ff67b6799",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46973.92,
-   "day": 4.88,
+   "price": 47022.1,
+   "day": 4.97,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.85,
+    "pct": -1.75,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.12,
+    "pct": -24.04,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.88,
+    "pct": -26.8,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.68,
+    "pct": -46.63,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.32,
+    "pct": -46.27,
     "since_listing": false
    }
   },
