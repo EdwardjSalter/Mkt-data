@@ -1,6 +1,20 @@
 {
- "updated": 1797639431,
+ "updated": 1797639700,
  "news": [
+  {
+   "t": 1797637022,
+   "source": "Yahoo",
+   "headline": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts",
+   "url": "https://finnhub.io/api/news?id=b44126e9bce12cf2e6b91840c505bf45c32d1cda0e5c3bdd368b5e385e9b790a",
+   "tag": "ANT +12.8%"
+  },
+  {
+   "t": 1797635294,
+   "source": "Yahoo",
+   "headline": "Anthropic jumps 12%, closes above $2 trillion for first time",
+   "url": "https://finnhub.io/api/news?id=3e690f9a581a28a93a5eb50cf8799f549bdc8cce38ac542dd6e1fb4749c75bb9",
+   "tag": "ANT +12.8%"
+  },
   {
    "t": 1797634116,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
    "url": "https://finnhub.io/api/news?id=a3e058eec77010480a5e037ede3156beb7d317fe9c5b2304597da12c4d33249e",
    "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797618568,
-   "source": "Yahoo",
-   "headline": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
-   "url": "https://finnhub.io/api/news?id=dae2f08383fe382031ddb7005f22042d6525a0faaf989eceb4fa50d5ec60f50d",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797617723,
-   "source": "CNBC",
-   "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-   "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45845.05,
-   "day": 0.89,
+   "price": 45792.63,
+   "day": 0.86,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.21,
+    "pct": -4.32,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.94,
+    "pct": -26.02,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.63,
+    "pct": -28.72,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.96,
+    "pct": -48.02,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.61,
+    "pct": -47.67,
     "since_listing": false
    }
   },
