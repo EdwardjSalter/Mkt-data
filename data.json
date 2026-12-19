@@ -1,5 +1,5 @@
 {
- "updated": 1797688161,
+ "updated": 1797688348,
  "news": [
   {
    "t": 1797683400,
@@ -30,6 +30,20 @@
    "tag": "NVDA +2.5%"
   },
   {
+   "t": 1797669086,
+   "source": "SeekingAlpha",
+   "headline": "Anthropic: AI's Likely Big Winner",
+   "url": "https://finnhub.io/api/news?id=42401d14466b09bab99d0fec45597f3f3dff3f2ddd6e8dce65c2a1a90e54d9e1",
+   "tag": "ANT +12.8%"
+  },
+  {
+   "t": 1797669000,
+   "source": "SeekingAlpha",
+   "headline": "Analysts Jump On The Anthropic Love Train",
+   "url": "https://finnhub.io/api/news?id=e90cc6284bc17a8d2b2b351c4ff896ad4b5b503e565872fe0b30630d3c68d8a5",
+   "tag": "ANT +12.8%"
+  },
+  {
    "t": 1797664266,
    "source": "Yahoo",
    "headline": "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia Board Tells Senator Cory Booker It Consulted Trump Admin Officials Before Reinstating Jensen Huang As CEO: Report",
    "url": "https://finnhub.io/api/news?id=f12625cae6fb3f2371ec07d5b50a91f965049b1bf0d73a45972029bf1c7ecd5f",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797657602,
-   "source": "Yahoo",
-   "headline": "Jensen Huang Isn\u2019t the Only Problem For Nvidia Right Now. Here\u2019s the Bigger Risk to Its 2027 Financial Results.",
-   "url": "https://finnhub.io/api/news?id=b225a4a91ccfebd7e0fb1549709cca5baa9e159259ea7d40a6fd48fdbbc58344",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797653820,
-   "source": "Yahoo",
-   "headline": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
-   "url": "https://finnhub.io/api/news?id=c90b8035b128b964d6d9dae7046c6e428c90013f38adab1a9c087ad1b5a69812",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47282.63,
-   "day": 7.39,
+   "price": 47315.84,
+   "day": 7.52,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.21,
+    "pct": -1.14,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.62,
+    "pct": -23.56,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.4,
+    "pct": -26.35,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.33,
+    "pct": -46.29,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.97,
+    "pct": -45.93,
     "since_listing": false
    }
   },
