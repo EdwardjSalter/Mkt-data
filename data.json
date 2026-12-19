@@ -1,6 +1,20 @@
 {
- "updated": 1797696851,
+ "updated": 1797697038,
  "news": [
+  {
+   "t": 1797693698,
+   "source": "Yahoo",
+   "headline": "Nvidia Can Pay a \u201c$50 Billion Fine,\u201d per Josh Brown. A Data Center Moratorium Is the Real Threat",
+   "url": "https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797692972,
+   "source": "Yahoo",
+   "headline": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
+   "url": "https://finnhub.io/api/news?id=570e4764d3a1aff4384dfc363b6a28fc21b43c26b4b1911670a798e44e0b95b4",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797685419,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia Could Cover Up to 25% of Losses on Anthropic\u2019s $17 Billion Chip Loan. Its Financing Role Isn\u2019t Over",
    "url": "https://finnhub.io/api/news?id=65fcc74d17d09b0f9eb5a89f72525bab00405614f5a12dace0ce76922fc492b5",
-   "tag": "ANT +12.8%"
-  },
-  {
-   "t": 1797673717,
-   "source": "Yahoo",
-   "headline": "Anthropic Is Worried AI Could Become Too Powerful For Humans To Control \u2014 Here's What It's Doing",
-   "url": "https://finnhub.io/api/news?id=05e37d2dbdbf508d9e47c0c05749fd903d19c36d49ccf585759996bf9f445dc9",
-   "tag": "ANT +12.8%"
-  },
-  {
-   "t": 1797669086,
-   "source": "SeekingAlpha",
-   "headline": "Anthropic: AI's Likely Big Winner",
-   "url": "https://finnhub.io/api/news?id=42401d14466b09bab99d0fec45597f3f3dff3f2ddd6e8dce65c2a1a90e54d9e1",
    "tag": "ANT +12.8%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47221.15,
-   "day": 4.64,
+   "price": 47207.31,
+   "day": 4.12,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.34,
+    "pct": -1.36,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.72,
+    "pct": -23.74,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.49,
+    "pct": -26.51,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.4,
+    "pct": -46.42,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.04,
+    "pct": -46.05,
     "since_listing": false
    }
   },
