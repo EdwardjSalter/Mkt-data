@@ -1,6 +1,13 @@
 {
- "updated": 1797660760,
+ "updated": 1797660947,
  "news": [
+  {
+   "t": 1797657602,
+   "source": "Yahoo",
+   "headline": "Jensen Huang Isn\u2019t the Only Problem For Nvidia Right Now. Here\u2019s the Bigger Risk to Its 2027 Financial Results.",
+   "url": "https://finnhub.io/api/news?id=b225a4a91ccfebd7e0fb1549709cca5baa9e159259ea7d40a6fd48fdbbc58344",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797653820,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Forget Nvidia: SpaceX Has More to Lose From Anthropic\u2019s Possible $17 Billion Chip Borrowing",
    "url": "https://finnhub.io/api/news?id=445b0f7cf5b1b0e5e0b59f799fa63603632a3b91b4114a9227e9b7cf820f530e",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797632040,
-   "source": "Yahoo",
-   "headline": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today\u2019s Market",
-   "url": "https://finnhub.io/api/news?id=665144c464778e72f174d4194b3407bf7f08f877845aef22faaf151b51ad77b9",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47129.82,
-   "day": 5.03,
+   "price": 46984.07,
+   "day": 4.57,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.53,
+    "pct": -1.83,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.86,
+    "pct": -24.1,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.63,
+    "pct": -26.86,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.51,
+    "pct": -46.67,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.14,
+    "pct": -46.31,
     "since_listing": false
    }
   },
