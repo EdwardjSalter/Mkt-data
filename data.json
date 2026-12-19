@@ -1,6 +1,13 @@
 {
- "updated": 1797657596,
+ "updated": 1797657783,
  "news": [
+  {
+   "t": 1797653820,
+   "source": "Yahoo",
+   "headline": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
+   "url": "https://finnhub.io/api/news?id=c90b8035b128b964d6d9dae7046c6e428c90013f38adab1a9c087ad1b5a69812",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797645962,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today\u2019s Market",
    "url": "https://finnhub.io/api/news?id=665144c464778e72f174d4194b3407bf7f08f877845aef22faaf151b51ad77b9",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797629830,
-   "source": "Yahoo",
-   "headline": "Nvidia board talked to administration on Huang return day after removal: NYT",
-   "url": "https://finnhub.io/api/news?id=b628253de262cdd0ae601745149eb89e2abc678deebc74e0c5049e1041bcc4e0",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46952.51,
-   "day": 5.21,
+   "price": 46969.42,
+   "day": 5.3,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.9,
+    "pct": -1.86,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.15,
+    "pct": -24.12,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.91,
+    "pct": -26.88,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.71,
+    "pct": -46.69,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.35,
+    "pct": -46.33,
     "since_listing": false
    }
   },
