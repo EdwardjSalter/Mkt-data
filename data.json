@@ -1,6 +1,13 @@
 {
- "updated": 1797703869,
+ "updated": 1797704056,
  "news": [
+  {
+   "t": 1797702781,
+   "source": "Yahoo",
+   "headline": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
+   "url": "https://finnhub.io/api/news?id=bbbd43bc6454725a8574617bcede73d41327c94bb50fcbbfdd32f89ad5923cbb",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797693698,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40%",
    "url": "https://finnhub.io/api/news?id=71934ff93ca13ad9c9b808afbd4c7bdec950415834e9b42f891e787a61467b49",
    "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797677446,
-   "source": "Yahoo",
-   "headline": "Nvidia Could Cover Up to 25% of Losses on Anthropic\u2019s $17 Billion Chip Loan. Its Financing Role Isn\u2019t Over",
-   "url": "https://finnhub.io/api/news?id=65fcc74d17d09b0f9eb5a89f72525bab00405614f5a12dace0ce76922fc492b5",
-   "tag": "ANT +12.8%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46689.64,
-   "day": 2.09,
+   "price": 46717.95,
+   "day": 2.06,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.45,
+    "pct": -2.39,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.57,
+    "pct": -24.53,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.32,
+    "pct": -27.28,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.01,
+    "pct": -46.97,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.65,
+    "pct": -46.61,
     "since_listing": false
    }
   },
