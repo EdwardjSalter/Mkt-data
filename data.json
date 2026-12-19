@@ -1,6 +1,20 @@
 {
- "updated": 1797643893,
+ "updated": 1797644079,
  "news": [
+  {
+   "t": 1797641581,
+   "source": "Yahoo",
+   "headline": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
+   "url": "https://finnhub.io/api/news?id=e7b098ca10467712b1ab85a07c4c4ff1e71050b0d1694c5fb2b01576d54f82e6",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797641340,
+   "source": "Yahoo",
+   "headline": "Nvidia Stock\u2019s Recovery Is an Uphill Battle",
+   "url": "https://finnhub.io/api/news?id=80cc8fcdb1527c2748d8c9fc878c6ac1fa75a8836965653ef1e8c3aabfe5b04b",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797637022,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
    "url": "https://finnhub.io/api/news?id=1ca0d49a7bd8ef795f5046476f622e4b41af504edea3543b31bbcd8ff67b6799",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797625420,
-   "source": "Reuters",
-   "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797621902,
-   "source": "Yahoo",
-   "headline": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
-   "url": "https://finnhub.io/api/news?id=a3e058eec77010480a5e037ede3156beb7d317fe9c5b2304597da12c4d33249e",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46675.48,
-   "day": 2.73,
+   "price": 46778.53,
+   "day": 3.04,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.48,
+    "pct": -2.26,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.6,
+    "pct": -24.43,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.34,
+    "pct": -27.18,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.02,
+    "pct": -46.9,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.66,
+    "pct": -46.54,
     "since_listing": false
    }
   },
