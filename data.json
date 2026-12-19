@@ -1,6 +1,20 @@
 {
- "updated": 1797689559,
+ "updated": 1797689746,
  "news": [
+  {
+   "t": 1797685419,
+   "source": "Yahoo",
+   "headline": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List",
+   "url": "https://finnhub.io/api/news?id=78dfea2fc2c7c6ae2bbf816b89ca2e03db95d681be29cd83676d8dc93c6a8067",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797684602,
+   "source": "Yahoo",
+   "headline": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
+   "url": "https://finnhub.io/api/news?id=1423a76a39a38b03a3b2807a2e4c41c6f34d11bac3f5c984143f09dfa38cd0a0",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797683400,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Anthropic: AI's Likely Big Winner",
    "url": "https://finnhub.io/api/news?id=42401d14466b09bab99d0fec45597f3f3dff3f2ddd6e8dce65c2a1a90e54d9e1",
    "tag": "ANT +12.8%"
-  },
-  {
-   "t": 1797669000,
-   "source": "SeekingAlpha",
-   "headline": "Analysts Jump On The Anthropic Love Train",
-   "url": "https://finnhub.io/api/news?id=e90cc6284bc17a8d2b2b351c4ff896ad4b5b503e565872fe0b30630d3c68d8a5",
-   "tag": "ANT +12.8%"
-  },
-  {
-   "t": 1797664266,
-   "source": "Yahoo",
-   "headline": "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
-   "url": "https://finnhub.io/api/news?id=9b108689938e392f942ca47f33041d94945882e096541869a4164e270f488969",
-   "tag": "NVDA +2.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47307.75,
-   "day": 7.32,
+   "price": 47315,
+   "day": 7.42,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,15 +338,15 @@
     }
    },
    "1w": {
-    "pct": -1.16,
+    "pct": -1.14,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.58,
+    "pct": -23.56,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.36,
+    "pct": -26.35,
     "since_listing": false
    },
    "1y": {
@@ -354,7 +354,7 @@
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.94,
+    "pct": -45.93,
     "since_listing": false
    }
   },
