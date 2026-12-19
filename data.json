@@ -1,6 +1,20 @@
 {
- "updated": 1797667743,
+ "updated": 1797668013,
  "news": [
+  {
+   "t": 1797664266,
+   "source": "Yahoo",
+   "headline": "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
+   "url": "https://finnhub.io/api/news?id=9b108689938e392f942ca47f33041d94945882e096541869a4164e270f488969",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797661546,
+   "source": "Yahoo",
+   "headline": "Nvidia Board Tells Senator Cory Booker It Consulted Trump Admin Officials Before Reinstating Jensen Huang As CEO: Report",
+   "url": "https://finnhub.io/api/news?id=f12625cae6fb3f2371ec07d5b50a91f965049b1bf0d73a45972029bf1c7ecd5f",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797657602,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts",
    "url": "https://finnhub.io/api/news?id=b44126e9bce12cf2e6b91840c505bf45c32d1cda0e5c3bdd368b5e385e9b790a",
    "tag": "ANT +12.8%"
-  },
-  {
-   "t": 1797635294,
-   "source": "Yahoo",
-   "headline": "Anthropic jumps 12%, closes above $2 trillion for first time",
-   "url": "https://finnhub.io/api/news?id=3e690f9a581a28a93a5eb50cf8799f549bdc8cce38ac542dd6e1fb4749c75bb9",
-   "tag": "ANT +12.8%"
-  },
-  {
-   "t": 1797634116,
-   "source": "Yahoo",
-   "headline": "Forget Nvidia: SpaceX Has More to Lose From Anthropic\u2019s Possible $17 Billion Chip Borrowing",
-   "url": "https://finnhub.io/api/news?id=445b0f7cf5b1b0e5e0b59f799fa63603632a3b91b4114a9227e9b7cf820f530e",
-   "tag": "NVDA +2.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47324.52,
-   "day": 5.45,
+   "price": 47316.87,
+   "day": 5.63,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,15 +338,15 @@
     }
    },
    "1w": {
-    "pct": -1.12,
+    "pct": -1.14,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.55,
+    "pct": -23.56,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.33,
+    "pct": -26.34,
     "since_listing": false
    },
    "1y": {
@@ -354,7 +354,7 @@
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.92,
+    "pct": -45.93,
     "since_listing": false
    }
   },
