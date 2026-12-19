@@ -1,6 +1,20 @@
 {
- "updated": 1797682279,
+ "updated": 1797682469,
  "news": [
+  {
+   "t": 1797678667,
+   "source": "Yahoo",
+   "headline": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40%",
+   "url": "https://finnhub.io/api/news?id=71934ff93ca13ad9c9b808afbd4c7bdec950415834e9b42f891e787a61467b49",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797677446,
+   "source": "Yahoo",
+   "headline": "Nvidia Could Cover Up to 25% of Losses on Anthropic\u2019s $17 Billion Chip Loan. Its Financing Role Isn\u2019t Over",
+   "url": "https://finnhub.io/api/news?id=65fcc74d17d09b0f9eb5a89f72525bab00405614f5a12dace0ce76922fc492b5",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797664266,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
    "url": "https://finnhub.io/api/news?id=e7b098ca10467712b1ab85a07c4c4ff1e71050b0d1694c5fb2b01576d54f82e6",
    "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797641340,
-   "source": "Yahoo",
-   "headline": "Nvidia Stock\u2019s Recovery Is an Uphill Battle",
-   "url": "https://finnhub.io/api/news?id=80cc8fcdb1527c2748d8c9fc878c6ac1fa75a8836965653ef1e8c3aabfe5b04b",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797637022,
-   "source": "Yahoo",
-   "headline": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts",
-   "url": "https://finnhub.io/api/news?id=b44126e9bce12cf2e6b91840c505bf45c32d1cda0e5c3bdd368b5e385e9b790a",
-   "tag": "ANT +12.8%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47169.55,
-   "day": 5.88,
+   "price": 47181.1,
+   "day": 5.85,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.44,
+    "pct": -1.42,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.8,
+    "pct": -23.78,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.57,
+    "pct": -26.55,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.46,
+    "pct": -46.45,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.1,
+    "pct": -46.08,
     "since_listing": false
    }
   },
