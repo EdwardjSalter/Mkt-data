@@ -1,5 +1,5 @@
 {
- "updated": 1797688723,
+ "updated": 1797688910,
  "news": [
   {
    "t": 1797683400,
@@ -27,7 +27,14 @@
    "source": "Yahoo",
    "headline": "Nvidia Could Cover Up to 25% of Losses on Anthropic\u2019s $17 Billion Chip Loan. Its Financing Role Isn\u2019t Over",
    "url": "https://finnhub.io/api/news?id=65fcc74d17d09b0f9eb5a89f72525bab00405614f5a12dace0ce76922fc492b5",
-   "tag": "NVDA +2.5%"
+   "tag": "ANT +12.8%"
+  },
+  {
+   "t": 1797673717,
+   "source": "Yahoo",
+   "headline": "Anthropic Is Worried AI Could Become Too Powerful For Humans To Control \u2014 Here's What It's Doing",
+   "url": "https://finnhub.io/api/news?id=05e37d2dbdbf508d9e47c0c05749fd903d19c36d49ccf585759996bf9f445dc9",
+   "tag": "ANT +12.8%"
   },
   {
    "t": 1797669086,
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
    "url": "https://finnhub.io/api/news?id=9b108689938e392f942ca47f33041d94945882e096541869a4164e270f488969",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797661546,
-   "source": "Yahoo",
-   "headline": "Nvidia Board Tells Senator Cory Booker It Consulted Trump Admin Officials Before Reinstating Jensen Huang As CEO: Report",
-   "url": "https://finnhub.io/api/news?id=f12625cae6fb3f2371ec07d5b50a91f965049b1bf0d73a45972029bf1c7ecd5f",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47313.16,
-   "day": 7.36,
+   "price": 47331.15,
+   "day": 7.34,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.14,
+    "pct": -1.11,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.57,
+    "pct": -23.54,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.35,
+    "pct": -26.32,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.3,
+    "pct": -46.28,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.93,
+    "pct": -45.91,
     "since_listing": false
    }
   },
