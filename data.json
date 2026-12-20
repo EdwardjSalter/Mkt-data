@@ -1,6 +1,13 @@
 {
- "updated": 1797732708,
+ "updated": 1797732895,
  "news": [
+  {
+   "t": 1797730757,
+   "source": "Yahoo",
+   "headline": "Trump admin\u2019s clumsy Nvidia moves are more crony than capitalism \u2014 and have crippled its stock price",
+   "url": "https://finnhub.io/api/news?id=ea4fdca69281ba5e4639dff4dae8d7acb417c80567470caf6c9bb9af94f7c0fe",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797721501,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia Can Pay a \u201c$50 Billion Fine,\u201d per Josh Brown. A Data Center Moratorium Is the Real Threat",
    "url": "https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797692972,
-   "source": "Yahoo",
-   "headline": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
-   "url": "https://finnhub.io/api/news?id=570e4764d3a1aff4384dfc363b6a28fc21b43c26b4b1911670a798e44e0b95b4",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46851.52,
-   "day": -0.59,
+   "price": 46804.98,
+   "day": -0.82,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.59,
+    "pct": -1.69,
     "since_listing": false
    },
    "1m": {
-    "pct": -20.32,
+    "pct": -20.4,
     "since_listing": false
    },
    "6m": {
-    "pct": -25.91,
+    "pct": -25.99,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.97,
+    "pct": -47.02,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.46,
+    "pct": -46.51,
     "since_listing": false
    }
   },
