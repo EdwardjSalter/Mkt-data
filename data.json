@@ -1,6 +1,20 @@
 {
- "updated": 1797761835,
+ "updated": 1797762022,
  "news": [
+  {
+   "t": 1797759010,
+   "source": "Yahoo",
+   "headline": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+   "url": "https://finnhub.io/api/news?id=422678756a36b455feccb73411dfee608ee3aa3f1161ee167d53a952a4240daa",
+   "tag": "ANT +12.8%"
+  },
+  {
+   "t": 1797757637,
+   "source": "Yahoo",
+   "headline": "Anthropic PBC (ANT) Unveils $100 Million Biology Grants And Broader Enterprise AI Push",
+   "url": "https://finnhub.io/api/news?id=a2efc7533e0d36d6e7f42a687a0d343ea7bb6a493380707f476a95043d92097f",
+   "tag": "ANT +12.8%"
+  },
   {
    "t": 1797757501,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
    "url": "https://finnhub.io/api/news?id=6da815cc47f3588b0f3dd4b591d2772c68875d3a43bbff8c808a24c10ac138b1",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797734820,
-   "source": "Yahoo",
-   "headline": "Wells Fargo resets Nvidia stock price target",
-   "url": "https://finnhub.io/api/news?id=3d1c624e2a5e1f02da59dfedbe7f919293c28f5c72c9333a24767284e650c45e",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797730757,
-   "source": "Yahoo",
-   "headline": "Trump admin\u2019s clumsy Nvidia moves are more crony than capitalism \u2014 and have crippled its stock price",
-   "url": "https://finnhub.io/api/news?id=ea4fdca69281ba5e4639dff4dae8d7acb417c80567470caf6c9bb9af94f7c0fe",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46375.11,
-   "day": -1.35,
+   "price": 46284.51,
+   "day": -1.5,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.6,
+    "pct": -2.79,
     "since_listing": false
    },
    "1m": {
-    "pct": -21.13,
+    "pct": -21.28,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.67,
+    "pct": -26.81,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.51,
+    "pct": -47.61,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.01,
+    "pct": -47.11,
     "since_listing": false
    }
   },
