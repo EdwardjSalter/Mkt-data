@@ -1,6 +1,13 @@
 {
- "updated": 1797725522,
+ "updated": 1797725708,
  "news": [
+  {
+   "t": 1797721501,
+   "source": "Yahoo",
+   "headline": "Better AI Stock for 2027: Nvidia vs. Anthropic",
+   "url": "https://finnhub.io/api/news?id=77c9949ae5013d05b48266bafd53910429db01f67f42f557843faf5a5ec95ba2",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797714721,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List",
    "url": "https://finnhub.io/api/news?id=78dfea2fc2c7c6ae2bbf816b89ca2e03db95d681be29cd83676d8dc93c6a8067",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797684602,
-   "source": "Yahoo",
-   "headline": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
-   "url": "https://finnhub.io/api/news?id=1423a76a39a38b03a3b2807a2e4c41c6f34d11bac3f5c984143f09dfa38cd0a0",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46917.88,
-   "day": 2.29,
+   "price": 46928.35,
+   "day": 2.4,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.46,
+    "pct": -1.43,
     "since_listing": false
    },
    "1m": {
-    "pct": -20.21,
+    "pct": -20.19,
     "since_listing": false
    },
    "6m": {
-    "pct": -25.81,
+    "pct": -25.79,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.89,
+    "pct": -46.88,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.39,
+    "pct": -46.37,
     "since_listing": false
    }
   },
