@@ -1,6 +1,13 @@
 {
- "updated": 1797755870,
+ "updated": 1797756057,
  "news": [
+  {
+   "t": 1797754563,
+   "source": "Yahoo",
+   "headline": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: \u2018Wall Street Is Panicking\u2019",
+   "url": "https://finnhub.io/api/news?id=a8c22776c8ed5fbd91737724580fd8c9cce83f020c55c5f33715169fd711aecb",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797746748,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Better AI Stock for 2027: Nvidia vs. Anthropic",
    "url": "https://finnhub.io/api/news?id=77c9949ae5013d05b48266bafd53910429db01f67f42f557843faf5a5ec95ba2",
    "tag": "ANT +12.8%"
-  },
-  {
-   "t": 1797714721,
-   "source": "Yahoo",
-   "headline": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
-   "url": "https://finnhub.io/api/news?id=5d709901d33f391ce1c2d981bd793afb4bab5f34337f8cdd71a371df8a91fa23",
-   "tag": "NVDA +2.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46628.38,
-   "day": -1.17,
+   "price": 46593.26,
+   "day": -1.21,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.06,
+    "pct": -2.14,
     "since_listing": false
    },
    "1m": {
-    "pct": -20.7,
+    "pct": -20.76,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.27,
+    "pct": -26.32,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.22,
+    "pct": -47.26,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.72,
+    "pct": -46.76,
     "since_listing": false
    }
   },
