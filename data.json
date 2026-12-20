@@ -1,6 +1,13 @@
 {
- "updated": 1797761562,
+ "updated": 1797761835,
  "news": [
+  {
+   "t": 1797757501,
+   "source": "Yahoo",
+   "headline": "Here's the Nvidia Stock Price I Expect When 2031 Ends",
+   "url": "https://finnhub.io/api/news?id=96089a7c51e4d83baf266ec17d9e672eabb52a903956999c936ee76b96bc8558",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797754563,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Trump admin\u2019s clumsy Nvidia moves are more crony than capitalism \u2014 and have crippled its stock price",
    "url": "https://finnhub.io/api/news?id=ea4fdca69281ba5e4639dff4dae8d7acb417c80567470caf6c9bb9af94f7c0fe",
    "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797721501,
-   "source": "Yahoo",
-   "headline": "Better AI Stock for 2027: Nvidia vs. Anthropic",
-   "url": "https://finnhub.io/api/news?id=77c9949ae5013d05b48266bafd53910429db01f67f42f557843faf5a5ec95ba2",
-   "tag": "ANT +12.8%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46414.23,
-   "day": -1.31,
+   "price": 46375.11,
+   "day": -1.35,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.51,
+    "pct": -2.6,
     "since_listing": false
    },
    "1m": {
-    "pct": -21.06,
+    "pct": -21.13,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.6,
+    "pct": -26.67,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.46,
+    "pct": -47.51,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.96,
+    "pct": -47.01,
     "since_listing": false
    }
   },
