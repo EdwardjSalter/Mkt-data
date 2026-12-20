@@ -1,6 +1,20 @@
 {
- "updated": 1797768827,
+ "updated": 1797769013,
  "news": [
+  {
+   "t": 1797764702,
+   "source": "Yahoo",
+   "headline": "Stanley Druckenmiller Hasn\u2019t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender.",
+   "url": "https://finnhub.io/api/news?id=6a9bc300d1d5a384db0dfd90f601662fe672b4bc6a314b6a618805e2c67da76b",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797764702,
+   "source": "Yahoo",
+   "headline": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
+   "url": "https://finnhub.io/api/news?id=be7e9b3b3cae67b935ba738f4461c932100d891f129130d69ffca5c3ca667c21",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797759010,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years",
    "url": "https://finnhub.io/api/news?id=c906937518ca0719eed86f0bdb538d0ff8457f74643f64281aaed72bfe0f3075",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797744002,
-   "source": "Yahoo",
-   "headline": "Should You Buy Nvidia Stock Before Jensen Huang's Next Keynote? Here's the Price Where I'd Load Up.",
-   "url": "https://finnhub.io/api/news?id=e6e3c64d68483df0c9a6b613c6d68757a2a69559e610cf714699b5ca86d5dbdf",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797735001,
-   "source": "Yahoo",
-   "headline": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
-   "url": "https://finnhub.io/api/news?id=6da815cc47f3588b0f3dd4b591d2772c68875d3a43bbff8c808a24c10ac138b1",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46428.82,
-   "day": -1.56,
+   "price": 46460.21,
+   "day": -1.63,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.48,
+    "pct": -2.42,
     "since_listing": false
    },
    "1m": {
-    "pct": -21.04,
+    "pct": -20.98,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.58,
+    "pct": -26.53,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.45,
+    "pct": -47.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.94,
+    "pct": -46.91,
     "since_listing": false
    }
   },
