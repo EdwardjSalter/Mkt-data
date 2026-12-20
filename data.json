@@ -1,6 +1,20 @@
 {
- "updated": 1797747086,
+ "updated": 1797747273,
  "news": [
+  {
+   "t": 1797744002,
+   "source": "Yahoo",
+   "headline": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years",
+   "url": "https://finnhub.io/api/news?id=c906937518ca0719eed86f0bdb538d0ff8457f74643f64281aaed72bfe0f3075",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797744002,
+   "source": "Yahoo",
+   "headline": "Should You Buy Nvidia Stock Before Jensen Huang's Next Keynote? Here's the Price Where I'd Load Up.",
+   "url": "https://finnhub.io/api/news?id=e6e3c64d68483df0c9a6b613c6d68757a2a69559e610cf714699b5ca86d5dbdf",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797735001,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Anthropic just turned up the volume on its OpenAI rivalry",
    "url": "https://finnhub.io/api/news?id=22507bbb1db21b5fcca1b1913369a6fdce0908108038ed9a9eb00654dcfc6639",
    "tag": "ANT +12.8%"
-  },
-  {
-   "t": 1797708605,
-   "source": "Yahoo",
-   "headline": "\u2018As Serious as Four Heart Attacks\u2019: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA\u2019s Next Move",
-   "url": "https://finnhub.io/api/news?id=ada07ba89873f081b37e7ac530fbbc4d1f090c482999ba611669ff3f7ca4ffbc",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797704702,
-   "source": "Yahoo",
-   "headline": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
-   "url": "https://finnhub.io/api/news?id=35ab06808ebc3c4e900a38eaf1a14da66298136c2c7c0f240b75f5752416fbc0",
-   "tag": "NVDA +2.5%"
   }
  ],
  "sofr": {
@@ -313,12 +313,12 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46553.34,
-   "day": -1.32,
+   "price": 46638.8,
+   "day": -0.74,
    "ma": {
     "3_8": {
-     "side": "below",
-     "days": 45,
+     "side": "above",
+     "days": 0,
      "more": false
     },
     "8_21": {
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.22,
+    "pct": -2.04,
     "since_listing": false
    },
    "1m": {
-    "pct": -20.83,
+    "pct": -20.68,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.38,
+    "pct": -26.25,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.3,
+    "pct": -47.21,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.8,
+    "pct": -46.7,
     "since_listing": false
    }
   },
