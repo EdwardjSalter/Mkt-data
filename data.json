@@ -1,6 +1,13 @@
 {
- "updated": 1797775899,
+ "updated": 1797776086,
  "news": [
+  {
+   "t": 1797767761,
+   "source": "Yahoo",
+   "headline": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy",
+   "url": "https://finnhub.io/api/news?id=399a420237d1e2db1ecf0e035eabaa246cdcc53c90911dcececf85972835c4a0",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797764702,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
    "url": "https://finnhub.io/api/news?id=63fab5a3a0c45dc52712b4b7ee7a8d399465922c1586818274fb6dfb3bf9849c",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797744002,
-   "source": "Yahoo",
-   "headline": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years",
-   "url": "https://finnhub.io/api/news?id=c906937518ca0719eed86f0bdb538d0ff8457f74643f64281aaed72bfe0f3075",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46487.92,
-   "day": -1.68,
+   "price": 46549.16,
+   "day": -1.56,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.36,
+    "pct": -2.23,
     "since_listing": false
    },
    "1m": {
-    "pct": -20.94,
+    "pct": -20.83,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.49,
+    "pct": -26.39,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.38,
+    "pct": -47.31,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.88,
+    "pct": -46.81,
     "since_listing": false
    }
   },
