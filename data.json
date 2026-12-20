@@ -1,12 +1,12 @@
 {
- "updated": 1797728974,
+ "updated": 1797729161,
  "news": [
   {
    "t": 1797721501,
    "source": "Yahoo",
    "headline": "Better AI Stock for 2027: Nvidia vs. Anthropic",
    "url": "https://finnhub.io/api/news?id=77c9949ae5013d05b48266bafd53910429db01f67f42f557843faf5a5ec95ba2",
-   "tag": "NVDA +2.5%"
+   "tag": "ANT +12.8%"
   },
   {
    "t": 1797714721,
@@ -14,6 +14,13 @@
    "headline": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
    "url": "https://finnhub.io/api/news?id=5d709901d33f391ce1c2d981bd793afb4bab5f34337f8cdd71a371df8a91fa23",
    "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797708780,
+   "source": "Yahoo",
+   "headline": "Anthropic just turned up the volume on its OpenAI rivalry",
+   "url": "https://finnhub.io/api/news?id=22507bbb1db21b5fcca1b1913369a6fdce0908108038ed9a9eb00654dcfc6639",
+   "tag": "ANT +12.8%"
   },
   {
    "t": 1797708605,
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
    "url": "https://finnhub.io/api/news?id=570e4764d3a1aff4384dfc363b6a28fc21b43c26b4b1911670a798e44e0b95b4",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797685419,
-   "source": "Yahoo",
-   "headline": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List",
-   "url": "https://finnhub.io/api/news?id=78dfea2fc2c7c6ae2bbf816b89ca2e03db95d681be29cd83676d8dc93c6a8067",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,7 +313,7 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47005.3,
+   "price": 47004.67,
    "day": 1.48,
    "ma": {
     "3_8": {
