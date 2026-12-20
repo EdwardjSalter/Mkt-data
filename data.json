@@ -1,6 +1,20 @@
 {
- "updated": 1797739809,
+ "updated": 1797739996,
  "news": [
+  {
+   "t": 1797735001,
+   "source": "Yahoo",
+   "headline": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
+   "url": "https://finnhub.io/api/news?id=6da815cc47f3588b0f3dd4b591d2772c68875d3a43bbff8c808a24c10ac138b1",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797734820,
+   "source": "Yahoo",
+   "headline": "Wells Fargo resets Nvidia stock price target",
+   "url": "https://finnhub.io/api/news?id=3d1c624e2a5e1f02da59dfedbe7f919293c28f5c72c9333a24767284e650c45e",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797730757,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
    "url": "https://finnhub.io/api/news?id=35ab06808ebc3c4e900a38eaf1a14da66298136c2c7c0f240b75f5752416fbc0",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797702781,
-   "source": "Yahoo",
-   "headline": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
-   "url": "https://finnhub.io/api/news?id=bbbd43bc6454725a8574617bcede73d41327c94bb50fcbbfdd32f89ad5923cbb",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797693698,
-   "source": "Yahoo",
-   "headline": "Nvidia Can Pay a \u201c$50 Billion Fine,\u201d per Josh Brown. A Data Center Moratorium Is the Real Threat",
-   "url": "https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46468.69,
-   "day": -1.1,
+   "price": 46437.16,
+   "day": -1.24,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.4,
+    "pct": -2.47,
     "since_listing": false
    },
    "1m": {
-    "pct": -20.97,
+    "pct": -21.02,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.52,
+    "pct": -26.57,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.4,
+    "pct": -47.44,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.9,
+    "pct": -46.93,
     "since_listing": false
    }
   },
