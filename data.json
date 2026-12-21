@@ -1,5 +1,5 @@
 {
- "updated": 1797843577,
+ "updated": 1797843763,
  "news": [
   {
    "t": 1797835667,
@@ -62,54 +62,54 @@
   "rate": 4.17,
   "date": "2026-12-17"
  },
- "session": "closed",
+ "session": "pre",
  "rows": [
   {
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
-   "state": "closed",
-   "price": 677.9,
-   "day": null,
+   "state": "pre",
+   "price": 680.53,
+   "day": 0.39,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 1,
+     "days": 2,
      "more": false
     },
     "8_21": {
-     "side": "below",
-     "days": 44,
+     "side": "above",
+     "days": 0,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 32,
+     "days": 33,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 3,
+     "days": 4,
      "more": false
     }
    },
    "1w": {
-    "pct": 5.83,
+    "pct": 6.24,
     "since_listing": false
    },
    "1m": {
-    "pct": 2.79,
+    "pct": 3.19,
     "since_listing": false
    },
    "6m": {
-    "pct": -8.47,
+    "pct": -8.11,
     "since_listing": false
    },
    "1y": {
-    "pct": 11.29,
+    "pct": 11.73,
     "since_listing": false
    },
    "ytd": {
-    "pct": 10.35,
+    "pct": 10.78,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45317.83,
-   "day": -2.7,
+   "price": 45398.05,
+   "day": -2.56,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.54,
+    "pct": -3.37,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.59,
+    "pct": -24.45,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.14,
+    "pct": -29.01,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.86,
+    "pct": -48.77,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.21,
+    "pct": -48.12,
     "since_listing": false
    }
   },
@@ -562,41 +562,41 @@
   {
    "name": "ANT",
    "note": "Anthropic",
-   "state": "closed",
-   "price": 155.07,
-   "day": null,
+   "state": "pre",
+   "price": 151,
+   "day": -2.62,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 14,
+     "days": 15,
      "more": true
     },
     "8_21": {
      "side": "above",
-     "days": 1,
+     "days": 2,
      "more": true
     },
     "20_50": null,
     "50_200": null
    },
    "1w": {
-    "pct": 27.45,
+    "pct": 24.11,
     "since_listing": false
    },
    "1m": {
-    "pct": 59.59,
+    "pct": 55.4,
     "since_listing": true
    },
    "6m": {
-    "pct": 59.59,
+    "pct": 55.4,
     "since_listing": true
    },
    "1y": {
-    "pct": 59.59,
+    "pct": 55.4,
     "since_listing": true
    },
    "ytd": {
-    "pct": 59.59,
+    "pct": 55.4,
     "since_listing": true
    }
   },
@@ -650,7 +650,22 @@
    }
   }
  ],
- "pre": {},
- "ws": null,
+ "pre": {
+  "ANT": [
+   151,
+   1797843823
+  ],
+  "QQQ": [
+   680.53,
+   1797843808
+  ]
+ },
+ "ws": {
+  "symbols": [
+   "ANT",
+   "QQQ"
+  ],
+  "error": null
+ },
  "errors": []
 }
