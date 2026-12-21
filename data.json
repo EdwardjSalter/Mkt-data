@@ -1,5 +1,5 @@
 {
- "updated": 1797894492,
+ "updated": 1797894678,
  "news": [
   {
    "t": 1797888963,
@@ -14,6 +14,13 @@
    "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
    "tag": "Macro"
+  },
+  {
+   "t": 1797875212,
+   "source": "SeekingAlpha",
+   "headline": "Anthropic Needs Decades Of High Growth, But Competition Is Rising",
+   "url": "https://finnhub.io/api/news?id=68428eba5c74194eba0d0f60fa5873556702d55a267e8dc5862a59141297810d",
+   "tag": "ANT -4.2%"
   },
   {
    "t": 1797873203,
@@ -49,13 +56,6 @@
    "headline": "Gulf stocks mixed as attacks, US rate hike concerns weigh - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3JFNHRNQV9FbWVLUFRFRTRqaXlXbU1PY0FWR1UwODlvWVhNamdYOUpFUXZZeFZmTzZzdEItbnNtQ0tTRjRsSGZnLWFic0VSQnhzZjN3aEtPenU3N1k3bk5GanRENlllX3FrZ0RHcF95dVRJekIxTTdOLXVzN3duVW1ZQU5BTDhUZjlEeHRGM1lmOVhFNUZxV2ZYdU5rcnAtd2hQMjgtY3F5cWdzd0E?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1797853107,
-   "source": "SeekingAlpha",
-   "headline": "Anthropic: Why I'm Buying Into The Next Growth Phase",
-   "url": "https://finnhub.io/api/news?id=4e9b16ed89809692a7d27e44b9396f1b89e8a874ff6470e887d109437fd58d1e",
-   "tag": "ANT -4.2%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45015.52,
-   "day": -2.62,
+   "price": 45018.43,
+   "day": -2.78,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,7 +338,7 @@
     }
    },
    "1w": {
-    "pct": -4.19,
+    "pct": -4.18,
     "since_listing": false
    },
    "1m": {
@@ -350,7 +350,7 @@
     "since_listing": false
    },
    "1y": {
-    "pct": -49.21,
+    "pct": -49.2,
     "since_listing": false
    },
    "ytd": {
