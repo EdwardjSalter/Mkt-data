@@ -1,12 +1,12 @@
 {
- "updated": 1797848920,
+ "updated": 1797849167,
  "news": [
   {
    "t": 1797844921,
    "source": "Yahoo",
    "headline": "Could Nvidia Stock Double By the End of 2027? Here\u2019s My Honest Take.",
    "url": "https://finnhub.io/api/news?id=e4878de433aa19a8896801f507fb6a4821ad13cdc0c9d418a07400faed5d3214",
-   "tag": "NVDA +3.1%"
+   "tag": "NVDA +2.9%"
   },
   {
    "t": 1797841111,
@@ -20,7 +20,7 @@
    "source": "Yahoo",
    "headline": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
    "url": "https://finnhub.io/api/news?id=6c124acb1ac892e5b490fc7dbfb4ba7386fd4b4b89e63ec7dc68f995688922b5",
-   "tag": "NVDA +3.1%"
+   "tag": "NVDA +2.9%"
   },
   {
    "t": 1797834123,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 681.1,
-   "day": 0.47,
+   "price": 680.78,
+   "day": 0.42,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 6.33,
+    "pct": 6.28,
     "since_listing": false
    },
    "1m": {
-    "pct": 3.27,
+    "pct": 3.23,
     "since_listing": false
    },
    "6m": {
-    "pct": -8.04,
+    "pct": -8.08,
     "since_listing": false
    },
    "1y": {
-    "pct": 11.82,
+    "pct": 11.77,
     "since_listing": false
    },
    "ytd": {
-    "pct": 10.87,
+    "pct": 10.82,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45186.9,
-   "day": -2.54,
+   "price": 45195.13,
+   "day": -2.59,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.82,
+    "pct": -3.8,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.81,
+    "pct": -24.79,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.34,
+    "pct": -29.33,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.01,
+    "pct": -49.0,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.36,
+    "pct": -48.35,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 151.6,
-   "day": -2.24,
+   "price": 151.51,
+   "day": -2.3,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 24.6,
+    "pct": 24.53,
     "since_listing": false
    },
    "1m": {
-    "pct": 56.02,
+    "pct": 55.92,
     "since_listing": true
    },
    "6m": {
-    "pct": 56.02,
+    "pct": 55.92,
     "since_listing": true
    },
    "1y": {
-    "pct": 56.02,
+    "pct": 55.92,
     "since_listing": true
    },
    "ytd": {
-    "pct": 56.02,
+    "pct": 55.92,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 145.585,
-   "day": 3.09,
+   "price": 145.27,
+   "day": 2.87,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,39 +629,39 @@
     }
    },
    "1w": {
-    "pct": 14.13,
+    "pct": 13.88,
     "since_listing": false
    },
    "1m": {
-    "pct": -3.56,
+    "pct": -3.77,
     "since_listing": false
    },
    "6m": {
-    "pct": -30.9,
+    "pct": -31.05,
     "since_listing": false
    },
    "1y": {
-    "pct": -16.4,
+    "pct": -16.58,
     "since_listing": false
    },
    "ytd": {
-    "pct": -21.94,
+    "pct": -22.11,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   151.6,
-   1797848961
+   151.51,
+   1797849202
   ],
   "QQQ": [
-   681.1,
-   1797847204
+   680.78,
+   1797849181
   ],
   "NVDA": [
-   145.585,
-   1797848933
+   145.27,
+   1797849216
   ],
   "GLD": [
    334.08,
@@ -671,8 +671,8 @@
  "ws": {
   "symbols": [
    "ANT",
-   "GLD",
-   "NVDA"
+   "NVDA",
+   "QQQ"
   ],
   "error": null
  },
