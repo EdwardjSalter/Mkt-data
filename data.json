@@ -1,6 +1,13 @@
 {
- "updated": 1797819038,
+ "updated": 1797819226,
  "news": [
+  {
+   "t": 1797815362,
+   "source": "Yahoo",
+   "headline": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
+   "url": "https://finnhub.io/api/news?id=1a0b0fba03a5a88ca0418a048b21bbdf0d1b5e110b52cbd9a87bed2f2b43ffb4",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797815310,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy",
    "url": "https://finnhub.io/api/news?id=399a420237d1e2db1ecf0e035eabaa246cdcc53c90911dcececf85972835c4a0",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797764702,
-   "source": "Yahoo",
-   "headline": "Stanley Druckenmiller Hasn\u2019t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender.",
-   "url": "https://finnhub.io/api/news?id=6a9bc300d1d5a384db0dfd90f601662fe672b4bc6a314b6a618805e2c67da76b",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46096.16,
-   "day": -1.52,
+   "price": 46106.46,
+   "day": -1.53,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.89,
+    "pct": -1.86,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.29,
+    "pct": -23.28,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.92,
+    "pct": -27.9,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.99,
+    "pct": -47.97,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.32,
+    "pct": -47.31,
     "since_listing": false
    }
   },
