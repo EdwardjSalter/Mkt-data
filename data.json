@@ -1,5 +1,5 @@
 {
- "updated": 1797861278,
+ "updated": 1797861525,
  "news": [
   {
    "t": 1797856579,
@@ -34,7 +34,7 @@
    "source": "SeekingAlpha",
    "headline": "Wall Street Breakfast Podcast: Anthropic Joins The Nasdaq 100",
    "url": "https://finnhub.io/api/news?id=36f73743377832cc4c221e20d6a39ce2344ea9fd4664a938fc6a61e3f6532c9a",
-   "tag": "ANT -2.3%"
+   "tag": "ANT -2.4%"
   },
   {
    "t": 1797835667,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 678.43,
-   "day": 0.08,
+   "price": 678.86,
+   "day": 0.14,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 5.91,
+    "pct": 5.98,
     "since_listing": false
    },
    "1m": {
-    "pct": 2.87,
+    "pct": 2.93,
     "since_listing": false
    },
    "6m": {
-    "pct": -8.4,
+    "pct": -8.34,
     "since_listing": false
    },
    "1y": {
-    "pct": 11.38,
+    "pct": 11.45,
     "since_listing": false
    },
    "ytd": {
-    "pct": 10.44,
+    "pct": 10.51,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45080.42,
-   "day": -4.6,
+   "price": 45177.93,
+   "day": -4.11,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.05,
+    "pct": -3.84,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.98,
+    "pct": -24.82,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.51,
+    "pct": -29.36,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.13,
+    "pct": -49.02,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.48,
+    "pct": -48.37,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 151.46,
-   "day": -2.33,
+   "price": 151.37,
+   "day": -2.39,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 24.48,
+    "pct": 24.41,
     "since_listing": false
    },
    "1m": {
-    "pct": 55.87,
+    "pct": 55.78,
     "since_listing": true
    },
    "6m": {
-    "pct": 55.87,
+    "pct": 55.78,
     "since_listing": true
    },
    "1y": {
-    "pct": 55.87,
+    "pct": 55.78,
     "since_listing": true
    },
    "ytd": {
-    "pct": 55.87,
+    "pct": 55.78,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 142.66,
-   "day": 1.02,
+   "price": 143.18,
+   "day": 1.39,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,39 +629,39 @@
     }
    },
    "1w": {
-    "pct": 11.84,
+    "pct": 12.25,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.5,
+    "pct": -5.15,
     "since_listing": false
    },
    "6m": {
-    "pct": -32.29,
+    "pct": -32.04,
     "since_listing": false
    },
    "1y": {
-    "pct": -18.08,
+    "pct": -17.78,
     "since_listing": false
    },
    "ytd": {
-    "pct": -23.51,
+    "pct": -23.23,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   151.46,
-   1797861332
+   151.37,
+   1797861571
   ],
   "QQQ": [
-   678.43,
-   1797861337
+   678.86,
+   1797861579
   ],
   "NVDA": [
-   142.66,
-   1797861323
+   143.18,
+   1797861561
   ],
   "GLD": [
    332.25,
@@ -683,10 +683,8 @@
  "ws": {
   "symbols": [
    "ANT",
-   "GLD",
    "NVDA",
-   "QQQ",
-   "SPY"
+   "QQQ"
   ],
   "error": null
  },
