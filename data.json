@@ -1,6 +1,20 @@
 {
- "updated": 1797826318,
+ "updated": 1797826504,
  "news": [
+  {
+   "t": 1797823869,
+   "source": "Yahoo",
+   "headline": "Nvidia\u2019s Chips Rental Model Could Offer \u2018Substantially More Attractive Economics,\u2019 Bernstein Says \u2013 As AI Export Rules Face House Test On Monday",
+   "url": "https://finnhub.io/api/news?id=11f536d7bb4a7e4e7356b12fed07ddf2f78a928301c1cabac7277ff5cefeb628",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797820261,
+   "source": "Yahoo",
+   "headline": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
+   "url": "https://finnhub.io/api/news?id=112b97b9741626da944dc2041a6f97ffdedfac4366fb449eee206328689c18d3",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797816674,
    "source": "Reuters",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
    "url": "https://finnhub.io/api/news?id=015ee9f791fb315cea44be34ebe2e0104cf0800343cfb1bbe914d1e738e76833",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797793501,
-   "source": "Yahoo",
-   "headline": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
-   "url": "https://finnhub.io/api/news?id=d255cb2c7168e7ed217c8405673c8a1b98086e7939889e1a7bc669415ec7bc62",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797778262,
-   "source": "Yahoo",
-   "headline": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
-   "url": "https://finnhub.io/api/news?id=78230947f5b997bd863cdf6d02a42da16ca5f04525262f505d973bab9912a0f9",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45545.01,
-   "day": -1.93,
+   "price": 45488.59,
+   "day": -2.06,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.06,
+    "pct": -3.18,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.21,
+    "pct": -24.3,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.78,
+    "pct": -28.87,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.61,
+    "pct": -48.67,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.95,
+    "pct": -48.02,
     "since_listing": false
    }
   },
