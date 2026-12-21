@@ -1,5 +1,5 @@
 {
- "updated": 1797859457,
+ "updated": 1797859791,
  "news": [
   {
    "t": 1797856579,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45014.92,
-   "day": -4.6,
+   "price": 44963.25,
+   "day": -4.97,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.19,
+    "pct": -4.3,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.09,
+    "pct": -25.18,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.61,
+    "pct": -29.69,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.21,
+    "pct": -49.26,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.56,
+    "pct": -48.62,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 152.43,
-   "day": -1.7,
+   "price": 152.15,
+   "day": -1.88,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 25.28,
+    "pct": 25.05,
     "since_listing": false
    },
    "1m": {
-    "pct": 56.87,
+    "pct": 56.58,
     "since_listing": true
    },
    "6m": {
-    "pct": 56.87,
+    "pct": 56.58,
     "since_listing": true
    },
    "1y": {
-    "pct": 56.87,
+    "pct": 56.58,
     "since_listing": true
    },
    "ytd": {
-    "pct": 56.87,
+    "pct": 56.58,
     "since_listing": true
    }
   },
@@ -652,8 +652,8 @@
  ],
  "pre": {
   "ANT": [
-   152.43,
-   1797859516
+   152.15,
+   1797859848
   ],
   "QQQ": [
    679.49,
@@ -682,8 +682,7 @@
  },
  "ws": {
   "symbols": [
-   "ANT",
-   "NVDA"
+   "ANT"
   ],
   "error": null
  },
