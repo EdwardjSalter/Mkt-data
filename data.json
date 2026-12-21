@@ -1,6 +1,13 @@
 {
- "updated": 1797820254,
+ "updated": 1797820441,
  "news": [
+  {
+   "t": 1797816674,
+   "source": "Reuters",
+   "headline": "Oil prices rise on supply worries stoked by Middle East attacks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797815362,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Chip Stocks\u2019 Squeeze \u201cSmacks of a Bear Market Rally,\u201d per Goldman\u2019s Trading Desk. So Where Does That Leave Nvidia?",
    "url": "https://finnhub.io/api/news?id=4b0a847b4da1cf30c82c41a2a1e57c7387d1a13f4f1d56cc9e0c610490232bc8",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797767761,
-   "source": "Yahoo",
-   "headline": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy",
-   "url": "https://finnhub.io/api/news?id=399a420237d1e2db1ecf0e035eabaa246cdcc53c90911dcececf85972835c4a0",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45992.33,
-   "day": -1.49,
+   "price": 45999.21,
+   "day": -1.58,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,15 +338,15 @@
     }
    },
    "1w": {
-    "pct": -2.11,
+    "pct": -2.09,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.47,
+    "pct": -23.45,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.08,
+    "pct": -28.07,
     "since_listing": false
    },
    "1y": {
@@ -354,7 +354,7 @@
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.44,
+    "pct": -47.43,
     "since_listing": false
    }
   },
