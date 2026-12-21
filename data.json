@@ -1,5 +1,5 @@
 {
- "updated": 1797834565,
+ "updated": 1797834751,
  "news": [
   {
    "t": 1797829380,
@@ -16,6 +16,13 @@
    "tag": "Macro"
   },
   {
+   "t": 1797828558,
+   "source": "Reuters",
+   "headline": "Oil prices up as Middle East attacks stoke supply uncertainty - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "tag": "Macro"
+  },
+  {
    "t": 1797823869,
    "source": "Yahoo",
    "headline": "Nvidia\u2019s Chips Rental Model Could Offer \u2018Substantially More Attractive Economics,\u2019 Bernstein Says \u2013 As AI Export Rules Face House Test On Monday",
@@ -28,13 +35,6 @@
    "headline": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
    "url": "https://finnhub.io/api/news?id=112b97b9741626da944dc2041a6f97ffdedfac4366fb449eee206328689c18d3",
    "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797816674,
-   "source": "Reuters",
-   "headline": "Oil prices rise on supply worries stoked by Middle East attacks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1797815362,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45925.05,
-   "day": -1.63,
+   "price": 46045.9,
+   "day": -1.32,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.25,
+    "pct": -1.99,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.58,
+    "pct": -23.38,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.19,
+    "pct": -28.0,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.18,
+    "pct": -48.04,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.52,
+    "pct": -47.38,
     "since_listing": false
    }
   },
