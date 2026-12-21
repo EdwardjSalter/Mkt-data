@@ -1,6 +1,13 @@
 {
- "updated": 1797833075,
+ "updated": 1797833261,
  "news": [
+  {
+   "t": 1797828833,
+   "source": "Reuters",
+   "headline": "Indian shares fall tracking higher crude; state banks, pharma drag - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797823869,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "SeekingAlpha",
    "headline": "Last Week's Nvidia Trade Post-Mortem, And My Approach For This Week",
    "url": "https://finnhub.io/api/news?id=15cb63eb7409e6ea53291928e987db6954db5c544958f34407fc4effe1033002",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797800823,
-   "source": "Yahoo",
-   "headline": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
-   "url": "https://finnhub.io/api/news?id=015ee9f791fb315cea44be34ebe2e0104cf0800343cfb1bbe914d1e738e76833",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45742.3,
-   "day": -1.69,
+   "price": 45714.66,
+   "day": -1.77,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.64,
+    "pct": -2.7,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.88,
+    "pct": -23.93,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.47,
+    "pct": -28.52,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.38,
+    "pct": -48.42,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.73,
+    "pct": -47.76,
     "since_listing": false
    }
   },
