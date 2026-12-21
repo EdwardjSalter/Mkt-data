@@ -1,6 +1,20 @@
 {
- "updated": 1797840619,
+ "updated": 1797840885,
  "news": [
+  {
+   "t": 1797835667,
+   "source": "Yahoo",
+   "headline": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
+   "url": "https://finnhub.io/api/news?id=6c124acb1ac892e5b490fc7dbfb4ba7386fd4b4b89e63ec7dc68f995688922b5",
+   "tag": "NVDA +2.5%"
+  },
+  {
+   "t": 1797834123,
+   "source": "Yahoo",
+   "headline": "Beth Kindig Flags NVDA, AVGO In 2027 AI Race \u2014 Here\u2019s Why She Sees AI Networking As A Trickier Bet Than Memory",
+   "url": "https://finnhub.io/api/news?id=db107bd12b919c433e0c66ba15f5c1fdb0a86f1fea73e8323027cda85e4b315a",
+   "tag": "NVDA +2.5%"
+  },
   {
    "t": 1797829380,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
    "url": "https://finnhub.io/api/news?id=1a0b0fba03a5a88ca0418a048b21bbdf0d1b5e110b52cbd9a87bed2f2b43ffb4",
    "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797815310,
-   "source": "Yahoo",
-   "headline": "3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules",
-   "url": "https://finnhub.io/api/news?id=309776059fc19b24f4c81e43289bc4da17fa20115ad72bef8df2afc7a211af8f",
-   "tag": "ANT +12.8%"
-  },
-  {
-   "t": 1797804361,
-   "source": "Yahoo",
-   "headline": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish. \u2018There\u2019s been a divergence between the two\u2019",
-   "url": "https://finnhub.io/api/news?id=63adf47d563c25f0d3676cf519c5b6b9c21bb65a2af674d1c7e8c88df862ff9e",
-   "tag": "ANT +12.8%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45896.5,
-   "day": -1.45,
+   "price": 45719.99,
+   "day": -1.99,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.31,
+    "pct": -2.69,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.63,
+    "pct": -23.92,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.23,
+    "pct": -28.51,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.21,
+    "pct": -48.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.55,
+    "pct": -47.75,
     "since_listing": false
    }
   },
