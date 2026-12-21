@@ -1,19 +1,19 @@
 {
- "updated": 1797850748,
+ "updated": 1797850996,
  "news": [
+  {
+   "t": 1797847354,
+   "source": "Reuters",
+   "headline": "Oil stable as caution remains over Middle East backdrop - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797844921,
    "source": "Yahoo",
    "headline": "Could Nvidia Stock Double By the End of 2027? Here\u2019s My Honest Take.",
    "url": "https://finnhub.io/api/news?id=e4878de433aa19a8896801f507fb6a4821ad13cdc0c9d418a07400faed5d3214",
    "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797841111,
-   "source": "Reuters",
-   "headline": "Oil stable as caution remains over Middle East backdrop - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1797835667,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45118.15,
-   "day": -2.73,
+   "price": 45121.82,
+   "day": -2.76,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,15 +338,15 @@
     }
    },
    "1w": {
-    "pct": -3.97,
+    "pct": -3.96,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.92,
+    "pct": -24.91,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.45,
+    "pct": -29.44,
     "since_listing": false
    },
    "1y": {
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 151.23,
-   "day": -2.48,
+   "price": 151.45,
+   "day": -2.33,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 24.3,
+    "pct": 24.48,
     "since_listing": false
    },
    "1m": {
-    "pct": 55.63,
+    "pct": 55.86,
     "since_listing": true
    },
    "6m": {
-    "pct": 55.63,
+    "pct": 55.86,
     "since_listing": true
    },
    "1y": {
-    "pct": 55.63,
+    "pct": 55.86,
     "since_listing": true
    },
    "ytd": {
-    "pct": 55.63,
+    "pct": 55.86,
     "since_listing": true
    }
   },
@@ -652,8 +652,8 @@
  ],
  "pre": {
   "ANT": [
-   151.23,
-   1797850781
+   151.45,
+   1797851038
   ],
   "QQQ": [
    680.37,
