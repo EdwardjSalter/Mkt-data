@@ -1,5 +1,5 @@
 {
- "updated": 1797857230,
+ "updated": 1797857477,
  "news": [
   {
    "t": 1797851014,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45135,
-   "day": -2.94,
+   "price": 45084.98,
+   "day": -3.09,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.93,
+    "pct": -4.04,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.89,
+    "pct": -24.98,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.42,
+    "pct": -29.5,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.07,
+    "pct": -49.13,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.42,
+    "pct": -48.48,
     "since_listing": false
    }
   },
@@ -508,49 +508,49 @@
   {
    "name": "SMH",
    "note": "Semis ETF",
-   "state": "closed",
-   "price": 470.61,
-   "day": null,
+   "state": "pre",
+   "price": 468.18,
+   "day": -0.52,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 1,
+     "days": 2,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 46,
+     "days": 47,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 34,
+     "days": 35,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 10,
+     "days": 11,
      "more": false
     }
    },
    "1w": {
-    "pct": 10.2,
+    "pct": 9.63,
     "since_listing": false
    },
    "1m": {
-    "pct": 2.41,
+    "pct": 1.88,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.68,
+    "pct": -29.05,
     "since_listing": false
    },
    "1y": {
-    "pct": 35.52,
+    "pct": 34.83,
     "since_listing": false
    },
    "ytd": {
-    "pct": 30.68,
+    "pct": 30.0,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 143.42,
-   "day": 1.56,
+   "price": 143.36,
+   "day": 1.52,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 12.43,
+    "pct": 12.39,
     "since_listing": false
    },
    "1m": {
-    "pct": -4.99,
+    "pct": -5.03,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.93,
+    "pct": -31.96,
     "since_listing": false
    },
    "1y": {
-    "pct": -17.64,
+    "pct": -17.68,
     "since_listing": false
    },
    "ytd": {
-    "pct": -23.1,
+    "pct": -23.13,
     "since_listing": false
    }
   }
@@ -660,8 +660,8 @@
    1797857281
   ],
   "NVDA": [
-   143.42,
-   1797857285
+   143.36,
+   1797857509
   ],
   "GLD": [
    333.04,
@@ -670,14 +670,16 @@
   "SPY": [
    730.79,
    1797857275
+  ],
+  "SMH": [
+   468.18,
+   1797857504
   ]
  },
  "ws": {
   "symbols": [
-   "ANT",
    "NVDA",
-   "QQQ",
-   "SPY"
+   "SMH"
   ],
   "error": null
  },
