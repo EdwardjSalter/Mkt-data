@@ -1,18 +1,18 @@
 {
- "updated": 1797857972,
+ "updated": 1797858220,
  "news": [
+  {
+   "t": 1797856579,
+   "source": "Reuters",
+   "headline": "Stocks post gains as investors weigh AI, inflation risks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797851014,
    "source": "Reuters",
    "headline": "COMMENTARY: OPEC was down in 2026, but the world shouldn\u2019t want it out - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797848143,
-   "source": "Reuters",
-   "headline": "Stocks post gains as investors weigh AI, inflation risks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
    "tag": "Macro"
   },
   {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45075.29,
-   "day": -3.06,
+   "price": 45166.7,
+   "day": -3.03,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.06,
+    "pct": -3.86,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.99,
+    "pct": -24.84,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.52,
+    "pct": -29.37,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.14,
+    "pct": -49.03,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.49,
+    "pct": -48.39,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 151.75,
-   "day": -2.14,
+   "price": 152.26,
+   "day": -1.81,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 24.72,
+    "pct": 25.14,
     "since_listing": false
    },
    "1m": {
-    "pct": 56.17,
+    "pct": 56.69,
     "since_listing": true
    },
    "6m": {
-    "pct": 56.17,
+    "pct": 56.69,
     "since_listing": true
    },
    "1y": {
-    "pct": 56.17,
+    "pct": 56.69,
     "since_listing": true
    },
    "ytd": {
-    "pct": 56.17,
+    "pct": 56.69,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 143.28,
-   "day": 1.46,
+   "price": 143.63,
+   "day": 1.71,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,39 +629,39 @@
     }
    },
    "1w": {
-    "pct": 12.32,
+    "pct": 12.6,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.09,
+    "pct": -4.86,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.99,
+    "pct": -31.83,
     "since_listing": false
    },
    "1y": {
-    "pct": -17.72,
+    "pct": -17.52,
     "since_listing": false
    },
    "ytd": {
-    "pct": -23.17,
+    "pct": -22.99,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   151.75,
-   1797858024
+   152.26,
+   1797858267
   ],
   "QQQ": [
    679.05,
    1797857990
   ],
   "NVDA": [
-   143.28,
-   1797858012
+   143.63,
+   1797858270
   ],
   "GLD": [
    333.78,
@@ -679,9 +679,7 @@
  "ws": {
   "symbols": [
    "ANT",
-   "GLD",
-   "NVDA",
-   "QQQ"
+   "NVDA"
   ],
   "error": null
  },
