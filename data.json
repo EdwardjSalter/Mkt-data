@@ -1,5 +1,5 @@
 {
- "updated": 1797822031,
+ "updated": 1797822218,
  "news": [
   {
    "t": 1797816674,
@@ -30,6 +30,13 @@
    "tag": "ANT +12.8%"
   },
   {
+   "t": 1797802904,
+   "source": "SeekingAlpha",
+   "headline": "Last Week's Nvidia Trade Post-Mortem, And My Approach For This Week",
+   "url": "https://finnhub.io/api/news?id=15cb63eb7409e6ea53291928e987db6954db5c544958f34407fc4effe1033002",
+   "tag": "NVDA +2.5%"
+  },
+  {
    "t": 1797800823,
    "source": "Yahoo",
    "headline": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
    "url": "https://finnhub.io/api/news?id=78230947f5b997bd863cdf6d02a42da16ca5f04525262f505d973bab9912a0f9",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797777467,
-   "source": "Yahoo",
-   "headline": "Chip Stocks\u2019 Squeeze \u201cSmacks of a Bear Market Rally,\u201d per Goldman\u2019s Trading Desk. So Where Does That Leave Nvidia?",
-   "url": "https://finnhub.io/api/news?id=4b0a847b4da1cf30c82c41a2a1e57c7387d1a13f4f1d56cc9e0c610490232bc8",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45631.62,
-   "day": -2.21,
+   "price": 45736.16,
+   "day": -1.84,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.87,
+    "pct": -2.65,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.07,
+    "pct": -23.89,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.65,
+    "pct": -28.48,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.51,
+    "pct": -48.39,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.85,
+    "pct": -47.74,
     "since_listing": false
    }
   },
