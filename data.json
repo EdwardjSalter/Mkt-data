@@ -1,6 +1,13 @@
 {
- "updated": 1797852568,
+ "updated": 1797852815,
  "news": [
+  {
+   "t": 1797851014,
+   "source": "Reuters",
+   "headline": "COMMENTARY: OPEC was down in 2026, but the world shouldn\u2019t want it out - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797847354,
    "source": "Reuters",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia\u2019s Chips Rental Model Could Offer \u2018Substantially More Attractive Economics,\u2019 Bernstein Says \u2013 As AI Export Rules Face House Test On Monday",
    "url": "https://finnhub.io/api/news?id=11f536d7bb4a7e4e7356b12fed07ddf2f78a928301c1cabac7277ff5cefeb628",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797820261,
-   "source": "Yahoo",
-   "headline": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
-   "url": "https://finnhub.io/api/news?id=112b97b9741626da944dc2041a6f97ffdedfac4366fb449eee206328689c18d3",
    "tag": "NVDA +2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45109.04,
-   "day": -3.01,
+   "price": 44980.08,
+   "day": -3.28,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.99,
+    "pct": -4.26,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.94,
+    "pct": -25.15,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.46,
+    "pct": -29.67,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.1,
+    "pct": -49.25,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.45,
+    "pct": -48.6,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 150.94,
-   "day": -2.66,
+   "price": 150.77,
+   "day": -2.77,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 24.06,
+    "pct": 23.92,
     "since_listing": false
    },
    "1m": {
-    "pct": 55.34,
+    "pct": 55.16,
     "since_listing": true
    },
    "6m": {
-    "pct": 55.34,
+    "pct": 55.16,
     "since_listing": true
    },
    "1y": {
-    "pct": 55.34,
+    "pct": 55.16,
     "since_listing": true
    },
    "ytd": {
-    "pct": 55.34,
+    "pct": 55.16,
     "since_listing": true
    }
   },
@@ -652,8 +652,8 @@
  ],
  "pre": {
   "ANT": [
-   150.94,
-   1797852605
+   150.77,
+   1797852875
   ],
   "QQQ": [
    680.03,
@@ -670,8 +670,7 @@
  },
  "ws": {
   "symbols": [
-   "ANT",
-   "NVDA"
+   "ANT"
   ],
   "error": null
  },
