@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:57:09+00:00",
+ "updated": "2026-12-21T20:29:13+00:00",
  "groups": [
   {
    "title": "Headline inflation (CB target 2%)",
@@ -12,7 +12,6 @@
      "value": 3.844588778464675,
      "prev": 3.6692502409855665,
      "period": "Oct 26",
-     "stale": true,
      "last": null,
      "next": "2026-12-23"
     },
@@ -84,7 +83,6 @@
      "value": 3.6770105083888227,
      "prev": null,
      "period": "Nov 26",
-     "stale": true,
      "last": "2026-12-10",
      "next": "2027-01-13"
     },
@@ -112,7 +110,6 @@
      "value": 3.26111744583808,
      "prev": 3.1424294942492548,
      "period": "Oct 26",
-     "stale": true,
      "last": null,
      "next": "2026-12-23"
     },
@@ -136,7 +133,6 @@
      "value": 2.888098660815608,
      "prev": null,
      "period": "Nov 26",
-     "stale": true,
      "last": "2026-12-10",
      "next": "2027-01-13"
     },
@@ -263,7 +259,6 @@
      "value": 4.3,
      "prev": 2.2,
      "period": "Q3 26",
-     "stale": true,
      "last": null,
      "next": "2026-12-23"
     },
@@ -303,7 +298,6 @@
      "value": -6.0,
      "prev": 144.0,
      "period": "Nov 26",
-     "stale": true,
      "last": "2026-12-04",
      "next": "2027-01-08"
     },
@@ -315,7 +309,6 @@
      "value": 4.0,
      "prev": 4.1,
      "period": "Nov 26",
-     "stale": true,
      "last": "2026-12-04",
      "next": "2027-01-08"
     },
@@ -327,7 +320,6 @@
      "value": 2.972972972972987,
      "prev": 3.1750339213025836,
      "period": "Nov 26",
-     "stale": true,
      "last": "2026-12-04",
      "next": "2027-01-08"
     },
