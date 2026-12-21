@@ -1,19 +1,26 @@
 {
- "updated": 1797845369,
+ "updated": 1797845616,
  "news": [
+  {
+   "t": 1797841111,
+   "source": "Reuters",
+   "headline": "Oil stable as caution remains over Middle East backdrop - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797835667,
    "source": "Yahoo",
    "headline": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
    "url": "https://finnhub.io/api/news?id=6c124acb1ac892e5b490fc7dbfb4ba7386fd4b4b89e63ec7dc68f995688922b5",
-   "tag": "NVDA +2.8%"
+   "tag": "NVDA +3.1%"
   },
   {
    "t": 1797834123,
    "source": "Yahoo",
    "headline": "Beth Kindig Flags NVDA, AVGO In 2027 AI Race \u2014 Here\u2019s Why She Sees AI Networking As A Trickier Bet Than Memory",
    "url": "https://finnhub.io/api/news?id=db107bd12b919c433e0c66ba15f5c1fdb0a86f1fea73e8323027cda85e4b315a",
-   "tag": "NVDA +2.8%"
+   "tag": "NVDA +3.1%"
   },
   {
    "t": 1797829380,
@@ -27,13 +34,6 @@
    "source": "Reuters",
    "headline": "Indian shares fall tracking higher crude; state banks, pharma drag - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797828558,
-   "source": "Reuters",
-   "headline": "Oil prices up as Middle East attacks stoke supply uncertainty - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
    "tag": "Macro"
   },
   {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45361.32,
-   "day": -2.45,
+   "price": 45395.86,
+   "day": -2.43,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.45,
+    "pct": -3.38,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.52,
+    "pct": -24.46,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.07,
+    "pct": -29.02,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.81,
+    "pct": -48.78,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.16,
+    "pct": -48.12,
     "since_listing": false
    }
   },
@@ -410,49 +410,49 @@
   {
    "name": "Gold",
    "note": "GLD ETF",
-   "state": "closed",
-   "price": 333.99,
-   "day": null,
+   "state": "pre",
+   "price": 334.07,
+   "day": 0.02,
    "ma": {
     "3_8": {
      "side": "below",
-     "days": 5,
+     "days": 6,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 70,
+     "days": 71,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 56,
+     "days": 57,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 66,
+     "days": 67,
      "more": true
     }
    },
    "1w": {
-    "pct": -2.01,
+    "pct": -1.98,
     "since_listing": false
    },
    "1m": {
-    "pct": -2.11,
+    "pct": -2.09,
     "since_listing": false
    },
    "6m": {
-    "pct": -13.72,
+    "pct": -13.7,
     "since_listing": false
    },
    "1y": {
-    "pct": -16.2,
+    "pct": -16.18,
     "since_listing": false
    },
    "ytd": {
-    "pct": -15.73,
+    "pct": -15.7,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 150.88,
-   "day": -2.7,
+   "price": 151.65,
+   "day": -2.21,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 24.01,
+    "pct": 24.64,
     "since_listing": false
    },
    "1m": {
-    "pct": 55.27,
+    "pct": 56.07,
     "since_listing": true
    },
    "6m": {
-    "pct": 55.27,
+    "pct": 56.07,
     "since_listing": true
    },
    "1y": {
-    "pct": 55.27,
+    "pct": 56.07,
     "since_listing": true
    },
    "ytd": {
-    "pct": 55.27,
+    "pct": 56.07,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 145.15,
-   "day": 2.78,
+   "price": 145.58,
+   "day": 3.09,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,43 +629,49 @@
     }
    },
    "1w": {
-    "pct": 13.79,
+    "pct": 14.13,
     "since_listing": false
    },
    "1m": {
-    "pct": -3.85,
+    "pct": -3.56,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.11,
+    "pct": -30.9,
     "since_listing": false
    },
    "1y": {
-    "pct": -16.65,
+    "pct": -16.4,
     "since_listing": false
    },
    "ytd": {
-    "pct": -22.17,
+    "pct": -21.94,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   150.88,
-   1797845163
+   151.65,
+   1797845674
   ],
   "QQQ": [
    680.68,
    1797844646
   ],
   "NVDA": [
-   145.15,
-   1797845372
+   145.58,
+   1797845633
+  ],
+  "GLD": [
+   334.07,
+   1797845617
   ]
  },
  "ws": {
   "symbols": [
+   "ANT",
+   "GLD",
    "NVDA"
   ],
   "error": null
