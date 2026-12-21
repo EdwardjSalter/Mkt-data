@@ -1,5 +1,5 @@
 {
- "updated": 1797853063,
+ "updated": 1797853310,
  "news": [
   {
    "t": 1797851014,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "Could Nvidia Stock Double By the End of 2027? Here\u2019s My Honest Take.",
    "url": "https://finnhub.io/api/news?id=e4878de433aa19a8896801f507fb6a4821ad13cdc0c9d418a07400faed5d3214",
-   "tag": "NVDA +2.6%"
+   "tag": "NVDA +2.5%"
   },
   {
    "t": 1797835667,
    "source": "Yahoo",
    "headline": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
    "url": "https://finnhub.io/api/news?id=6c124acb1ac892e5b490fc7dbfb4ba7386fd4b4b89e63ec7dc68f995688922b5",
-   "tag": "NVDA +2.6%"
+   "tag": "NVDA +2.5%"
   },
   {
    "t": 1797834123,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45076.04,
-   "day": -3.1,
+   "price": 45103.7,
+   "day": -3.05,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.06,
+    "pct": -4.0,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.99,
+    "pct": -24.94,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.52,
+    "pct": -29.47,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.14,
+    "pct": -49.11,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.49,
+    "pct": -48.46,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 334.08,
-   "day": 0.03,
+   "price": 333.63,
+   "day": -0.11,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -1.98,
+    "pct": -2.11,
     "since_listing": false
    },
    "1m": {
-    "pct": -2.08,
+    "pct": -2.22,
     "since_listing": false
    },
    "6m": {
-    "pct": -13.7,
+    "pct": -13.82,
     "since_listing": false
    },
    "1y": {
-    "pct": -16.18,
+    "pct": -16.29,
     "since_listing": false
    },
    "ytd": {
-    "pct": -15.7,
+    "pct": -15.82,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 144.85,
-   "day": 2.57,
+   "price": 144.82,
+   "day": 2.55,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 13.55,
+    "pct": 13.53,
     "since_listing": false
    },
    "1m": {
-    "pct": -4.05,
+    "pct": -4.07,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.25,
+    "pct": -31.26,
     "since_listing": false
    },
    "1y": {
-    "pct": -16.82,
+    "pct": -16.84,
     "since_listing": false
    },
    "ytd": {
-    "pct": -22.33,
+    "pct": -22.35,
     "since_listing": false
    }
   }
@@ -660,17 +660,17 @@
    1797851794
   ],
   "NVDA": [
-   144.85,
-   1797853104
+   144.82,
+   1797853368
   ],
   "GLD": [
-   334.08,
-   1797848940
+   333.63,
+   1797853339
   ]
  },
  "ws": {
   "symbols": [
-   "ANT",
+   "GLD",
    "NVDA"
   ],
   "error": null
