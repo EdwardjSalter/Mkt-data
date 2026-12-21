@@ -1,5 +1,5 @@
 {
- "updated": 1797858468,
+ "updated": 1797858715,
  "news": [
   {
    "t": 1797856579,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 679.05,
-   "day": 0.17,
+   "price": 679.76,
+   "day": 0.27,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 6.01,
+    "pct": 6.12,
     "since_listing": false
    },
    "1m": {
-    "pct": 2.96,
+    "pct": 3.07,
     "since_listing": false
    },
    "6m": {
-    "pct": -8.31,
+    "pct": -8.22,
     "since_listing": false
    },
    "1y": {
-    "pct": 11.48,
+    "pct": 11.6,
     "since_listing": false
    },
    "ytd": {
-    "pct": 10.54,
+    "pct": 10.65,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45145.99,
-   "day": -3.12,
+   "price": 45131.14,
+   "day": -4.06,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,72 +338,72 @@
     }
    },
    "1w": {
-    "pct": -3.91,
+    "pct": -3.94,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.87,
+    "pct": -24.9,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.41,
+    "pct": -29.43,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.06,
+    "pct": -49.07,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.41,
+    "pct": -48.43,
     "since_listing": false
    }
   },
   {
    "name": "Crude oil",
    "note": "USO ETF",
-   "state": "closed",
-   "price": 136.62,
-   "day": null,
+   "state": "pre",
+   "price": 137.06,
+   "day": 0.32,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 0,
+     "days": 1,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 30,
+     "days": 31,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 20,
+     "days": 21,
      "more": false
     },
     "50_200": {
      "side": "above",
-     "days": 66,
+     "days": 67,
      "more": true
     }
    },
    "1w": {
-    "pct": 5.99,
+    "pct": 6.33,
     "since_listing": false
    },
    "1m": {
-    "pct": 0.37,
+    "pct": 0.7,
     "since_listing": false
    },
    "6m": {
-    "pct": 18.93,
+    "pct": 19.32,
     "since_listing": false
    },
    "1y": {
-    "pct": 103.33,
+    "pct": 103.99,
     "since_listing": false
    },
    "ytd": {
-    "pct": 97.54,
+    "pct": 98.18,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 152.22,
-   "day": -1.84,
+   "price": 152.25,
+   "day": -1.82,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 25.11,
+    "pct": 25.13,
     "since_listing": false
    },
    "1m": {
-    "pct": 56.65,
+    "pct": 56.68,
     "since_listing": true
    },
    "6m": {
-    "pct": 56.65,
+    "pct": 56.68,
     "since_listing": true
    },
    "1y": {
-    "pct": 56.65,
+    "pct": 56.68,
     "since_listing": true
    },
    "ytd": {
-    "pct": 56.65,
+    "pct": 56.68,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 143.775,
-   "day": 1.81,
+   "price": 143.94,
+   "day": 1.93,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,39 +629,39 @@
     }
    },
    "1w": {
-    "pct": 12.71,
+    "pct": 12.84,
     "since_listing": false
    },
    "1m": {
-    "pct": -4.76,
+    "pct": -4.65,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.76,
+    "pct": -31.68,
     "since_listing": false
    },
    "1y": {
-    "pct": -17.44,
+    "pct": -17.34,
     "since_listing": false
    },
    "ytd": {
-    "pct": -22.91,
+    "pct": -22.82,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   152.22,
-   1797858520
+   152.25,
+   1797858768
   ],
   "QQQ": [
-   679.05,
-   1797857990
+   679.76,
+   1797858768
   ],
   "NVDA": [
-   143.775,
-   1797858496
+   143.94,
+   1797858771
   ],
   "GLD": [
    333.78,
@@ -674,12 +674,18 @@
   "SMH": [
    468.18,
    1797857504
+  ],
+  "USO": [
+   137.06,
+   1797858717
   ]
  },
  "ws": {
   "symbols": [
    "ANT",
-   "NVDA"
+   "NVDA",
+   "QQQ",
+   "USO"
   ],
   "error": null
  },
