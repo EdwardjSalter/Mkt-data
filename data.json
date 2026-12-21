@@ -1,6 +1,20 @@
 {
- "updated": 1797817071,
+ "updated": 1797817258,
  "news": [
+  {
+   "t": 1797815310,
+   "source": "Yahoo",
+   "headline": "3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules",
+   "url": "https://finnhub.io/api/news?id=309776059fc19b24f4c81e43289bc4da17fa20115ad72bef8df2afc7a211af8f",
+   "tag": "ANT +12.8%"
+  },
+  {
+   "t": 1797804361,
+   "source": "Yahoo",
+   "headline": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish. \u2018There\u2019s been a divergence between the two\u2019",
+   "url": "https://finnhub.io/api/news?id=63adf47d563c25f0d3676cf519c5b6b9c21bb65a2af674d1c7e8c88df862ff9e",
+   "tag": "ANT +12.8%"
+  },
   {
    "t": 1797800823,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Stanley Druckenmiller Hasn\u2019t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender.",
    "url": "https://finnhub.io/api/news?id=6a9bc300d1d5a384db0dfd90f601662fe672b4bc6a314b6a618805e2c67da76b",
    "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797764702,
-   "source": "Yahoo",
-   "headline": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
-   "url": "https://finnhub.io/api/news?id=be7e9b3b3cae67b935ba738f4461c932100d891f129130d69ffca5c3ca667c21",
-   "tag": "NVDA +2.5%"
-  },
-  {
-   "t": 1797759010,
-   "source": "Yahoo",
-   "headline": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
-   "url": "https://finnhub.io/api/news?id=422678756a36b455feccb73411dfee608ee3aa3f1161ee167d53a952a4240daa",
-   "tag": "ANT +12.8%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45974.58,
-   "day": -2.24,
+   "price": 45968,
+   "day": -2.32,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -2.14,
+    "pct": -2.16,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.5,
+    "pct": -23.51,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.11,
+    "pct": -28.12,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.12,
+    "pct": -48.13,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.46,
+    "pct": -47.47,
     "since_listing": false
    }
   },
