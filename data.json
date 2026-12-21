@@ -1,5 +1,5 @@
 {
- "updated": 1797846111,
+ "updated": 1797846358,
  "news": [
   {
    "t": 1797841111,
@@ -13,14 +13,14 @@
    "source": "Yahoo",
    "headline": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
    "url": "https://finnhub.io/api/news?id=6c124acb1ac892e5b490fc7dbfb4ba7386fd4b4b89e63ec7dc68f995688922b5",
-   "tag": "NVDA +3.4%"
+   "tag": "NVDA +3.1%"
   },
   {
    "t": 1797834123,
    "source": "Yahoo",
    "headline": "Beth Kindig Flags NVDA, AVGO In 2027 AI Race \u2014 Here\u2019s Why She Sees AI Networking As A Trickier Bet Than Memory",
    "url": "https://finnhub.io/api/news?id=db107bd12b919c433e0c66ba15f5c1fdb0a86f1fea73e8323027cda85e4b315a",
-   "tag": "NVDA +3.4%"
+   "tag": "NVDA +3.1%"
   },
   {
    "t": 1797829380,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45450.24,
-   "day": -2.41,
+   "price": 45409.14,
+   "day": -2.42,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.26,
+    "pct": -3.35,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.37,
+    "pct": -24.44,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.93,
+    "pct": -28.99,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.71,
+    "pct": -48.76,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.06,
+    "pct": -48.11,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 146.05,
-   "day": 3.42,
+   "price": 145.56,
+   "day": 3.07,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 14.5,
+    "pct": 14.11,
     "since_listing": false
    },
    "1m": {
-    "pct": -3.25,
+    "pct": -3.58,
     "since_listing": false
    },
    "6m": {
-    "pct": -30.68,
+    "pct": -30.91,
     "since_listing": false
    },
    "1y": {
-    "pct": -16.13,
+    "pct": -16.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": -21.69,
+    "pct": -21.95,
     "since_listing": false
    }
   }
@@ -660,8 +660,8 @@
    1797846159
   ],
   "NVDA": [
-   146.05,
-   1797846163
+   145.56,
+   1797846389
   ],
   "GLD": [
    334.07,
@@ -670,8 +670,7 @@
  },
  "ws": {
   "symbols": [
-   "NVDA",
-   "QQQ"
+   "NVDA"
   ],
   "error": null
  },
