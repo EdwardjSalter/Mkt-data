@@ -1,11 +1,18 @@
 {
- "updated": 1797856164,
+ "updated": 1797856389,
  "news": [
   {
    "t": 1797851014,
    "source": "Reuters",
    "headline": "COMMENTARY: OPEC was down in 2026, but the world shouldn\u2019t want it out - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797848143,
+   "source": "Reuters",
+   "headline": "Stocks post gains as investors weigh AI, inflation risks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
    "tag": "Macro"
   },
   {
@@ -49,13 +56,6 @@
    "headline": "Indian shares fall tracking higher crude; state banks, pharma drag - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1797823869,
-   "source": "Yahoo",
-   "headline": "Nvidia\u2019s Chips Rental Model Could Offer \u2018Substantially More Attractive Economics,\u2019 Bernstein Says \u2013 As AI Export Rules Face House Test On Monday",
-   "url": "https://finnhub.io/api/news?id=11f536d7bb4a7e4e7356b12fed07ddf2f78a928301c1cabac7277ff5cefeb628",
-   "tag": "NVDA +2.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45025.33,
-   "day": -3.29,
+   "price": 45111.26,
+   "day": -3.13,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.16,
+    "pct": -3.98,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.08,
+    "pct": -24.93,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.6,
+    "pct": -29.46,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.19,
+    "pct": -49.1,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.55,
+    "pct": -48.45,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 150.97,
-   "day": -2.64,
+   "price": 150.88,
+   "day": -2.7,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 24.08,
+    "pct": 24.01,
     "since_listing": false
    },
    "1m": {
-    "pct": 55.37,
+    "pct": 55.27,
     "since_listing": true
    },
    "6m": {
-    "pct": 55.37,
+    "pct": 55.27,
     "since_listing": true
    },
    "1y": {
-    "pct": 55.37,
+    "pct": 55.27,
     "since_listing": true
    },
    "ytd": {
-    "pct": 55.37,
+    "pct": 55.27,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 143.1,
-   "day": 1.33,
+   "price": 143.27,
+   "day": 1.45,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,39 +629,39 @@
     }
    },
    "1w": {
-    "pct": 12.18,
+    "pct": 12.32,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.21,
+    "pct": -5.09,
     "since_listing": false
    },
    "6m": {
-    "pct": -32.08,
+    "pct": -32.0,
     "since_listing": false
    },
    "1y": {
-    "pct": -17.82,
+    "pct": -17.73,
     "since_listing": false
    },
    "ytd": {
-    "pct": -23.27,
+    "pct": -23.18,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   150.97,
-   1797856201
+   150.88,
+   1797856419
   ],
   "QQQ": [
    679.19,
    1797856190
   ],
   "NVDA": [
-   143.1,
-   1797856191
+   143.27,
+   1797856437
   ],
   "GLD": [
    333.48,
@@ -675,11 +675,9 @@
  "ws": {
   "symbols": [
    "ANT",
-   "NVDA",
-   "QQQ",
-   "SPY"
+   "NVDA"
   ],
-  "error": "no close frame received or sent"
+  "error": null
  },
  "errors": []
 }
