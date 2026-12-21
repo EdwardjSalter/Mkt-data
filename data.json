@@ -1,6 +1,20 @@
 {
- "updated": 1797862601,
+ "updated": 1797862848,
  "news": [
+  {
+   "t": 1797861343,
+   "source": "Yahoo",
+   "headline": "Futures rise as Nvidia and Alphabet fuel Tech rally",
+   "url": "https://finnhub.io/api/news?id=d8fecc9ec5528dc24e429494a7121a1ebad1dcb04f291e75906c7579d5834e11",
+   "tag": "NVDA +2.0%"
+  },
+  {
+   "t": 1797860170,
+   "source": "ChartMill",
+   "headline": "Robotics Stocks\u2019 Narrow Rebound Faces NVDA Earnings Test and a Quality Check",
+   "url": "https://finnhub.io/api/news?id=e970a6f4902c4f62d7ad2a2bd176c2e3feb7ce379a78750a089c2395bfaaafcd",
+   "tag": "NVDA +2.0%"
+  },
   {
    "t": 1797856579,
    "source": "Reuters",
@@ -23,11 +37,18 @@
    "tag": "Macro"
   },
   {
+   "t": 1797847873,
+   "source": "Benzinga",
+   "headline": "Anthropic's Nasdaq 100 Debut: What Tesla, SpaceX And Palantir Teach Us About Day One",
+   "url": "https://finnhub.io/api/news?id=e9eef27ef8f2497a15cbc6c2d56ff59466327a889813b564d9b699be044b33f7",
+   "tag": "ANT -2.3%"
+  },
+  {
    "t": 1797846443,
    "source": "Benzinga",
    "headline": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut \u2014 NVDA, ANT, SPCX in Focus (UPDATED)",
    "url": "https://finnhub.io/api/news?id=28c8ada6f7f1f97c97d91aefc28210635846492298c2986f64203e8ebde07e8f",
-   "tag": "ANT -2.4%"
+   "tag": "ANT -2.3%"
   },
   {
    "t": 1797844921,
@@ -35,27 +56,6 @@
    "headline": "Could Nvidia Stock Double By the End of 2027? Here\u2019s My Honest Take.",
    "url": "https://finnhub.io/api/news?id=e4878de433aa19a8896801f507fb6a4821ad13cdc0c9d418a07400faed5d3214",
    "tag": "NVDA +2.4%"
-  },
-  {
-   "t": 1797841800,
-   "source": "SeekingAlpha",
-   "headline": "Wall Street Breakfast Podcast: Anthropic Joins The Nasdaq 100",
-   "url": "https://finnhub.io/api/news?id=36f73743377832cc4c221e20d6a39ce2344ea9fd4664a938fc6a61e3f6532c9a",
-   "tag": "ANT -2.4%"
-  },
-  {
-   "t": 1797835667,
-   "source": "Yahoo",
-   "headline": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
-   "url": "https://finnhub.io/api/news?id=6c124acb1ac892e5b490fc7dbfb4ba7386fd4b4b89e63ec7dc68f995688922b5",
-   "tag": "NVDA +2.4%"
-  },
-  {
-   "t": 1797834123,
-   "source": "Yahoo",
-   "headline": "Beth Kindig Flags NVDA, AVGO In 2027 AI Race \u2014 Here\u2019s Why She Sees AI Networking As A Trickier Bet Than Memory",
-   "url": "https://finnhub.io/api/news?id=db107bd12b919c433e0c66ba15f5c1fdb0a86f1fea73e8323027cda85e4b315a",
-   "tag": "NVDA +3.1%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 679.27,
-   "day": 0.2,
+   "price": 679.97,
+   "day": 0.31,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 6.04,
+    "pct": 6.15,
     "since_listing": false
    },
    "1m": {
-    "pct": 3.0,
+    "pct": 3.1,
     "since_listing": false
    },
    "6m": {
-    "pct": -8.28,
+    "pct": -8.19,
     "since_listing": false
    },
    "1y": {
-    "pct": 11.52,
+    "pct": 11.63,
     "since_listing": false
    },
    "ytd": {
-    "pct": 10.57,
+    "pct": 10.69,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45144.42,
-   "day": -2.95,
+   "price": 45197.01,
+   "day": -2.86,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.91,
+    "pct": -3.8,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.88,
+    "pct": -24.79,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.41,
+    "pct": -29.33,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.06,
+    "pct": -49.0,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.41,
+    "pct": -48.35,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 151.28,
-   "day": -2.44,
+   "price": 151.5,
+   "day": -2.3,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 24.34,
+    "pct": 24.52,
     "since_listing": false
    },
    "1m": {
-    "pct": 55.69,
+    "pct": 55.91,
     "since_listing": true
    },
    "6m": {
-    "pct": 55.69,
+    "pct": 55.91,
     "since_listing": true
    },
    "1y": {
-    "pct": 55.69,
+    "pct": 55.91,
     "since_listing": true
    },
    "ytd": {
-    "pct": 55.69,
+    "pct": 55.91,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 143.7,
-   "day": 1.76,
+   "price": 144.06,
+   "day": 2.01,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,39 +629,39 @@
     }
    },
    "1w": {
-    "pct": 12.65,
+    "pct": 12.94,
     "since_listing": false
    },
    "1m": {
-    "pct": -4.81,
+    "pct": -4.57,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.8,
+    "pct": -31.62,
     "since_listing": false
    },
    "1y": {
-    "pct": -17.48,
+    "pct": -17.27,
     "since_listing": false
    },
    "ytd": {
-    "pct": -22.95,
+    "pct": -22.76,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   151.28,
-   1797862660
+   151.5,
+   1797862904
   ],
   "QQQ": [
-   679.27,
-   1797862640
+   679.97,
+   1797862866
   ],
   "NVDA": [
-   143.7,
-   1797862658
+   144.06,
+   1797862902
   ],
   "GLD": [
    332.25,
