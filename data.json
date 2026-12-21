@@ -1,12 +1,12 @@
 {
- "updated": 1797849510,
+ "updated": 1797849757,
  "news": [
   {
    "t": 1797844921,
    "source": "Yahoo",
    "headline": "Could Nvidia Stock Double By the End of 2027? Here\u2019s My Honest Take.",
    "url": "https://finnhub.io/api/news?id=e4878de433aa19a8896801f507fb6a4821ad13cdc0c9d418a07400faed5d3214",
-   "tag": "NVDA +2.9%"
+   "tag": "NVDA +2.8%"
   },
   {
    "t": 1797841111,
@@ -20,7 +20,7 @@
    "source": "Yahoo",
    "headline": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
    "url": "https://finnhub.io/api/news?id=6c124acb1ac892e5b490fc7dbfb4ba7386fd4b4b89e63ec7dc68f995688922b5",
-   "tag": "NVDA +2.9%"
+   "tag": "NVDA +2.8%"
   },
   {
    "t": 1797834123,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45217.35,
-   "day": -2.43,
+   "price": 45191.8,
+   "day": -2.61,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -3.76,
+    "pct": -3.81,
     "since_listing": false
    },
    "1m": {
-    "pct": -24.76,
+    "pct": -24.8,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.29,
+    "pct": -29.33,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.98,
+    "pct": -49.01,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.33,
+    "pct": -48.36,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 145.27,
-   "day": 2.87,
+   "price": 145.11,
+   "day": 2.75,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 13.88,
+    "pct": 13.76,
     "since_listing": false
    },
    "1m": {
-    "pct": -3.77,
+    "pct": -3.88,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.05,
+    "pct": -31.13,
     "since_listing": false
    },
    "1y": {
-    "pct": -16.58,
+    "pct": -16.67,
     "since_listing": false
    },
    "ytd": {
-    "pct": -22.11,
+    "pct": -22.19,
     "since_listing": false
    }
   }
@@ -660,8 +660,8 @@
    1797849181
   ],
   "NVDA": [
-   145.27,
-   1797849216
+   145.11,
+   1797849798
   ],
   "GLD": [
    334.08,
@@ -670,7 +670,7 @@
  },
  "ws": {
   "symbols": [
-   "ANT"
+   "NVDA"
   ],
   "error": null
  },
