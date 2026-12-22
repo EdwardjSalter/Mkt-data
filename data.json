@@ -1,19 +1,19 @@
 {
- "updated": 1797941779,
+ "updated": 1797942027,
  "news": [
   {
    "t": 1797939721,
    "source": "Yahoo",
    "headline": "A $500 Investment in Nvidia Could Be Worth This Much by the End of 2027",
    "url": "https://finnhub.io/api/news?id=361fde85592d683b7173920ea58dc257663f5eb8a3f3ad4bd74651016379b160",
-   "tag": "NVDA -5.3%"
+   "tag": "NVDA -5.2%"
   },
   {
    "t": 1797938719,
    "source": "Yahoo",
    "headline": "Michael Burry Exits Nvidia, Renews Bet Against $500 Billion Palantir",
    "url": "https://finnhub.io/api/news?id=237829877e72a2e94102e05c49ab8ad739ddc138ce0103d9f98115696a00c0dd",
-   "tag": "NVDA -5.3%"
+   "tag": "NVDA -5.2%"
   },
   {
    "t": 1797933600,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 669.58,
-   "day": -1.24,
+   "price": 669.44,
+   "day": -1.26,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,72 +93,72 @@
     }
    },
    "1w": {
-    "pct": 5.98,
+    "pct": 5.96,
     "since_listing": false
    },
    "1m": {
-    "pct": 10.05,
+    "pct": 10.02,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.26,
+    "pct": -9.28,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.51,
+    "pct": 8.49,
     "since_listing": false
    },
    "ytd": {
-    "pct": 9.0,
+    "pct": 8.97,
     "since_listing": false
    }
   },
   {
    "name": "S&P 500",
    "note": "SPY ETF",
-   "state": "closed",
-   "price": 731.48,
-   "day": null,
+   "state": "pre",
+   "price": 728.81,
+   "day": -0.37,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 1,
+     "days": 2,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 41,
+     "days": 42,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 31,
+     "days": 32,
      "more": false
     },
     "50_200": {
      "side": "above",
-     "days": 67,
+     "days": 68,
      "more": true
     }
    },
    "1w": {
-    "pct": 4.88,
+    "pct": 4.5,
     "since_listing": false
    },
    "1m": {
-    "pct": 6.04,
+    "pct": 5.65,
     "since_listing": false
    },
    "6m": {
-    "pct": -1.73,
+    "pct": -2.09,
     "since_listing": false
    },
    "1y": {
-    "pct": 7.48,
+    "pct": 7.09,
     "since_listing": false
    },
    "ytd": {
-    "pct": 7.27,
+    "pct": 6.88,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45387.03,
-   "day": 0.83,
+   "price": 45387.47,
+   "day": 0.85,
    "ma": {
     "3_8": {
      "side": "below",
@@ -346,7 +346,7 @@
     "since_listing": false
    },
    "6m": {
-    "pct": -27.58,
+    "pct": -27.57,
     "since_listing": false
    },
    "1y": {
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 133.94,
-   "day": -5.3,
+   "price": 134.06,
+   "day": -5.22,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 8.35,
+    "pct": 8.45,
     "since_listing": false
    },
    "1m": {
-    "pct": 6.7,
+    "pct": 6.8,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.81,
+    "pct": -35.75,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.0,
+    "pct": -25.93,
     "since_listing": false
    },
    "ytd": {
-    "pct": -28.18,
+    "pct": -28.12,
     "since_listing": false
    }
   }
@@ -656,26 +656,31 @@
    1797939301
   ],
   "NVDA": [
-   133.94,
-   1797941828
+   134.06,
+   1797942080
   ],
   "ANT": [
    144.86,
    1797941292
   ],
   "QQQ": [
-   669.58,
-   1797941839
+   669.44,
+   1797942046
   ],
   "SMH": [
    444.39,
    1797941275
+  ],
+  "SPY": [
+   728.81,
+   1797942079
   ]
  },
  "ws": {
   "symbols": [
    "NVDA",
-   "QQQ"
+   "QQQ",
+   "SPY"
   ],
   "error": null
  },
