@@ -1,19 +1,19 @@
 {
- "updated": 1797942027,
+ "updated": 1797942274,
  "news": [
   {
    "t": 1797939721,
    "source": "Yahoo",
    "headline": "A $500 Investment in Nvidia Could Be Worth This Much by the End of 2027",
    "url": "https://finnhub.io/api/news?id=361fde85592d683b7173920ea58dc257663f5eb8a3f3ad4bd74651016379b160",
-   "tag": "NVDA -5.2%"
+   "tag": "NVDA -5.3%"
   },
   {
    "t": 1797938719,
    "source": "Yahoo",
    "headline": "Michael Burry Exits Nvidia, Renews Bet Against $500 Billion Palantir",
    "url": "https://finnhub.io/api/news?id=237829877e72a2e94102e05c49ab8ad739ddc138ce0103d9f98115696a00c0dd",
-   "tag": "NVDA -5.2%"
+   "tag": "NVDA -5.3%"
   },
   {
    "t": 1797933600,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45387.47,
-   "day": 0.85,
+   "price": 45451.93,
+   "day": 0.88,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 0.22,
+    "pct": 0.37,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.79,
+    "pct": -25.69,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.57,
+    "pct": -27.47,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.71,
+    "pct": -48.64,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.13,
+    "pct": -48.06,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 134.06,
-   "day": -5.22,
+   "price": 133.89,
+   "day": -5.34,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 8.45,
+    "pct": 8.31,
     "since_listing": false
    },
    "1m": {
-    "pct": 6.8,
+    "pct": 6.66,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.75,
+    "pct": -35.83,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.93,
+    "pct": -26.02,
     "since_listing": false
    },
    "ytd": {
-    "pct": -28.12,
+    "pct": -28.21,
     "since_listing": false
    }
   }
@@ -656,8 +656,8 @@
    1797939301
   ],
   "NVDA": [
-   134.06,
-   1797942080
+   133.89,
+   1797942294
   ],
   "ANT": [
    144.86,
@@ -665,7 +665,7 @@
   ],
   "QQQ": [
    669.44,
-   1797942046
+   1797942291
   ],
   "SMH": [
    444.39,
@@ -679,8 +679,7 @@
  "ws": {
   "symbols": [
    "NVDA",
-   "QQQ",
-   "SPY"
+   "QQQ"
   ],
   "error": null
  },
