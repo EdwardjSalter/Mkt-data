@@ -1,5 +1,5 @@
 {
- "updated": 1797977457,
+ "updated": 1797977645,
  "news": [
   {
    "t": 1797967551,
@@ -37,6 +37,13 @@
    "tag": "NVDA -4.7%"
   },
   {
+   "t": 1797958552,
+   "source": "SeekingAlpha",
+   "headline": "Anthropic: Wall Street Is Thinking Too Small",
+   "url": "https://finnhub.io/api/news?id=ef7a5a7d9b91815fe21b6db9221de82fe7c9680e871cf05b4f3d3496068a24df",
+   "tag": "ANT -7.2%"
+  },
+  {
    "t": 1797954602,
    "source": "Yahoo",
    "headline": "Nvidia Is Falling Today. Is the Stock a Buy for 2027?",
@@ -49,13 +56,6 @@
    "headline": "Why Nvidia Stock Dropped on Tuesday",
    "url": "https://finnhub.io/api/news?id=9e57236d3493a75832951122c4b409b3376cfabb22e7ffefb900b2005c26f042",
    "tag": "NVDA -4.7%"
-  },
-  {
-   "t": 1797947700,
-   "source": "Yahoo",
-   "headline": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
-   "url": "https://finnhub.io/api/news?id=6e4822b8f8fe203296993a057245275663eb49b6110e8f0f1b5ff97a12062eca",
-   "tag": "NVDA -4.2%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48361.89,
-   "day": 7.39,
+   "price": 48617.29,
+   "day": 8.07,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 6.79,
+    "pct": 7.36,
     "since_listing": false
    },
    "1m": {
-    "pct": -20.93,
+    "pct": -20.51,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.83,
+    "pct": -22.42,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.35,
+    "pct": -45.06,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.73,
+    "pct": -44.44,
     "since_listing": false
    }
   },
