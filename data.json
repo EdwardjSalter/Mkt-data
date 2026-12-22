@@ -1,11 +1,25 @@
 {
- "updated": 1797922800,
+ "updated": 1797922986,
  "news": [
   {
-   "t": 1797905635,
+   "t": 1797919004,
    "source": "Reuters",
    "headline": "Gold hits near three-week low; US inflation data in focus - Reuters",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797916912,
+   "source": "Reuters",
+   "headline": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797915084,
+   "source": "Reuters",
+   "headline": "Oil prices inch down as rising supply in Middle East offsets shipping risks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
    "tag": "Macro"
   },
   {
@@ -42,20 +56,6 @@
    "headline": "Anthropic Needs Decades Of High Growth, But Competition Is Rising",
    "url": "https://finnhub.io/api/news?id=68428eba5c74194eba0d0f60fa5873556702d55a267e8dc5862a59141297810d",
    "tag": "ANT -4.2%"
-  },
-  {
-   "t": 1797873203,
-   "source": "SeekingAlpha",
-   "headline": "SK Telecom: Paying A Fair Price For The Telco, Getting Anthropic Exposure Almost For Free",
-   "url": "https://finnhub.io/api/news?id=c349bf4ba441758c316b18f9af74b8ae95d5b86ba32d777b8894f65422b039e5",
-   "tag": "ANT -4.2%"
-  },
-  {
-   "t": 1797861343,
-   "source": "Yahoo",
-   "headline": "Futures rise as Nvidia and Alphabet fuel Tech rally",
-   "url": "https://finnhub.io/api/news?id=d8fecc9ec5528dc24e429494a7121a1ebad1dcb04f291e75906c7579d5834e11",
-   "tag": "NVDA +2.1%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44867.3,
-   "day": -2.18,
+   "price": 44763.44,
+   "day": -2.48,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.92,
+    "pct": -1.15,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.64,
+    "pct": -26.81,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.4,
+    "pct": -28.57,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.3,
+    "pct": -49.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.73,
+    "pct": -48.85,
     "since_listing": false
    }
   },
