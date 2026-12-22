@@ -1,5 +1,5 @@
 {
- "updated": 1797947273,
+ "updated": 1797947520,
  "news": [
   {
    "t": 1797939721,
@@ -55,7 +55,7 @@
    "source": "SeekingAlpha",
    "headline": "Anthropic Enters The Nasdaq 100: The SpaceX Analogue And My Bullish Conviction",
    "url": "https://finnhub.io/api/news?id=d444118be07826f6b882e7f709ee33827770f84bc78c85819499a82a293ba3e9",
-   "tag": "ANT -3.2%"
+   "tag": "ANT -3.5%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 668.98,
-   "day": -1.33,
+   "price": 667.93,
+   "day": -1.48,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 5.88,
+    "pct": 5.72,
     "since_listing": false
    },
    "1m": {
-    "pct": 9.95,
+    "pct": 9.78,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.35,
+    "pct": -9.49,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.42,
+    "pct": 8.25,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.9,
+    "pct": 8.73,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45166.98,
-   "day": 0.26,
+   "price": 45130.66,
+   "day": 0.16,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.26,
+    "pct": -0.34,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.15,
+    "pct": -26.21,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.93,
+    "pct": -27.98,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.96,
+    "pct": -49.0,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.39,
+    "pct": -48.43,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 328.01,
-   "day": -0.99,
+   "price": 327.77,
+   "day": -1.06,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -2.19,
+    "pct": -2.26,
     "since_listing": false
    },
    "1m": {
-    "pct": 1.59,
+    "pct": 1.52,
     "since_listing": false
    },
    "6m": {
-    "pct": -14.71,
+    "pct": -14.77,
     "since_listing": false
    },
    "1y": {
-    "pct": -17.8,
+    "pct": -17.86,
     "since_listing": false
    },
    "ytd": {
-    "pct": -17.23,
+    "pct": -17.29,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 143.74,
-   "day": -3.21,
+   "price": 143.33,
+   "day": -3.48,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 16.66,
+    "pct": 16.33,
     "since_listing": false
    },
    "1m": {
-    "pct": 61.67,
+    "pct": 61.21,
     "since_listing": false
    },
    "6m": {
-    "pct": 47.93,
+    "pct": 47.5,
     "since_listing": true
    },
    "1y": {
-    "pct": 47.93,
+    "pct": 47.5,
     "since_listing": true
    },
    "ytd": {
-    "pct": 47.93,
+    "pct": 47.5,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 134,
-   "day": -5.26,
+   "price": 133.87,
+   "day": -5.35,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,43 +629,43 @@
     }
    },
    "1w": {
-    "pct": 8.4,
+    "pct": 8.29,
     "since_listing": false
    },
    "1m": {
-    "pct": 6.75,
+    "pct": 6.64,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.78,
+    "pct": -35.84,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.96,
+    "pct": -26.03,
     "since_listing": false
    },
    "ytd": {
-    "pct": -28.15,
+    "pct": -28.22,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "GLD": [
-   328.01,
-   1797946801
+   327.77,
+   1797947553
   ],
   "NVDA": [
-   134,
-   1797947324
+   133.87,
+   1797947574
   ],
   "ANT": [
-   143.74,
-   1797947292
+   143.33,
+   1797947578
   ],
   "QQQ": [
-   668.98,
-   1797947054
+   667.93,
+   1797947557
   ],
   "SMH": [
    444.39,
@@ -683,7 +683,9 @@
  "ws": {
   "symbols": [
    "ANT",
-   "NVDA"
+   "GLD",
+   "NVDA",
+   "QQQ"
   ],
   "error": null
  },
