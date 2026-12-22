@@ -1,5 +1,5 @@
 {
- "updated": 1797982417,
+ "updated": 1797982605,
  "news": [
   {
    "t": 1797975124,
@@ -16,6 +16,13 @@
    "tag": "NVDA -4.6%"
   },
   {
+   "t": 1797972860,
+   "source": "Reuters",
+   "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+   "tag": "Macro"
+  },
+  {
    "t": 1797967551,
    "source": "Yahoo",
    "headline": "Nvidia Rival Cerebras Faces a $26 Billion Question",
@@ -28,13 +35,6 @@
    "headline": "Is Nvidia Stock A Buy Right Now?",
    "url": "https://finnhub.io/api/news?id=01d6d5eac31e74a166cf3182d7a0a2d4c0f09ca0144cc62b916587e9946537f0",
    "tag": "NVDA -4.6%"
-  },
-  {
-   "t": 1797966298,
-   "source": "Reuters",
-   "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1797961954,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48173.13,
-   "day": 7.29,
+   "price": 48170.28,
+   "day": 7.14,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,7 +338,7 @@
     }
    },
    "1w": {
-    "pct": 6.38,
+    "pct": 6.37,
     "since_listing": false
    },
    "1m": {
