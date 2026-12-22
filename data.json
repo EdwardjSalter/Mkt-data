@@ -1,12 +1,19 @@
 {
- "updated": 1797938772,
+ "updated": 1797939034,
  "news": [
   {
    "t": 1797933600,
    "source": "Yahoo",
    "headline": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
    "url": "https://finnhub.io/api/news?id=b84951346e7f98a100cd22c835cc376db8a344f17853e8b6c8ed769656f80eb6",
-   "tag": "NVDA -4.5%"
+   "tag": "NVDA -5.3%"
+  },
+  {
+   "t": 1797933280,
+   "source": "Reuters",
+   "headline": "Euro finds small relief ahead of this week's US inflation print - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+   "tag": "Macro"
   },
   {
    "t": 1797933273,
@@ -20,7 +27,7 @@
    "source": "Yahoo",
    "headline": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
    "url": "https://finnhub.io/api/news?id=e0abcf0265b810967b0205211b92d0f99bb4d7e7ad2f5282987c11c5cd1ba1bc",
-   "tag": "NVDA -4.5%"
+   "tag": "NVDA -5.3%"
   },
   {
    "t": 1797930497,
@@ -49,13 +56,6 @@
    "headline": "Dan Ives Sees A March 2027 Tech Recovery, But 3 Things Need To Go Right First \u2014 Jim Cramer Says NVDA, ORCL Are Already Turning The Tide",
    "url": "https://finnhub.io/api/news?id=7d11d39d2aa9a2aac5d1e558b59f084e47420eeefdc9d80aba02c5c3b25802fd",
    "tag": "NVDA -4.5%"
-  },
-  {
-   "t": 1797923630,
-   "source": "Yahoo",
-   "headline": "Anthropic launches Claude Sonnet 5.6 and Opus 5.6 models",
-   "url": "https://finnhub.io/api/news?id=79b31e9d7df9efac58e4a45a31083d963008e83ef8d21e7df85aaef001b133cc",
-   "tag": "ANT -2.2%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 670,
-   "day": -1.18,
+   "price": 670.13,
+   "day": -1.16,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 6.05,
+    "pct": 6.07,
     "since_listing": false
    },
    "1m": {
-    "pct": 10.12,
+    "pct": 10.14,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.21,
+    "pct": -9.19,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.58,
+    "pct": 8.6,
     "since_listing": false
    },
    "ytd": {
-    "pct": 9.07,
+    "pct": 9.09,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45553.76,
-   "day": 0.78,
+   "price": 45550,
+   "day": 1.16,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 0.59,
+    "pct": 0.58,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.52,
+    "pct": -25.53,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.31,
+    "pct": -27.32,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.52,
+    "pct": -48.53,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.94,
+    "pct": -47.95,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 135.04,
-   "day": -4.52,
+   "price": 133.9,
+   "day": -5.33,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 9.24,
+    "pct": 8.32,
     "since_listing": false
    },
    "1m": {
-    "pct": 7.58,
+    "pct": 6.67,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.28,
+    "pct": -35.83,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.39,
+    "pct": -26.02,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.59,
+    "pct": -28.2,
     "since_listing": false
    }
   }
@@ -656,20 +656,23 @@
    1797930410
   ],
   "NVDA": [
-   135.04,
-   1797934435
+   133.9,
+   1797939052
   ],
   "ANT": [
    145.22,
    1797933920
   ],
   "QQQ": [
-   670,
-   1797934166
+   670.13,
+   1797939091
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "NVDA",
+   "QQQ"
+  ],
   "error": null
  },
  "errors": []
