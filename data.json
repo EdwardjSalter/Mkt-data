@@ -1,6 +1,20 @@
 {
- "updated": 1797977645,
+ "updated": 1797977832,
  "news": [
+  {
+   "t": 1797975124,
+   "source": "Yahoo",
+   "headline": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
+   "url": "https://finnhub.io/api/news?id=c7f5d39357667154585859e3ae99810906038bf798acd68b58a5c3ab569f020a",
+   "tag": "NVDA -4.6%"
+  },
+  {
+   "t": 1797974645,
+   "source": "Yahoo",
+   "headline": "US Equity Markets End Lower Amid Chipmaker Sell-Off After Export-Control Bill, Nvidia Rating Cut",
+   "url": "https://finnhub.io/api/news?id=68514802637e2d3ac3809e5990942b8acec78219a01c3c019ac25bc95d0d69fd",
+   "tag": "NVDA -4.6%"
+  },
   {
    "t": 1797967551,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Anthropic: Wall Street Is Thinking Too Small",
    "url": "https://finnhub.io/api/news?id=ef7a5a7d9b91815fe21b6db9221de82fe7c9680e871cf05b4f3d3496068a24df",
    "tag": "ANT -7.2%"
-  },
-  {
-   "t": 1797954602,
-   "source": "Yahoo",
-   "headline": "Nvidia Is Falling Today. Is the Stock a Buy for 2027?",
-   "url": "https://finnhub.io/api/news?id=8c6b00de8cf7523b83ebb32f6cf2b61edaaaad9468f634556266434d2c5b8451",
-   "tag": "NVDA -4.7%"
-  },
-  {
-   "t": 1797954454,
-   "source": "Yahoo",
-   "headline": "Why Nvidia Stock Dropped on Tuesday",
-   "url": "https://finnhub.io/api/news?id=9e57236d3493a75832951122c4b409b3376cfabb22e7ffefb900b2005c26f042",
-   "tag": "NVDA -4.7%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48617.29,
-   "day": 8.07,
+   "price": 48619.99,
+   "day": 7.98,
    "ma": {
     "3_8": {
      "side": "above",
