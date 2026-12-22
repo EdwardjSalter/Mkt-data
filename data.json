@@ -1,5 +1,5 @@
 {
- "updated": 1797948511,
+ "updated": 1797948758,
  "news": [
   {
    "t": 1797942198,
@@ -68,7 +68,7 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 669.93,
+   "price": 669.92,
    "day": -1.19,
    "ma": {
     "3_8": {
@@ -93,7 +93,7 @@
     }
    },
    "1w": {
-    "pct": 6.04,
+    "pct": 6.03,
     "since_listing": false
    },
    "1m": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45378.92,
-   "day": 0.57,
+   "price": 45364.46,
+   "day": 0.85,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 0.2,
+    "pct": 0.17,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.81,
+    "pct": -25.83,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.59,
+    "pct": -27.61,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.72,
+    "pct": -48.73,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.14,
+    "pct": -48.16,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 143.39,
-   "day": -3.44,
+   "price": 143.37,
+   "day": -3.45,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 16.38,
+    "pct": 16.36,
     "since_listing": false
    },
    "1m": {
-    "pct": 61.28,
+    "pct": 61.25,
     "since_listing": false
    },
    "6m": {
-    "pct": 47.57,
+    "pct": 47.55,
     "since_listing": true
    },
    "1y": {
-    "pct": 47.57,
+    "pct": 47.55,
     "since_listing": true
    },
    "ytd": {
-    "pct": 47.57,
+    "pct": 47.55,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 134.79,
-   "day": -4.7,
+   "price": 134.81,
+   "day": -4.69,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 9.04,
+    "pct": 9.05,
     "since_listing": false
    },
    "1m": {
-    "pct": 7.38,
+    "pct": 7.39,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.4,
+    "pct": -35.39,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.53,
+    "pct": -25.52,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.73,
+    "pct": -27.72,
     "since_listing": false
    }
   }
@@ -656,16 +656,16 @@
    1797948547
   ],
   "NVDA": [
-   134.79,
-   1797948560
+   134.81,
+   1797948815
   ],
   "ANT": [
-   143.39,
-   1797948073
+   143.37,
+   1797948799
   ],
   "QQQ": [
-   669.93,
-   1797948525
+   669.92,
+   1797948816
   ],
   "SMH": [
    444.39,
@@ -682,7 +682,7 @@
  },
  "ws": {
   "symbols": [
-   "GLD",
+   "ANT",
    "NVDA",
    "QQQ"
   ],
