@@ -1,5 +1,5 @@
 {
- "updated": 1797973679,
+ "updated": 1797973867,
  "news": [
   {
    "t": 1797967551,
@@ -117,7 +117,7 @@
    "name": "S&P 500",
    "note": "SPY ETF",
    "state": "closed",
-   "price": 728.5656,
+   "price": 728.7,
    "day": null,
    "ma": {
     "3_8": {
@@ -142,23 +142,23 @@
     }
    },
    "1w": {
-    "pct": 5.81,
+    "pct": 5.83,
     "since_listing": false
    },
    "1m": {
-    "pct": 5.62,
+    "pct": 5.64,
     "since_listing": false
    },
    "6m": {
-    "pct": -0.68,
+    "pct": -0.67,
     "since_listing": false
    },
    "1y": {
-    "pct": 6.39,
+    "pct": 6.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": 6.84,
+    "pct": 6.86,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47333.67,
-   "day": 5.39,
+   "price": 47305.19,
+   "day": 5.3,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 4.52,
+    "pct": 4.46,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.61,
+    "pct": -22.66,
     "since_listing": false
    },
    "6m": {
-    "pct": -24.47,
+    "pct": -24.51,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.51,
+    "pct": -46.54,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.91,
+    "pct": -45.94,
     "since_listing": false
    }
   },
