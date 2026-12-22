@@ -1,12 +1,26 @@
 {
- "updated": 1797905445,
+ "updated": 1797905632,
  "news": [
+  {
+   "t": 1797898666,
+   "source": "Yahoo",
+   "headline": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus",
+   "url": "https://finnhub.io/api/news?id=4aea3c0fa7c251b26dd1899d4fc5f768eb195608ec46d2db102f2472e7a5331f",
+   "tag": "ANT -4.2%"
+  },
   {
    "t": 1797894997,
    "source": "Reuters",
    "headline": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
    "tag": "Macro"
+  },
+  {
+   "t": 1797891762,
+   "source": "Yahoo",
+   "headline": "GM Rallies On Nasdaq-100 Inclusion For Best Day Since January As ANT Stock Slides",
+   "url": "https://finnhub.io/api/news?id=aa0e677951124d0fe04ed096c439efece739baeec6e026d96cb4b9016640a986",
+   "tag": "ANT -4.2%"
   },
   {
    "t": 1797884766,
@@ -42,20 +56,6 @@
    "headline": "Robotics Stocks\u2019 Narrow Rebound Faces NVDA Earnings Test and a Quality Check",
    "url": "https://finnhub.io/api/news?id=e970a6f4902c4f62d7ad2a2bd176c2e3feb7ce379a78750a089c2395bfaaafcd",
    "tag": "NVDA +2.1%"
-  },
-  {
-   "t": 1797859913,
-   "source": "Reuters",
-   "headline": "COMMENTARY: OPEC was down in 2026, but the world shouldn\u2019t want it out - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797859509,
-   "source": "Reuters",
-   "headline": "Gulf stocks mixed as attacks, US rate hike concerns weigh - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3JFNHRNQV9FbWVLUFRFRTRqaXlXbU1PY0FWR1UwODlvWVhNamdYOUpFUXZZeFZmTzZzdEItbnNtQ0tTRjRsSGZnLWFic0VSQnhzZjN3aEtPenU3N1k3bk5GanRENlllX3FrZ0RHcF95dVRJekIxTTdOLXVzN3duVW1ZQU5BTDhUZjlEeHRGM1lmOVhFNUZxV2ZYdU5rcnAtd2hQMjgtY3F5cWdzd0E?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45068.96,
-   "day": -2.22,
+   "price": 45044,
+   "day": -2.29,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.48,
+    "pct": -0.53,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.31,
+    "pct": -26.35,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.08,
+    "pct": -28.12,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.07,
+    "pct": -49.1,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.5,
+    "pct": -48.53,
     "since_listing": false
    }
   },
