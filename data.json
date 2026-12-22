@@ -1,5 +1,5 @@
 {
- "updated": 1797931906,
+ "updated": 1797932153,
  "news": [
   {
    "t": 1797925190,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
    "url": "https://finnhub.io/api/news?id=bf69d3bf11935886961a99f988b5dba61c785dd41d7851bf761fe0c8ba83aee5",
-   "tag": "NVDA -3.6%"
+   "tag": "NVDA -4.1%"
   },
   {
    "t": 1797924351,
    "source": "Yahoo",
    "headline": "Dan Ives Sees A March 2027 Tech Recovery, But 3 Things Need To Go Right First \u2014 Jim Cramer Says NVDA, ORCL Are Already Turning The Tide",
    "url": "https://finnhub.io/api/news?id=7d11d39d2aa9a2aac5d1e558b59f084e47420eeefdc9d80aba02c5c3b25802fd",
-   "tag": "NVDA -3.6%"
+   "tag": "NVDA -4.1%"
   },
   {
    "t": 1797919004,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45567.72,
-   "day": 0.37,
+   "price": 45443.59,
+   "day": 0.1,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 0.62,
+    "pct": 0.35,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.5,
+    "pct": -25.7,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.29,
+    "pct": -27.49,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.51,
+    "pct": -48.65,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.93,
+    "pct": -48.07,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 136.3,
-   "day": -3.63,
+   "price": 135.59,
+   "day": -4.14,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 10.26,
+    "pct": 9.68,
     "since_listing": false
    },
    "1m": {
-    "pct": 8.58,
+    "pct": 8.01,
     "since_listing": false
    },
    "6m": {
-    "pct": -34.68,
+    "pct": -35.02,
     "since_listing": false
    },
    "1y": {
-    "pct": -24.69,
+    "pct": -25.08,
     "since_listing": false
    },
    "ytd": {
-    "pct": -26.92,
+    "pct": -27.3,
     "since_listing": false
    }
   }
@@ -656,8 +656,8 @@
    1797930410
   ],
   "NVDA": [
-   136.3,
-   1797931908
+   135.59,
+   1797932197
   ],
   "ANT": [
    146.31,
@@ -670,7 +670,6 @@
  },
  "ws": {
   "symbols": [
-   "ANT",
    "NVDA"
   ],
   "error": null
