@@ -1,19 +1,19 @@
 {
- "updated": 1797945768,
+ "updated": 1797946016,
  "news": [
   {
    "t": 1797939721,
    "source": "Yahoo",
    "headline": "A $500 Investment in Nvidia Could Be Worth This Much by the End of 2027",
    "url": "https://finnhub.io/api/news?id=361fde85592d683b7173920ea58dc257663f5eb8a3f3ad4bd74651016379b160",
-   "tag": "NVDA -5.7%"
+   "tag": "NVDA -5.5%"
   },
   {
    "t": 1797938719,
    "source": "Yahoo",
    "headline": "Michael Burry Exits Nvidia, Renews Bet Against $500 Billion Palantir",
    "url": "https://finnhub.io/api/news?id=237829877e72a2e94102e05c49ab8ad739ddc138ce0103d9f98115696a00c0dd",
-   "tag": "NVDA -5.7%"
+   "tag": "NVDA -5.5%"
   },
   {
    "t": 1797933600,
@@ -55,7 +55,7 @@
    "source": "SeekingAlpha",
    "headline": "Anthropic Enters The Nasdaq 100: The SpaceX Analogue And My Bullish Conviction",
    "url": "https://finnhub.io/api/news?id=d444118be07826f6b882e7f709ee33827770f84bc78c85819499a82a293ba3e9",
-   "tag": "ANT -4.2%"
+   "tag": "ANT -3.7%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 667.03,
-   "day": -1.62,
+   "price": 667.47,
+   "day": -1.55,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 5.58,
+    "pct": 5.65,
     "since_listing": false
    },
    "1m": {
-    "pct": 9.63,
+    "pct": 9.7,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.61,
+    "pct": -9.55,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.1,
+    "pct": 8.17,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.58,
+    "pct": 8.65,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45175.79,
-   "day": 0.34,
+   "price": 45239.48,
+   "day": 0.49,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.24,
+    "pct": -0.1,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.14,
+    "pct": -26.03,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.91,
+    "pct": -27.81,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.95,
+    "pct": -48.88,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.38,
+    "pct": -48.3,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 142.25,
-   "day": -4.21,
+   "price": 143,
+   "day": -3.7,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 15.45,
+    "pct": 16.06,
     "since_listing": false
    },
    "1m": {
-    "pct": 59.99,
+    "pct": 60.84,
     "since_listing": false
    },
    "6m": {
-    "pct": 46.39,
+    "pct": 47.16,
     "since_listing": true
    },
    "1y": {
-    "pct": 46.39,
+    "pct": 47.16,
     "since_listing": true
    },
    "ytd": {
-    "pct": 46.39,
+    "pct": 47.16,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 133.41,
-   "day": -5.68,
+   "price": 133.69,
+   "day": -5.48,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 7.92,
+    "pct": 8.15,
     "since_listing": false
    },
    "1m": {
-    "pct": 6.28,
+    "pct": 6.5,
     "since_listing": false
    },
    "6m": {
-    "pct": -36.06,
+    "pct": -35.93,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.29,
+    "pct": -26.13,
     "since_listing": false
    },
    "ytd": {
-    "pct": -28.47,
+    "pct": -28.32,
     "since_listing": false
    }
   }
@@ -656,16 +656,16 @@
    1797944544
   ],
   "NVDA": [
-   133.41,
-   1797945826
+   133.69,
+   1797946073
   ],
   "ANT": [
-   142.25,
-   1797945811
+   143,
+   1797946055
   ],
   "QQQ": [
-   667.03,
-   1797945815
+   667.47,
+   1797946017
   ],
   "SMH": [
    444.39,
