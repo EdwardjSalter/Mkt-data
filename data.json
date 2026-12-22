@@ -1,19 +1,33 @@
 {
- "updated": 1797948015,
+ "updated": 1797948263,
  "news": [
+  {
+   "t": 1797942198,
+   "source": "Reuters",
+   "headline": "Oil prices rise as Middle East shipping risks dent supply optimism - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797939721,
    "source": "Yahoo",
    "headline": "A $500 Investment in Nvidia Could Be Worth This Much by the End of 2027",
    "url": "https://finnhub.io/api/news?id=361fde85592d683b7173920ea58dc257663f5eb8a3f3ad4bd74651016379b160",
-   "tag": "NVDA -5.1%"
+   "tag": "NVDA -4.9%"
+  },
+  {
+   "t": 1797939525,
+   "source": "Reuters",
+   "headline": "Oil tanker hit in Iraqi port, officials say no major damage or reported injuries - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
+   "tag": "Macro"
   },
   {
    "t": 1797938719,
    "source": "Yahoo",
    "headline": "Michael Burry Exits Nvidia, Renews Bet Against $500 Billion Palantir",
    "url": "https://finnhub.io/api/news?id=237829877e72a2e94102e05c49ab8ad739ddc138ce0103d9f98115696a00c0dd",
-   "tag": "NVDA -5.1%"
+   "tag": "NVDA -4.9%"
   },
   {
    "t": 1797933600,
@@ -30,13 +44,6 @@
    "tag": "Macro"
   },
   {
-   "t": 1797933273,
-   "source": "Reuters",
-   "headline": "Oil prices rise as shipping risks offsets rising supply in Middle East - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-   "tag": "Macro"
-  },
-  {
    "t": 1797932582,
    "source": "Yahoo",
    "headline": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
@@ -49,13 +56,6 @@
    "headline": "Gold extends losses on rate-hike bets; key US inflation in focus - Reuters",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1797926400,
-   "source": "SeekingAlpha",
-   "headline": "Anthropic Enters The Nasdaq 100: The SpaceX Analogue And My Bullish Conviction",
-   "url": "https://finnhub.io/api/news?id=d444118be07826f6b882e7f709ee33827770f84bc78c85819499a82a293ba3e9",
-   "tag": "ANT -3.4%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 668.52,
-   "day": -1.4,
+   "price": 669.35,
+   "day": -1.27,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 5.81,
+    "pct": 5.94,
     "since_listing": false
    },
    "1m": {
-    "pct": 9.87,
+    "pct": 10.01,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.41,
+    "pct": -9.3,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.34,
+    "pct": 8.48,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.82,
+    "pct": 8.96,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45181.14,
-   "day": -0.01,
+   "price": 45310.53,
+   "day": 0.09,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.23,
+    "pct": 0.05,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.13,
+    "pct": -25.92,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.9,
+    "pct": -27.7,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.94,
+    "pct": -48.8,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.37,
+    "pct": -48.22,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 134.26,
-   "day": -5.08,
+   "price": 134.53,
+   "day": -4.89,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 8.61,
+    "pct": 8.83,
     "since_listing": false
    },
    "1m": {
-    "pct": 6.95,
+    "pct": 7.17,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.65,
+    "pct": -35.52,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.82,
+    "pct": -25.67,
     "since_listing": false
    },
    "ytd": {
-    "pct": -28.01,
+    "pct": -27.87,
     "since_listing": false
    }
   }
@@ -656,16 +656,16 @@
    1797947553
   ],
   "NVDA": [
-   134.26,
-   1797948071
+   134.53,
+   1797948321
   ],
   "ANT": [
    143.39,
    1797948073
   ],
   "QQQ": [
-   668.52,
-   1797948034
+   669.35,
+   1797948306
   ],
   "SMH": [
    444.39,
@@ -682,7 +682,6 @@
  },
  "ws": {
   "symbols": [
-   "ANT",
    "NVDA",
    "QQQ"
   ],
