@@ -1,18 +1,39 @@
 {
- "updated": 1797934383,
+ "updated": 1797938772,
  "news": [
+  {
+   "t": 1797933600,
+   "source": "Yahoo",
+   "headline": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
+   "url": "https://finnhub.io/api/news?id=b84951346e7f98a100cd22c835cc376db8a344f17853e8b6c8ed769656f80eb6",
+   "tag": "NVDA -4.5%"
+  },
+  {
+   "t": 1797933273,
+   "source": "Reuters",
+   "headline": "Oil prices rise as shipping risks offsets rising supply in Middle East - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797932582,
+   "source": "Yahoo",
+   "headline": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
+   "url": "https://finnhub.io/api/news?id=e0abcf0265b810967b0205211b92d0f99bb4d7e7ad2f5282987c11c5cd1ba1bc",
+   "tag": "NVDA -4.5%"
+  },
+  {
+   "t": 1797930497,
+   "source": "Reuters",
+   "headline": "Gold extends losses on rate-hike bets; key US inflation in focus - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797925190,
    "source": "Reuters",
    "headline": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797924854,
-   "source": "Reuters",
-   "headline": "Oil prices little changed as rising supply in Middle East offsets shipping risks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
    "tag": "Macro"
   },
   {
@@ -34,27 +55,6 @@
    "source": "Yahoo",
    "headline": "Anthropic launches Claude Sonnet 5.6 and Opus 5.6 models",
    "url": "https://finnhub.io/api/news?id=79b31e9d7df9efac58e4a45a31083d963008e83ef8d21e7df85aaef001b133cc",
-   "tag": "ANT -2.2%"
-  },
-  {
-   "t": 1797919004,
-   "source": "Reuters",
-   "headline": "Gold hits near three-week low; US inflation data in focus - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797918076,
-   "source": "Reuters",
-   "headline": "Dollar steadies ahead of key US inflation reading - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797914641,
-   "source": "Yahoo",
-   "headline": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
-   "url": "https://finnhub.io/api/news?id=64f8a0fbd5a5b9ff4b5c391925296e010774e32e078a7735d278deebe0944cec",
    "tag": "ANT -2.2%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45413.56,
-   "day": 0.58,
+   "price": 45553.76,
+   "day": 0.78,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 0.28,
+    "pct": 0.59,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.75,
+    "pct": -25.52,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.53,
+    "pct": -27.31,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.68,
+    "pct": -48.52,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.1,
+    "pct": -47.94,
     "since_listing": false
    }
   },
@@ -669,9 +669,7 @@
   ]
  },
  "ws": {
-  "symbols": [
-   "NVDA"
-  ],
+  "symbols": [],
   "error": null
  },
  "errors": []
