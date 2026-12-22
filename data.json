@@ -1,6 +1,20 @@
 {
- "updated": 1797928076,
+ "updated": 1797928263,
  "news": [
+  {
+   "t": 1797925190,
+   "source": "Reuters",
+   "headline": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797924854,
+   "source": "Reuters",
+   "headline": "Oil prices little changed as rising supply in Middle East offsets shipping risks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797919004,
    "source": "Reuters",
@@ -13,20 +27,6 @@
    "source": "Reuters",
    "headline": "Dollar steadies ahead of key US inflation reading - Reuters",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797916912,
-   "source": "Reuters",
-   "headline": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797915084,
-   "source": "Reuters",
-   "headline": "Oil prices inch down as rising supply in Middle East offsets shipping risks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
    "tag": "Macro"
   },
   {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45174.31,
-   "day": -0.63,
+   "price": 45352.67,
+   "day": -0.46,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.25,
+    "pct": 0.15,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.14,
+    "pct": -25.85,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.91,
+    "pct": -27.63,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.95,
+    "pct": -48.75,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.38,
+    "pct": -48.17,
     "since_listing": false
    }
   },
