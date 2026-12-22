@@ -1,5 +1,5 @@
 {
- "updated": 1797933643,
+ "updated": 1797933889,
  "news": [
   {
    "t": 1797925190,
@@ -20,14 +20,21 @@
    "source": "Yahoo",
    "headline": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
    "url": "https://finnhub.io/api/news?id=bf69d3bf11935886961a99f988b5dba61c785dd41d7851bf761fe0c8ba83aee5",
-   "tag": "NVDA -4.5%"
+   "tag": "NVDA -4.4%"
   },
   {
    "t": 1797924351,
    "source": "Yahoo",
    "headline": "Dan Ives Sees A March 2027 Tech Recovery, But 3 Things Need To Go Right First \u2014 Jim Cramer Says NVDA, ORCL Are Already Turning The Tide",
    "url": "https://finnhub.io/api/news?id=7d11d39d2aa9a2aac5d1e558b59f084e47420eeefdc9d80aba02c5c3b25802fd",
-   "tag": "NVDA -4.5%"
+   "tag": "NVDA -4.4%"
+  },
+  {
+   "t": 1797923630,
+   "source": "Yahoo",
+   "headline": "Anthropic launches Claude Sonnet 5.6 and Opus 5.6 models",
+   "url": "https://finnhub.io/api/news?id=79b31e9d7df9efac58e4a45a31083d963008e83ef8d21e7df85aaef001b133cc",
+   "tag": "ANT -2.2%"
   },
   {
    "t": 1797919004,
@@ -44,18 +51,11 @@
    "tag": "Macro"
   },
   {
-   "t": 1797913294,
-   "source": "Reuters",
-   "headline": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797898666,
+   "t": 1797914641,
    "source": "Yahoo",
-   "headline": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus",
-   "url": "https://finnhub.io/api/news?id=4aea3c0fa7c251b26dd1899d4fc5f768eb195608ec46d2db102f2472e7a5331f",
-   "tag": "ANT -4.2%"
+   "headline": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
+   "url": "https://finnhub.io/api/news?id=64f8a0fbd5a5b9ff4b5c391925296e010774e32e078a7735d278deebe0944cec",
+   "tag": "ANT -2.2%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 670.73,
-   "day": -1.07,
+   "price": 670.36,
+   "day": -1.13,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 6.16,
+    "pct": 6.1,
     "since_listing": false
    },
    "1m": {
-    "pct": 10.24,
+    "pct": 10.18,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.11,
+    "pct": -9.16,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.7,
+    "pct": 8.64,
     "since_listing": false
    },
    "ytd": {
-    "pct": 9.18,
+    "pct": 9.12,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45360.32,
-   "day": 0.01,
+   "price": 45394.53,
+   "day": 0.11,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 0.16,
+    "pct": 0.24,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.84,
+    "pct": -25.78,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.62,
+    "pct": -27.56,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.74,
+    "pct": -48.7,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.16,
+    "pct": -48.13,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 146.1,
-   "day": -1.62,
+   "price": 145.22,
+   "day": -2.21,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 18.58,
+    "pct": 17.86,
     "since_listing": false
    },
    "1m": {
-    "pct": 64.32,
+    "pct": 63.33,
     "since_listing": false
    },
    "6m": {
-    "pct": 50.36,
+    "pct": 49.45,
     "since_listing": true
    },
    "1y": {
-    "pct": 50.36,
+    "pct": 49.45,
     "since_listing": true
    },
    "ytd": {
-    "pct": 50.36,
+    "pct": 49.45,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 135,
-   "day": -4.55,
+   "price": 135.27,
+   "day": -4.36,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 9.21,
+    "pct": 9.42,
     "since_listing": false
    },
    "1m": {
-    "pct": 7.54,
+    "pct": 7.76,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.3,
+    "pct": -35.17,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.41,
+    "pct": -25.26,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.61,
+    "pct": -27.47,
     "since_listing": false
    }
   }
@@ -656,20 +656,22 @@
    1797930410
   ],
   "NVDA": [
-   135,
-   1797933198
+   135.27,
+   1797933945
   ],
   "ANT": [
-   146.1,
-   1797933417
+   145.22,
+   1797933920
   ],
   "QQQ": [
-   670.73,
-   1797933665
+   670.36,
+   1797933933
   ]
  },
  "ws": {
   "symbols": [
+   "ANT",
+   "NVDA",
    "QQQ"
   ],
   "error": null
