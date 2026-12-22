@@ -1,5 +1,5 @@
 {
- "updated": 1797930392,
+ "updated": 1797930639,
  "news": [
   {
    "t": 1797925190,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
    "url": "https://finnhub.io/api/news?id=bf69d3bf11935886961a99f988b5dba61c785dd41d7851bf761fe0c8ba83aee5",
-   "tag": "NVDA -3.9%"
+   "tag": "NVDA -3.7%"
   },
   {
    "t": 1797924351,
    "source": "Yahoo",
    "headline": "Dan Ives Sees A March 2027 Tech Recovery, But 3 Things Need To Go Right First \u2014 Jim Cramer Says NVDA, ORCL Are Already Turning The Tide",
    "url": "https://finnhub.io/api/news?id=7d11d39d2aa9a2aac5d1e558b59f084e47420eeefdc9d80aba02c5c3b25802fd",
-   "tag": "NVDA -3.9%"
+   "tag": "NVDA -3.7%"
   },
   {
    "t": 1797919004,
@@ -67,49 +67,49 @@
   {
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
-   "state": "closed",
-   "price": 677.99,
-   "day": null,
+   "state": "pre",
+   "price": 672,
+   "day": -0.88,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 2,
+     "days": 3,
      "more": false
     },
     "8_21": {
      "side": "above",
-     "days": 0,
+     "days": 1,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 33,
+     "days": 34,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 4,
+     "days": 5,
      "more": false
     }
    },
    "1w": {
-    "pct": 7.31,
+    "pct": 6.36,
     "since_listing": false
    },
    "1m": {
-    "pct": 11.43,
+    "pct": 10.44,
     "since_listing": false
    },
    "6m": {
-    "pct": -8.13,
+    "pct": -8.94,
     "since_listing": false
    },
    "1y": {
-    "pct": 9.88,
+    "pct": 8.91,
     "since_listing": false
    },
    "ytd": {
-    "pct": 10.37,
+    "pct": 9.39,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45566.32,
-   "day": 0.34,
+   "price": 45601.55,
+   "day": 0.33,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 0.62,
+    "pct": 0.7,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.5,
+    "pct": -25.44,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.29,
+    "pct": -27.23,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.51,
+    "pct": -48.47,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.93,
+    "pct": -47.89,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 145.72,
-   "day": -1.87,
+   "price": 146,
+   "day": -1.68,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 18.27,
+    "pct": 18.5,
     "since_listing": false
    },
    "1m": {
-    "pct": 63.9,
+    "pct": 64.21,
     "since_listing": false
    },
    "6m": {
-    "pct": 49.96,
+    "pct": 50.25,
     "since_listing": true
    },
    "1y": {
-    "pct": 49.96,
+    "pct": 50.25,
     "since_listing": true
    },
    "ytd": {
-    "pct": 49.96,
+    "pct": 50.25,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 135.93,
-   "day": -3.9,
+   "price": 136.145,
+   "day": -3.74,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 9.96,
+    "pct": 10.13,
     "since_listing": false
    },
    "1m": {
-    "pct": 8.28,
+    "pct": 8.46,
     "since_listing": false
    },
    "6m": {
-    "pct": -34.85,
+    "pct": -34.75,
     "since_listing": false
    },
    "1y": {
-    "pct": -24.9,
+    "pct": -24.78,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.12,
+    "pct": -27.0,
     "since_listing": false
    }
   }
@@ -656,19 +656,23 @@
    1797930410
   ],
   "NVDA": [
-   135.93,
-   1797930423
+   136.145,
+   1797930661
   ],
   "ANT": [
-   145.72,
-   1797930442
+   146,
+   1797930655
+  ],
+  "QQQ": [
+   672,
+   1797930661
   ]
  },
  "ws": {
   "symbols": [
    "ANT",
-   "GLD",
-   "NVDA"
+   "NVDA",
+   "QQQ"
   ],
   "error": null
  },
