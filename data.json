@@ -1,11 +1,18 @@
 {
- "updated": 1797924678,
+ "updated": 1797924885,
  "news": [
   {
    "t": 1797919004,
    "source": "Reuters",
    "headline": "Gold hits near three-week low; US inflation data in focus - Reuters",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797918076,
+   "source": "Reuters",
+   "headline": "Dollar steadies ahead of key US inflation reading - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
    "tag": "Macro"
   },
   {
@@ -20,6 +27,13 @@
    "source": "Reuters",
    "headline": "Oil prices inch down as rising supply in Middle East offsets shipping risks - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797913294,
+   "source": "Reuters",
+   "headline": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
    "tag": "Macro"
   },
   {
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "GM Rallies On Nasdaq-100 Inclusion For Best Day Since January As ANT Stock Slides",
    "url": "https://finnhub.io/api/news?id=aa0e677951124d0fe04ed096c439efece739baeec6e026d96cb4b9016640a986",
-   "tag": "ANT -4.2%"
-  },
-  {
-   "t": 1797884766,
-   "source": "Reuters",
-   "headline": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797875212,
-   "source": "SeekingAlpha",
-   "headline": "Anthropic Needs Decades Of High Growth, But Competition Is Rising",
-   "url": "https://finnhub.io/api/news?id=68428eba5c74194eba0d0f60fa5873556702d55a267e8dc5862a59141297810d",
    "tag": "ANT -4.2%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 44907.49,
-   "day": -2.36,
+   "price": 44954,
+   "day": -2.3,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.84,
+    "pct": -0.73,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.58,
+    "pct": -26.5,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.34,
+    "pct": -28.27,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.25,
+    "pct": -49.2,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.68,
+    "pct": -48.63,
     "since_listing": false
    }
   },
