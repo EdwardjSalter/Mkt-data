@@ -1,19 +1,19 @@
 {
- "updated": 1797947767,
+ "updated": 1797948015,
  "news": [
   {
    "t": 1797939721,
    "source": "Yahoo",
    "headline": "A $500 Investment in Nvidia Could Be Worth This Much by the End of 2027",
    "url": "https://finnhub.io/api/news?id=361fde85592d683b7173920ea58dc257663f5eb8a3f3ad4bd74651016379b160",
-   "tag": "NVDA -5.2%"
+   "tag": "NVDA -5.1%"
   },
   {
    "t": 1797938719,
    "source": "Yahoo",
    "headline": "Michael Burry Exits Nvidia, Renews Bet Against $500 Billion Palantir",
    "url": "https://finnhub.io/api/news?id=237829877e72a2e94102e05c49ab8ad739ddc138ce0103d9f98115696a00c0dd",
-   "tag": "NVDA -5.2%"
+   "tag": "NVDA -5.1%"
   },
   {
    "t": 1797933600,
@@ -55,7 +55,7 @@
    "source": "SeekingAlpha",
    "headline": "Anthropic Enters The Nasdaq 100: The SpaceX Analogue And My Bullish Conviction",
    "url": "https://finnhub.io/api/news?id=d444118be07826f6b882e7f709ee33827770f84bc78c85819499a82a293ba3e9",
-   "tag": "ANT -3.5%"
+   "tag": "ANT -3.4%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 668.25,
-   "day": -1.44,
+   "price": 668.52,
+   "day": -1.4,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 5.77,
+    "pct": 5.81,
     "since_listing": false
    },
    "1m": {
-    "pct": 9.83,
+    "pct": 9.87,
     "since_listing": false
    },
    "6m": {
-    "pct": -9.45,
+    "pct": -9.41,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.3,
+    "pct": 8.34,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.78,
+    "pct": 8.82,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45131.89,
-   "day": 0.08,
+   "price": 45181.14,
+   "day": -0.01,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.34,
+    "pct": -0.23,
     "since_listing": false
    },
    "1m": {
-    "pct": -26.21,
+    "pct": -26.13,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.98,
+    "pct": -27.9,
     "since_listing": false
    },
    "1y": {
-    "pct": -49.0,
+    "pct": -48.94,
     "since_listing": false
    },
    "ytd": {
-    "pct": -48.43,
+    "pct": -48.37,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 143.33,
-   "day": -3.48,
+   "price": 143.39,
+   "day": -3.44,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 16.33,
+    "pct": 16.38,
     "since_listing": false
    },
    "1m": {
-    "pct": 61.21,
+    "pct": 61.28,
     "since_listing": false
    },
    "6m": {
-    "pct": 47.5,
+    "pct": 47.57,
     "since_listing": true
    },
    "1y": {
-    "pct": 47.5,
+    "pct": 47.57,
     "since_listing": true
    },
    "ytd": {
-    "pct": 47.5,
+    "pct": 47.57,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 134.05,
-   "day": -5.22,
+   "price": 134.26,
+   "day": -5.08,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 8.44,
+    "pct": 8.61,
     "since_listing": false
    },
    "1m": {
-    "pct": 6.79,
+    "pct": 6.95,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.75,
+    "pct": -35.65,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.94,
+    "pct": -25.82,
     "since_listing": false
    },
    "ytd": {
-    "pct": -28.12,
+    "pct": -28.01,
     "since_listing": false
    }
   }
@@ -656,16 +656,16 @@
    1797947553
   ],
   "NVDA": [
-   134.05,
-   1797947813
+   134.26,
+   1797948071
   ],
   "ANT": [
-   143.33,
-   1797947578
+   143.39,
+   1797948073
   ],
   "QQQ": [
-   668.25,
-   1797947787
+   668.52,
+   1797948034
   ],
   "SMH": [
    444.39,
@@ -682,6 +682,7 @@
  },
  "ws": {
   "symbols": [
+   "ANT",
    "NVDA",
    "QQQ"
   ],
