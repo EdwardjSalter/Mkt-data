@@ -1,12 +1,12 @@
 {
- "updated": 1797939528,
+ "updated": 1797939776,
  "news": [
   {
    "t": 1797933600,
    "source": "Yahoo",
    "headline": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
    "url": "https://finnhub.io/api/news?id=b84951346e7f98a100cd22c835cc376db8a344f17853e8b6c8ed769656f80eb6",
-   "tag": "NVDA -5.3%"
+   "tag": "NVDA -5.2%"
   },
   {
    "t": 1797933280,
@@ -27,7 +27,7 @@
    "source": "Yahoo",
    "headline": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
    "url": "https://finnhub.io/api/news?id=e0abcf0265b810967b0205211b92d0f99bb4d7e7ad2f5282987c11c5cd1ba1bc",
-   "tag": "NVDA -5.3%"
+   "tag": "NVDA -5.2%"
   },
   {
    "t": 1797930497,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45526.46,
-   "day": 0.89,
+   "price": 45481.01,
+   "day": 0.77,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 0.53,
+    "pct": 0.43,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.56,
+    "pct": -25.64,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.35,
+    "pct": -27.43,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.55,
+    "pct": -48.6,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.98,
+    "pct": -48.03,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 133.955,
-   "day": -5.29,
+   "price": 134.08,
+   "day": -5.2,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 8.36,
+    "pct": 8.46,
     "since_listing": false
    },
    "1m": {
-    "pct": 6.71,
+    "pct": 6.81,
     "since_listing": false
    },
    "6m": {
-    "pct": -35.8,
+    "pct": -35.74,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.99,
+    "pct": -25.92,
     "since_listing": false
    },
    "ytd": {
-    "pct": -28.17,
+    "pct": -28.11,
     "since_listing": false
    }
   }
@@ -656,8 +656,8 @@
    1797939301
   ],
   "NVDA": [
-   133.955,
-   1797939320
+   134.08,
+   1797939783
   ],
   "ANT": [
    145.22,
@@ -669,7 +669,9 @@
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "NVDA"
+  ],
   "error": null
  },
  "errors": []
