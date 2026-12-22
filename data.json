@@ -1,6 +1,13 @@
 {
- "updated": 1797912059,
+ "updated": 1797912246,
  "news": [
+  {
+   "t": 1797905635,
+   "source": "Reuters",
+   "headline": "Gold hits near three-week low; US inflation data in focus - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797898666,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Futures rise as Nvidia and Alphabet fuel Tech rally",
    "url": "https://finnhub.io/api/news?id=d8fecc9ec5528dc24e429494a7121a1ebad1dcb04f291e75906c7579d5834e11",
-   "tag": "NVDA +2.1%"
-  },
-  {
-   "t": 1797860170,
-   "source": "ChartMill",
-   "headline": "Robotics Stocks\u2019 Narrow Rebound Faces NVDA Earnings Test and a Quality Check",
-   "url": "https://finnhub.io/api/news?id=e970a6f4902c4f62d7ad2a2bd176c2e3feb7ce379a78750a089c2395bfaaafcd",
    "tag": "NVDA +2.1%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 45864.77,
-   "day": 0.46,
+   "price": 45785.21,
+   "day": 0.4,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 1.28,
+    "pct": 1.1,
     "since_listing": false
    },
    "1m": {
-    "pct": -25.01,
+    "pct": -25.14,
     "since_listing": false
    },
    "6m": {
-    "pct": -26.81,
+    "pct": -26.94,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.17,
+    "pct": -48.26,
     "since_listing": false
    },
    "ytd": {
-    "pct": -47.59,
+    "pct": -47.68,
     "since_listing": false
    }
   },
