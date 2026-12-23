@@ -1,6 +1,20 @@
 {
- "updated": 1797989873,
+ "updated": 1797990076,
  "news": [
+  {
+   "t": 1797984612,
+   "source": "Yahoo",
+   "headline": "Dan Ives Raises SpaceX Price Target To $250 After First Full Starship Recovery, Sets $200 Anthropic Bull Case",
+   "url": "https://finnhub.io/api/news?id=30d8c04a42ab1cbb9ec19d4d011d98cfc11e6122592da9b0f880010e21244419",
+   "tag": "ANT -7.2%"
+  },
+  {
+   "t": 1797982590,
+   "source": "Yahoo",
+   "headline": "Anthropic publishes Claude\u2019s notes on Bitcoin\u2019s security",
+   "url": "https://finnhub.io/api/news?id=23c7e8fc319e7b6b4aa33e94c7a35a9bd552a6d705b7e2e3267adf6d55f57794",
+   "tag": "ANT -7.2%"
+  },
   {
    "t": 1797979202,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Nvidia Rival Cerebras Faces a $26 Billion Question",
    "url": "https://finnhub.io/api/news?id=15ba60bd51acfebc37f2a75c9e311b22ac3b3bed1442778413bd348fd3fd7f17",
    "tag": "NVDA -4.6%"
-  },
-  {
-   "t": 1797967028,
-   "source": "Yahoo",
-   "headline": "Is Nvidia Stock A Buy Right Now?",
-   "url": "https://finnhub.io/api/news?id=01d6d5eac31e74a166cf3182d7a0a2d4c0f09ca0144cc62b916587e9946537f0",
-   "tag": "NVDA -4.6%"
-  },
-  {
-   "t": 1797961954,
-   "source": "Yahoo",
-   "headline": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
-   "url": "https://finnhub.io/api/news?id=fd194b0036ae4f7adcb7447f992c8afc470b3942cb2dfa04fd9f70cb84bfb92c",
-   "tag": "NVDA -4.7%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47244.81,
-   "day": 5.34,
+   "price": 47207.07,
+   "day": 5.23,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.22,
+    "pct": 7.14,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.82,
+    "pct": -22.88,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.54,
+    "pct": -22.61,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.95,
+    "pct": -46.0,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.01,
+    "pct": -46.05,
     "since_listing": false
    }
   },
