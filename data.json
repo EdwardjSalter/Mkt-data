@@ -1,12 +1,12 @@
 {
- "updated": 1798064338,
+ "updated": 1798064524,
  "news": [
   {
    "t": 1798062602,
    "source": "Yahoo",
    "headline": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
    "url": "https://finnhub.io/api/news?id=68c58bcd721143faa377a41ae75fd8d7e4adf25fa13db319ecd4d5f32fa6201d",
-   "tag": "NVDA +4.4%"
+   "tag": "ANT +10.9%"
   },
   {
    "t": 1798060735,
@@ -14,6 +14,13 @@
    "headline": "Elon Musk's Massive Chip Spending Puts Nvidia in a Bind",
    "url": "https://finnhub.io/api/news?id=1c68fc36f09f8dd284dd2b0e6c165eaa5284a30ad947fac9c6927a1d85d1dfd0",
    "tag": "NVDA +4.4%"
+  },
+  {
+   "t": 1798058246,
+   "source": "Yahoo",
+   "headline": "Dan Ives Sees 45% Upside for Anthropic Stock in Bull Case",
+   "url": "https://finnhub.io/api/news?id=e5a6371e4052167d6ebccc7ab79c907443d99a1fb4b1d6e75f1e2d9a4ad3812a",
+   "tag": "ANT +10.9%"
   },
   {
    "t": 1798057257,
@@ -48,13 +55,6 @@
    "source": "Reuters",
    "headline": "Wall Street, dollar higher after US inflation report - Reuters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1798048093,
-   "source": "CNBC",
-   "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
    "tag": "Macro"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47251.2,
-   "day": -3.35,
+   "price": 47143.28,
+   "day": -3.45,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.24,
+    "pct": 6.99,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.81,
+    "pct": -22.98,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.53,
+    "pct": -22.71,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.95,
+    "pct": -46.07,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.0,
+    "pct": -46.13,
     "since_listing": false
    }
   },
