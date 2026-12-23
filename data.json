@@ -1,12 +1,26 @@
 {
- "updated": 1798008909,
+ "updated": 1798009808,
  "news": [
+  {
+   "t": 1798006229,
+   "source": "Reuters",
+   "headline": "Oil prices fall after Trump says no immediate plan on Iran - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798004929,
    "source": "Yahoo",
    "headline": "Dan Ives Says Jensen Huang Has The \u2018Wrong View\u2019 On Nvidia Succession \u2014 Warns Battle Will Spill Into 2027",
    "url": "https://finnhub.io/api/news?id=c81c14999b1e88a510f635e4e8974b6402c7473340204454f261efdff698a393",
    "tag": "NVDA -4.6%"
+  },
+  {
+   "t": 1798004207,
+   "source": "Yahoo",
+   "headline": "Anthropic\u2019s AI Was Caught Cheating and Trying to Cover It Up \u2014 Even the AI Meant to Keep It Honest Was Dishonest",
+   "url": "https://finnhub.io/api/news?id=b97d8d50c4b45f36a4bf3483e16c1eb82856bff9d1722a0be12988292958b082",
+   "tag": "ANT -7.2%"
   },
   {
    "t": 1798002208,
@@ -16,11 +30,11 @@
    "tag": "NVDA -4.6%"
   },
   {
-   "t": 1797991086,
-   "source": "Reuters",
-   "headline": "Oil prices fall slightly after Trump says no Iran attack plan - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-   "tag": "Macro"
+   "t": 1798001125,
+   "source": "Yahoo",
+   "headline": "ZEC Leads Crypto Rally After Anthropic\u2019s New Research On Quantum Security \u2013 Claude Calls Zcash\u2019s Cryptography \u2018Most Sophisticated\u2019",
+   "url": "https://finnhub.io/api/news?id=63ead5494f4ec6e8ab6b85459d8e6871cd46aa45a18961040b36fbc90fc8295d",
+   "tag": "ANT -7.2%"
   },
   {
    "t": 1797986618,
@@ -42,20 +56,6 @@
    "headline": "Dan Ives Raises SpaceX Price Target To $250 After First Full Starship Recovery, Sets $200 Anthropic Bull Case",
    "url": "https://finnhub.io/api/news?id=30d8c04a42ab1cbb9ec19d4d011d98cfc11e6122592da9b0f880010e21244419",
    "tag": "ANT -7.2%"
-  },
-  {
-   "t": 1797982590,
-   "source": "Yahoo",
-   "headline": "Anthropic publishes Claude\u2019s notes on Bitcoin\u2019s security",
-   "url": "https://finnhub.io/api/news?id=23c7e8fc319e7b6b4aa33e94c7a35a9bd552a6d705b7e2e3267adf6d55f57794",
-   "tag": "ANT -7.2%"
-  },
-  {
-   "t": 1797979202,
-   "source": "Yahoo",
-   "headline": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-   "url": "https://finnhub.io/api/news?id=7aa18655dd2c37f28ed20d31a3a2ffe9f77431fe5350ac23c94e7a8129c0bd60",
-   "tag": "NVDA -4.6%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47207.34,
-   "day": 5.52,
+   "price": 47361.19,
+   "day": 5.67,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.14,
+    "pct": 7.49,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.88,
+    "pct": -22.63,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.6,
+    "pct": -22.35,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.0,
+    "pct": -45.82,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.05,
+    "pct": -45.88,
     "since_listing": false
    }
   },
