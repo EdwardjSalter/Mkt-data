@@ -1,12 +1,26 @@
 {
- "updated": 1798030070,
+ "updated": 1798030339,
  "news": [
+  {
+   "t": 1798029562,
+   "source": "Yahoo",
+   "headline": "Citi sees Anthropic revenue topping $1 trillion by 2031, backs $185 target",
+   "url": "https://finnhub.io/api/news?id=75345dbb6882b4684c9db011798904eaf6b5080a52de5c928a23f004bc7d009a",
+   "tag": "ANT +2.4%"
+  },
   {
    "t": 1798028487,
    "source": "Reuters",
    "headline": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
    "tag": "Macro"
+  },
+  {
+   "t": 1798027789,
+   "source": "Yahoo",
+   "headline": "What Do New China Chip Export Curbs Mean For Anthropic (ANT)?",
+   "url": "https://finnhub.io/api/news?id=5bfb45eefd0ee498db50bae40e265b52994cd5d9442beb343792459b82bd937a",
+   "tag": "ANT +2.4%"
   },
   {
    "t": 1798024277,
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Dan Ives Says Jensen Huang Has The \u2018Wrong View\u2019 On Nvidia Succession \u2014 Warns Battle Will Spill Into 2027",
    "url": "https://finnhub.io/api/news?id=c81c14999b1e88a510f635e4e8974b6402c7473340204454f261efdff698a393",
-   "tag": "NVDA -4.6%"
-  },
-  {
-   "t": 1798004207,
-   "source": "Yahoo",
-   "headline": "Anthropic\u2019s AI Was Caught Cheating and Trying to Cover It Up \u2014 Even the AI Meant to Keep It Honest Was Dishonest",
-   "url": "https://finnhub.io/api/news?id=b97d8d50c4b45f36a4bf3483e16c1eb82856bff9d1722a0be12988292958b082",
-   "tag": "ANT +2.4%"
-  },
-  {
-   "t": 1798002208,
-   "source": "Yahoo",
-   "headline": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 \u2014 Says Chip Rental Pivot Could Be \u2018Fantastic\u2019 For Shareholders",
-   "url": "https://finnhub.io/api/news?id=84daf6ed7439ba20f541c42e8a12d8ef998103d95ebc0ea27487075ba3beadd9",
    "tag": "NVDA -4.6%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47350.15,
-   "day": 4.67,
+   "price": 47340.08,
+   "day": 4.58,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.46,
+    "pct": 7.44,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.64,
+    "pct": -22.66,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.37,
+    "pct": -22.39,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.83,
+    "pct": -45.84,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.89,
+    "pct": -45.9,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 135.63,
-   "day": 0.52,
+   "price": 135.55,
+   "day": 0.46,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 13.76,
+    "pct": 13.7,
     "since_listing": false
    },
    "1m": {
-    "pct": 8.05,
+    "pct": 7.98,
     "since_listing": false
    },
    "6m": {
-    "pct": -32.2,
+    "pct": -32.24,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.16,
+    "pct": -26.21,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.28,
+    "pct": -27.32,
     "since_listing": false
    }
   }
@@ -656,8 +656,8 @@
    1798029834
   ],
   "NVDA": [
-   135.63,
-   1798030088
+   135.55,
+   1798030347
   ],
   "QQQ": [
    669.01,
