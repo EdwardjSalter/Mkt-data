@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:49:17+00:00",
+ "updated": "2026-12-23T15:44:57+00:00",
  "groups": [
   {
    "title": "Headline inflation (CB target 2%)",
@@ -9,9 +9,9 @@
      "bbg": "PCE DEFY",
      "kind": "yoy",
      "url": "https://fred.stlouisfed.org/series/PCEPI",
-     "value": 3.844588778464675,
-     "prev": 3.6692502409855665,
-     "period": "Oct 26",
+     "value": 3.750244054824492,
+     "prev": 3.899366147585881,
+     "period": "Nov 26",
      "last": null,
      "next": "2026-12-23"
     },
@@ -107,9 +107,9 @@
      "bbg": "PCE CYOY",
      "kind": "yoy",
      "url": "https://fred.stlouisfed.org/series/PCEPILFE",
-     "value": 3.26111744583808,
-     "prev": 3.1424294942492548,
-     "period": "Oct 26",
+     "value": 3.4130791517159587,
+     "prev": 3.3200959383478112,
+     "period": "Nov 26",
      "last": null,
      "next": "2026-12-23"
     },
