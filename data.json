@@ -1,6 +1,20 @@
 {
- "updated": 1798006616,
+ "updated": 1798006804,
  "news": [
+  {
+   "t": 1798004929,
+   "source": "Yahoo",
+   "headline": "Dan Ives Says Jensen Huang Has The \u2018Wrong View\u2019 On Nvidia Succession \u2014 Warns Battle Will Spill Into 2027",
+   "url": "https://finnhub.io/api/news?id=c81c14999b1e88a510f635e4e8974b6402c7473340204454f261efdff698a393",
+   "tag": "NVDA -4.6%"
+  },
+  {
+   "t": 1798002208,
+   "source": "Yahoo",
+   "headline": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 \u2014 Says Chip Rental Pivot Could Be \u2018Fantastic\u2019 For Shareholders",
+   "url": "https://finnhub.io/api/news?id=84daf6ed7439ba20f541c42e8a12d8ef998103d95ebc0ea27487075ba3beadd9",
+   "tag": "NVDA -4.6%"
+  },
   {
    "t": 1797991086,
    "source": "Reuters",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
    "url": "https://finnhub.io/api/news?id=7aa18655dd2c37f28ed20d31a3a2ffe9f77431fe5350ac23c94e7a8129c0bd60",
-   "tag": "NVDA -4.6%"
-  },
-  {
-   "t": 1797975124,
-   "source": "Yahoo",
-   "headline": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
-   "url": "https://finnhub.io/api/news?id=c7f5d39357667154585859e3ae99810906038bf798acd68b58a5c3ab569f020a",
-   "tag": "NVDA -4.6%"
-  },
-  {
-   "t": 1797974645,
-   "source": "Yahoo",
-   "headline": "US Equity Markets End Lower Amid Chipmaker Sell-Off After Export-Control Bill, Nvidia Rating Cut",
-   "url": "https://finnhub.io/api/news?id=68514802637e2d3ac3809e5990942b8acec78219a01c3c019ac25bc95d0d69fd",
    "tag": "NVDA -4.6%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47158.14,
-   "day": 4.87,
+   "price": 47226.19,
+   "day": 5.11,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.03,
+    "pct": 7.18,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.96,
+    "pct": -22.85,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.69,
+    "pct": -22.57,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.05,
+    "pct": -45.97,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.11,
+    "pct": -46.03,
     "since_listing": false
    }
   },
