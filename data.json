@@ -1,5 +1,5 @@
 {
- "updated": 1798023388,
+ "updated": 1798023635,
  "news": [
   {
    "t": 1798019052,
@@ -41,7 +41,7 @@
    "source": "Yahoo",
    "headline": "Anthropic\u2019s AI Was Caught Cheating and Trying to Cover It Up \u2014 Even the AI Meant to Keep It Honest Was Dishonest",
    "url": "https://finnhub.io/api/news?id=b97d8d50c4b45f36a4bf3483e16c1eb82856bff9d1722a0be12988292958b082",
-   "tag": "ANT +2.6%"
+   "tag": "ANT +2.5%"
   },
   {
    "t": 1798002208,
@@ -55,7 +55,7 @@
    "source": "Yahoo",
    "headline": "ZEC Leads Crypto Rally After Anthropic\u2019s New Research On Quantum Security \u2013 Claude Calls Zcash\u2019s Cryptography \u2018Most Sophisticated\u2019",
    "url": "https://finnhub.io/api/news?id=63ead5494f4ec6e8ab6b85459d8e6871cd46aa45a18961040b36fbc90fc8295d",
-   "tag": "ANT +2.6%"
+   "tag": "ANT +2.5%"
   }
  ],
  "sofr": {
@@ -313,7 +313,7 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47208.87,
+   "price": 47250.02,
    "day": 3.54,
    "ma": {
     "3_8": {
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.14,
+    "pct": 7.24,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.88,
+    "pct": -22.81,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.6,
+    "pct": -22.53,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.99,
+    "pct": -45.95,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.05,
+    "pct": -46.01,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 141.39,
-   "day": 2.57,
+   "price": 141.32,
+   "day": 2.52,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 9.42,
+    "pct": 9.36,
     "since_listing": false
    },
    "1m": {
-    "pct": 59.03,
+    "pct": 58.95,
     "since_listing": false
    },
    "6m": {
-    "pct": 45.51,
+    "pct": 45.44,
     "since_listing": true
    },
    "1y": {
-    "pct": 45.51,
+    "pct": 45.44,
     "since_listing": true
    },
    "ytd": {
-    "pct": 45.51,
+    "pct": 45.44,
     "since_listing": true
    }
   },
@@ -652,8 +652,8 @@
  ],
  "pre": {
   "ANT": [
-   141.39,
-   1798023156
+   141.32,
+   1798023673
   ],
   "NVDA": [
    135.72,
@@ -666,7 +666,7 @@
  },
  "ws": {
   "symbols": [
-   "NVDA"
+   "ANT"
   ],
   "error": null
  },
