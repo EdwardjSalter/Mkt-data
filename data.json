@@ -1,5 +1,5 @@
 {
- "updated": 1797984119,
+ "updated": 1797984308,
  "news": [
   {
    "t": 1797975124,
@@ -20,6 +20,13 @@
    "source": "Reuters",
    "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1797968557,
+   "source": "Reuters",
+   "headline": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
    "tag": "Macro"
   },
   {
@@ -49,13 +56,6 @@
    "headline": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
    "url": "https://finnhub.io/api/news?id=3dd2c95ec22b4d4cfce2309bedcdbdc4597c73b5d3c377dd069a395667753d2d",
    "tag": "NVDA -4.7%"
-  },
-  {
-   "t": 1797958552,
-   "source": "SeekingAlpha",
-   "headline": "Anthropic: Wall Street Is Thinking Too Small",
-   "url": "https://finnhub.io/api/news?id=ef7a5a7d9b91815fe21b6db9221de82fe7c9680e871cf05b4f3d3496068a24df",
-   "tag": "ANT -7.2%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48146.66,
-   "day": 6.95,
+   "price": 48018.63,
+   "day": 6.7,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 9.27,
+    "pct": 8.98,
     "since_listing": false
    },
    "1m": {
-    "pct": -21.34,
+    "pct": -21.55,
     "since_listing": false
    },
    "6m": {
-    "pct": -21.06,
+    "pct": -21.27,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.92,
+    "pct": -45.07,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.98,
+    "pct": -45.13,
     "since_listing": false
    }
   },
