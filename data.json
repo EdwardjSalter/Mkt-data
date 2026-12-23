@@ -1,8 +1,15 @@
 {
- "updated": 1798019867,
+ "updated": 1798020113,
  "news": [
   {
-   "t": 1798012139,
+   "t": 1798019052,
+   "source": "Reuters",
+   "headline": "Gold edges higher as oil prices ease; US inflation data eyed - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1798018171,
    "source": "Reuters",
    "headline": "Oil prices fall after Trump says no immediate plan on Iran - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
@@ -49,13 +56,6 @@
    "headline": "ZEC Leads Crypto Rally After Anthropic\u2019s New Research On Quantum Security \u2013 Claude Calls Zcash\u2019s Cryptography \u2018Most Sophisticated\u2019",
    "url": "https://finnhub.io/api/news?id=63ead5494f4ec6e8ab6b85459d8e6871cd46aa45a18961040b36fbc90fc8295d",
    "tag": "ANT +2.3%"
-  },
-  {
-   "t": 1797986618,
-   "source": "Yahoo",
-   "headline": "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia\u2019s Rebound",
-   "url": "https://finnhub.io/api/news?id=2bf27df48f31e3b20cf9568d00472180812911a152cf47a212007853eb0f31e0",
-   "tag": "NVDA -4.6%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47174.49,
-   "day": 3.91,
+   "price": 47149.42,
+   "day": 3.9,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.06,
+    "pct": 7.01,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.93,
+    "pct": -22.97,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.66,
+    "pct": -22.7,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.03,
+    "pct": -46.06,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.09,
+    "pct": -46.12,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 134.69,
-   "day": -0.18,
+   "price": 135.02,
+   "day": 0.07,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 12.98,
+    "pct": 13.25,
     "since_listing": false
    },
    "1m": {
-    "pct": 7.3,
+    "pct": 7.56,
     "since_listing": false
    },
    "6m": {
-    "pct": -32.67,
+    "pct": -32.5,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.68,
+    "pct": -26.5,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.78,
+    "pct": -27.6,
     "since_listing": false
    }
   }
@@ -656,8 +656,8 @@
    1798019653
   ],
   "NVDA": [
-   134.69,
-   1798019146
+   135.02,
+   1798020120
   ],
   "QQQ": [
    669.36,
@@ -665,7 +665,9 @@
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "NVDA"
+  ],
   "error": null
  },
  "errors": []
