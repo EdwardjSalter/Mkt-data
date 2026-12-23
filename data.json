@@ -1,6 +1,13 @@
 {
- "updated": 1797996884,
+ "updated": 1797997071,
  "news": [
+  {
+   "t": 1797991086,
+   "source": "Reuters",
+   "headline": "Oil prices fall slightly after Trump says no Iran attack plan - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1797986618,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "US Equity Markets End Lower Amid Chipmaker Sell-Off After Export-Control Bill, Nvidia Rating Cut",
    "url": "https://finnhub.io/api/news?id=68514802637e2d3ac3809e5990942b8acec78219a01c3c019ac25bc95d0d69fd",
    "tag": "NVDA -4.6%"
-  },
-  {
-   "t": 1797972860,
-   "source": "Reuters",
-   "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47138.52,
-   "day": 3.25,
+   "price": 47089.9,
+   "day": 2.92,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 6.98,
+    "pct": 6.87,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.99,
+    "pct": -23.07,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.72,
+    "pct": -22.8,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.07,
+    "pct": -46.13,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.13,
+    "pct": -46.19,
     "since_listing": false
    }
   },
