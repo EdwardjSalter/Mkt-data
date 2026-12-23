@@ -1,5 +1,5 @@
 {
- "updated": 1798027343,
+ "updated": 1798027590,
  "news": [
   {
    "t": 1798024277,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 668.51,
-   "day": -0.1,
+   "price": 669.1,
+   "day": -0.01,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 6.7,
+    "pct": 6.79,
     "since_listing": false
    },
    "1m": {
-    "pct": 9.87,
+    "pct": 9.97,
     "since_listing": false
    },
    "6m": {
-    "pct": -6.33,
+    "pct": -6.24,
     "since_listing": false
    },
    "1y": {
-    "pct": 7.96,
+    "pct": 8.06,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.82,
+    "pct": 8.92,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47192.5,
-   "day": 4.09,
+   "price": 47286.55,
+   "day": 4.44,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,72 +338,72 @@
     }
    },
    "1w": {
-    "pct": 7.1,
+    "pct": 7.32,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.9,
+    "pct": -22.75,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.63,
+    "pct": -22.47,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.01,
+    "pct": -45.91,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.07,
+    "pct": -45.96,
     "since_listing": false
    }
   },
   {
    "name": "Crude oil",
    "note": "USO ETF",
-   "state": "closed",
-   "price": 142.59,
-   "day": null,
+   "state": "pre",
+   "price": 137.94,
+   "day": -3.26,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 2,
+     "days": 3,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 32,
+     "days": 33,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 22,
+     "days": 23,
      "more": false
     },
     "50_200": {
      "side": "above",
-     "days": 68,
+     "days": 69,
      "more": true
     }
    },
    "1w": {
-    "pct": 11.93,
+    "pct": 8.28,
     "since_listing": false
    },
    "1m": {
-    "pct": 2.12,
+    "pct": -1.21,
     "since_listing": false
    },
    "6m": {
-    "pct": 28.16,
+    "pct": 23.98,
     "since_listing": false
    },
    "1y": {
-    "pct": 104.49,
+    "pct": 97.82,
     "since_listing": false
    },
    "ytd": {
-    "pct": 106.17,
+    "pct": 99.45,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 140.19,
-   "day": 1.7,
+   "price": 140.35,
+   "day": 1.81,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 8.49,
+    "pct": 8.61,
     "since_listing": false
    },
    "1m": {
-    "pct": 57.68,
+    "pct": 57.86,
     "since_listing": false
    },
    "6m": {
-    "pct": 44.27,
+    "pct": 44.44,
     "since_listing": true
    },
    "1y": {
-    "pct": 44.27,
+    "pct": 44.44,
     "since_listing": true
    },
    "ytd": {
-    "pct": 44.27,
+    "pct": 44.44,
     "since_listing": true
    }
   },
@@ -652,23 +652,27 @@
  ],
  "pre": {
   "ANT": [
-   140.19,
-   1798027402
+   140.35,
+   1798027612
   ],
   "NVDA": [
    135.07,
    1798027389
   ],
   "QQQ": [
-   668.51,
-   1798027370
+   669.1,
+   1798027646
+  ],
+  "USO": [
+   137.94,
+   1798027631
   ]
  },
  "ws": {
   "symbols": [
    "ANT",
-   "NVDA",
-   "QQQ"
+   "QQQ",
+   "USO"
   ],
   "error": null
  },
