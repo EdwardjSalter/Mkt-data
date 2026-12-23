@@ -1,5 +1,5 @@
 {
- "updated": 1798022895,
+ "updated": 1798023142,
  "news": [
   {
    "t": 1798019052,
@@ -41,7 +41,7 @@
    "source": "Yahoo",
    "headline": "Anthropic\u2019s AI Was Caught Cheating and Trying to Cover It Up \u2014 Even the AI Meant to Keep It Honest Was Dishonest",
    "url": "https://finnhub.io/api/news?id=b97d8d50c4b45f36a4bf3483e16c1eb82856bff9d1722a0be12988292958b082",
-   "tag": "ANT +2.3%"
+   "tag": "ANT +2.6%"
   },
   {
    "t": 1798002208,
@@ -55,7 +55,7 @@
    "source": "Yahoo",
    "headline": "ZEC Leads Crypto Rally After Anthropic\u2019s New Research On Quantum Security \u2013 Claude Calls Zcash\u2019s Cryptography \u2018Most Sophisticated\u2019",
    "url": "https://finnhub.io/api/news?id=63ead5494f4ec6e8ab6b85459d8e6871cd46aa45a18961040b36fbc90fc8295d",
-   "tag": "ANT +2.3%"
+   "tag": "ANT +2.6%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 669.53,
-   "day": 0.05,
+   "price": 669.95,
+   "day": 0.11,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 6.86,
+    "pct": 6.93,
     "since_listing": false
    },
    "1m": {
-    "pct": 10.04,
+    "pct": 10.11,
     "since_listing": false
    },
    "6m": {
-    "pct": -6.18,
+    "pct": -6.12,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.13,
+    "pct": 8.19,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.99,
+    "pct": 9.06,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47266.03,
-   "day": 3.56,
+   "price": 47270.01,
+   "day": 3.61,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,7 +338,7 @@
     }
    },
    "1w": {
-    "pct": 7.27,
+    "pct": 7.28,
     "since_listing": false
    },
    "1m": {
@@ -346,15 +346,15 @@
     "since_listing": false
    },
    "6m": {
-    "pct": -22.51,
+    "pct": -22.5,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.93,
+    "pct": -45.92,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.99,
+    "pct": -45.98,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 141,
-   "day": 2.29,
+   "price": 141.39,
+   "day": 2.57,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 9.12,
+    "pct": 9.42,
     "since_listing": false
    },
    "1m": {
-    "pct": 58.59,
+    "pct": 59.03,
     "since_listing": false
    },
    "6m": {
-    "pct": 45.11,
+    "pct": 45.51,
     "since_listing": true
    },
    "1y": {
-    "pct": 45.11,
+    "pct": 45.51,
     "since_listing": true
    },
    "ytd": {
-    "pct": 45.11,
+    "pct": 45.51,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 135.94,
-   "day": 0.75,
+   "price": 136.12,
+   "day": 0.88,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,44 +629,46 @@
     }
    },
    "1w": {
-    "pct": 14.02,
+    "pct": 14.18,
     "since_listing": false
    },
    "1m": {
-    "pct": 8.29,
+    "pct": 8.44,
     "since_listing": false
    },
    "6m": {
-    "pct": -32.04,
+    "pct": -31.95,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.99,
+    "pct": -25.9,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.11,
+    "pct": -27.01,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   141,
-   1798019653
+   141.39,
+   1798023156
   ],
   "NVDA": [
-   135.94,
-   1798022917
+   136.12,
+   1798023177
   ],
   "QQQ": [
-   669.53,
-   1798021447
+   669.95,
+   1798023193
   ]
  },
  "ws": {
   "symbols": [
-   "NVDA"
+   "ANT",
+   "NVDA",
+   "QQQ"
   ],
   "error": null
  },
