@@ -1,6 +1,13 @@
 {
- "updated": 1798063210,
+ "updated": 1798063397,
  "news": [
+  {
+   "t": 1798057257,
+   "source": "Reuters",
+   "headline": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798055402,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Jensen Huang Drank Whiskey Onstage With US Boss of Nvidia\u2019s Auditor Weeks Before Scandal: FT",
    "url": "https://finnhub.io/api/news?id=8f66e67fd3761e8f0fd13b2f049eb034a75f6fdcbba87255afaf3f7cd7d9e31e",
    "tag": "NVDA +3.6%"
-  },
-  {
-   "t": 1798047041,
-   "source": "Yahoo",
-   "headline": "Anthropic was 2026's biggest market mover \u2014 and it didn't have a ticker for 10 months: Chart of the Day",
-   "url": "https://finnhub.io/api/news?id=d505bfdfb17f3db95910969be18b2ad4f4d54791f626dcb2c4a9ea5c62c4be62",
-   "tag": "ANT +10.8%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46961.17,
-   "day": -2.23,
+   "price": 47102.3,
+   "day": -2.26,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 6.58,
+    "pct": 6.9,
     "since_listing": false
    },
    "1m": {
-    "pct": -23.28,
+    "pct": -23.05,
     "since_listing": false
    },
    "6m": {
-    "pct": -23.01,
+    "pct": -22.78,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.28,
+    "pct": -46.12,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.34,
+    "pct": -46.17,
     "since_listing": false
    }
   },
