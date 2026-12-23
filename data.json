@@ -1,6 +1,20 @@
 {
- "updated": 1797990076,
+ "updated": 1797990264,
  "news": [
+  {
+   "t": 1797986618,
+   "source": "Yahoo",
+   "headline": "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia\u2019s Rebound",
+   "url": "https://finnhub.io/api/news?id=2bf27df48f31e3b20cf9568d00472180812911a152cf47a212007853eb0f31e0",
+   "tag": "NVDA -4.6%"
+  },
+  {
+   "t": 1797986489,
+   "source": "Yahoo",
+   "headline": "KLA Corp. (KLAC): Why This AI Chip Winner Could Keep Soaring in 2027 as Michael Burry Bets on Nvidia",
+   "url": "https://finnhub.io/api/news?id=287da027acdbf0547059f34029e02fabacf3b46d61227a38d1e1aa9a8c48b446",
+   "tag": "NVDA -4.6%"
+  },
   {
    "t": 1797984612,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1797968557,
-   "source": "Reuters",
-   "headline": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1797967551,
-   "source": "Yahoo",
-   "headline": "Nvidia Rival Cerebras Faces a $26 Billion Question",
-   "url": "https://finnhub.io/api/news?id=15ba60bd51acfebc37f2a75c9e311b22ac3b3bed1442778413bd348fd3fd7f17",
-   "tag": "NVDA -4.6%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47207.07,
-   "day": 5.23,
+   "price": 47245.85,
+   "day": 5.33,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.14,
+    "pct": 7.23,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.88,
+    "pct": -22.81,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.61,
+    "pct": -22.54,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.0,
+    "pct": -45.95,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.05,
+    "pct": -46.01,
     "since_listing": false
    }
   },
