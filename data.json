@@ -1,5 +1,5 @@
 {
- "updated": 1798016214,
+ "updated": 1798016401,
  "news": [
   {
    "t": 1798012139,
@@ -62,7 +62,7 @@
   "rate": 4.17,
   "date": "2026-12-21"
  },
- "session": "closed",
+ "session": "pre",
  "rows": [
   {
    "name": "Nasdaq 100",
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47305.39,
-   "day": 3.79,
+   "price": 47304.84,
+   "day": 3.81,
    "ma": {
     "3_8": {
      "side": "above",
@@ -562,95 +562,110 @@
   {
    "name": "ANT",
    "note": "Anthropic",
-   "state": "closed",
-   "price": 137.85,
-   "day": null,
+   "state": "pre",
+   "price": 139.08,
+   "day": 0.89,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 16,
+     "days": 17,
      "more": true
     },
     "8_21": {
      "side": "above",
-     "days": 3,
+     "days": 4,
      "more": true
     },
     "20_50": null,
     "50_200": null
    },
    "1w": {
-    "pct": 6.68,
+    "pct": 7.63,
     "since_listing": false
    },
    "1m": {
-    "pct": 55.04,
+    "pct": 56.43,
     "since_listing": false
    },
    "6m": {
-    "pct": 41.86,
+    "pct": 43.13,
     "since_listing": true
    },
    "1y": {
-    "pct": 41.86,
+    "pct": 43.13,
     "since_listing": true
    },
    "ytd": {
-    "pct": 41.86,
+    "pct": 43.13,
     "since_listing": true
    }
   },
   {
    "name": "NVDA",
    "note": "Nvidia",
-   "state": "closed",
-   "price": 134.93,
-   "day": null,
+   "state": "pre",
+   "price": 135.15,
+   "day": 0.16,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 3,
+     "days": 4,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 47,
+     "days": 48,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 36,
+     "days": 37,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 17,
+     "days": 18,
      "more": false
     }
    },
    "1w": {
-    "pct": 13.18,
+    "pct": 13.36,
     "since_listing": false
    },
    "1m": {
-    "pct": 7.49,
+    "pct": 7.66,
     "since_listing": false
    },
    "6m": {
-    "pct": -32.55,
+    "pct": -32.44,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.54,
+    "pct": -26.42,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.65,
+    "pct": -27.53,
     "since_listing": false
    }
   }
  ],
- "pre": {},
- "ws": null,
+ "pre": {
+  "ANT": [
+   139.08,
+   1798016454
+  ],
+  "NVDA": [
+   135.15,
+   1798016454
+  ]
+ },
+ "ws": {
+  "symbols": [
+   "ANT",
+   "NVDA"
+  ],
+  "error": null
+ },
  "errors": []
 }
