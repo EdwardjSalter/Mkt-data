@@ -1,6 +1,13 @@
 {
- "updated": 1798028837,
+ "updated": 1798029083,
  "news": [
+  {
+   "t": 1798028487,
+   "source": "Reuters",
+   "headline": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798024277,
    "source": "Reuters",
@@ -49,13 +56,6 @@
    "headline": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 \u2014 Says Chip Rental Pivot Could Be \u2018Fantastic\u2019 For Shareholders",
    "url": "https://finnhub.io/api/news?id=84daf6ed7439ba20f541c42e8a12d8ef998103d95ebc0ea27487075ba3beadd9",
    "tag": "NVDA -4.6%"
-  },
-  {
-   "t": 1798001125,
-   "source": "Yahoo",
-   "headline": "ZEC Leads Crypto Rally After Anthropic\u2019s New Research On Quantum Security \u2013 Claude Calls Zcash\u2019s Cryptography \u2018Most Sophisticated\u2019",
-   "url": "https://finnhub.io/api/news?id=63ead5494f4ec6e8ab6b85459d8e6871cd46aa45a18961040b36fbc90fc8295d",
-   "tag": "ANT +2.1%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47375.26,
-   "day": 4.16,
+   "price": 47366.14,
+   "day": 4.02,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.52,
+    "pct": 7.5,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.6,
+    "pct": -22.62,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.33,
+    "pct": -22.34,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.8,
+    "pct": -45.81,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.86,
+    "pct": -45.87,
     "since_listing": false
    }
   },
@@ -362,8 +362,8 @@
    "name": "Crude oil",
    "note": "USO ETF",
    "state": "pre",
-   "price": 137.94,
-   "day": -3.26,
+   "price": 138.66,
+   "day": -2.76,
    "ma": {
     "3_8": {
      "side": "above",
@@ -387,23 +387,23 @@
     }
    },
    "1w": {
-    "pct": 8.28,
+    "pct": 8.85,
     "since_listing": false
    },
    "1m": {
-    "pct": -1.21,
+    "pct": -0.69,
     "since_listing": false
    },
    "6m": {
-    "pct": 23.98,
+    "pct": 24.63,
     "since_listing": false
    },
    "1y": {
-    "pct": 97.82,
+    "pct": 98.85,
     "since_listing": false
    },
    "ytd": {
-    "pct": 99.45,
+    "pct": 100.49,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 329.74,
-   "day": 0.02,
+   "price": 329.24,
+   "day": -0.13,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -2.77,
+    "pct": -2.92,
     "since_listing": false
    },
    "1m": {
-    "pct": 2.13,
+    "pct": 1.97,
     "since_listing": false
    },
    "6m": {
-    "pct": -12.61,
+    "pct": -12.74,
     "since_listing": false
    },
    "1y": {
-    "pct": -19.23,
+    "pct": -19.35,
     "since_listing": false
    },
    "ytd": {
-    "pct": -16.8,
+    "pct": -16.92,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 135.24,
-   "day": 0.23,
+   "price": 135.53,
+   "day": 0.44,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 13.44,
+    "pct": 13.68,
     "since_listing": false
    },
    "1m": {
-    "pct": 7.74,
+    "pct": 7.97,
     "since_listing": false
    },
    "6m": {
-    "pct": -32.39,
+    "pct": -32.25,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.38,
+    "pct": -26.22,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.49,
+    "pct": -27.33,
     "since_listing": false
    }
   }
@@ -656,26 +656,27 @@
    1798028622
   ],
   "NVDA": [
-   135.24,
-   1798028882
+   135.53,
+   1798029111
   ],
   "QQQ": [
    669.01,
    1798028892
   ],
   "USO": [
-   137.94,
-   1798027631
+   138.66,
+   1798029107
   ],
   "GLD": [
-   329.74,
-   1798028645
+   329.24,
+   1798029134
   ]
  },
  "ws": {
   "symbols": [
+   "GLD",
    "NVDA",
-   "QQQ"
+   "USO"
   ],
   "error": null
  },
