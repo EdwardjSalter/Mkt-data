@@ -1,6 +1,20 @@
 {
- "updated": 1798063966,
+ "updated": 1798064151,
  "news": [
+  {
+   "t": 1798062602,
+   "source": "Yahoo",
+   "headline": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
+   "url": "https://finnhub.io/api/news?id=68c58bcd721143faa377a41ae75fd8d7e4adf25fa13db319ecd4d5f32fa6201d",
+   "tag": "NVDA +4.4%"
+  },
+  {
+   "t": 1798060735,
+   "source": "Yahoo",
+   "headline": "Elon Musk's Massive Chip Spending Puts Nvidia in a Bind",
+   "url": "https://finnhub.io/api/news?id=1c68fc36f09f8dd284dd2b0e6c165eaa5284a30ad947fac9c6927a1d85d1dfd0",
+   "tag": "NVDA +4.4%"
+  },
   {
    "t": 1798057257,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
    "tag": "Macro"
-  },
-  {
-   "t": 1798047621,
-   "source": "Yahoo",
-   "headline": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
-   "url": "https://finnhub.io/api/news?id=a25345c6c04edc4f6992e7a88aa1c9a1a412e7c1f3f8fa4e729d10b332552dce",
-   "tag": "NVDA +3.6%"
-  },
-  {
-   "t": 1798047066,
-   "source": "Yahoo",
-   "headline": "Jensen Huang Drank Whiskey Onstage With US Boss of Nvidia\u2019s Auditor Weeks Before Scandal: FT",
-   "url": "https://finnhub.io/api/news?id=8f66e67fd3761e8f0fd13b2f049eb034a75f6fdcbba87255afaf3f7cd7d9e31e",
-   "tag": "NVDA +3.6%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47233.42,
-   "day": -2.47,
+   "price": 47269.81,
+   "day": -2.77,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.2,
+    "pct": 7.28,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.84,
+    "pct": -22.78,
     "since_listing": false
    },
    "6m": {
-    "pct": -22.56,
+    "pct": -22.5,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.97,
+    "pct": -45.92,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.02,
+    "pct": -45.98,
     "since_listing": false
    }
   },
