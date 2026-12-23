@@ -1,5 +1,5 @@
 {
- "updated": 1798017140,
+ "updated": 1798017387,
  "news": [
   {
    "t": 1798012139,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 669.3,
-   "day": 0.02,
+   "price": 669.78,
+   "day": 0.09,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 6.83,
+    "pct": 6.9,
     "since_listing": false
    },
    "1m": {
-    "pct": 10.0,
+    "pct": 10.08,
     "since_listing": false
    },
    "6m": {
-    "pct": -6.21,
+    "pct": -6.15,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.09,
+    "pct": 8.17,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.95,
+    "pct": 9.03,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47368,
-   "day": 3.94,
+   "price": 47369.98,
+   "day": 3.93,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,11 +338,11 @@
     }
    },
    "1w": {
-    "pct": 7.5,
+    "pct": 7.51,
     "since_listing": false
    },
    "1m": {
-    "pct": -22.62,
+    "pct": -22.61,
     "since_listing": false
    },
    "6m": {
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 135.3,
-   "day": 0.27,
+   "price": 135.37,
+   "day": 0.33,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,23 +629,23 @@
     }
    },
    "1w": {
-    "pct": 13.49,
+    "pct": 13.55,
     "since_listing": false
    },
    "1m": {
-    "pct": 7.78,
+    "pct": 7.84,
     "since_listing": false
    },
    "6m": {
-    "pct": -32.36,
+    "pct": -32.33,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.34,
+    "pct": -26.31,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.45,
+    "pct": -27.42,
     "since_listing": false
    }
   }
@@ -656,12 +656,12 @@
    1798016903
   ],
   "NVDA": [
-   135.3,
-   1798017183
+   135.37,
+   1798017428
   ],
   "QQQ": [
-   669.3,
-   1798017166
+   669.78,
+   1798017442
   ]
  },
  "ws": {
