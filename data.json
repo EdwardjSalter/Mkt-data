@@ -1,6 +1,20 @@
 {
- "updated": 1798074116,
+ "updated": 1798074303,
  "news": [
+  {
+   "t": 1798072293,
+   "source": "Yahoo",
+   "headline": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
+   "url": "https://finnhub.io/api/news?id=598dfe29188a577d232f2995342719c005ac879bc101e5e76186422e685e58e9",
+   "tag": "NVDA +4.4%"
+  },
+  {
+   "t": 1798070599,
+   "source": "Yahoo",
+   "headline": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
+   "url": "https://finnhub.io/api/news?id=1b575b6c0664781fa2f2a96ecde28ae6cfbec7da587a3811ad5500546f7ae0ae",
+   "tag": "NVDA +4.4%"
+  },
   {
    "t": 1798068901,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Wall Street gains, oil dips after US inflation report - Reuters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798060735,
-   "source": "Yahoo",
-   "headline": "Elon Musk's Massive Chip Spending Puts Nvidia in a Bind",
-   "url": "https://finnhub.io/api/news?id=1c68fc36f09f8dd284dd2b0e6c165eaa5284a30ad947fac9c6927a1d85d1dfd0",
-   "tag": "NVDA +4.4%"
-  },
-  {
-   "t": 1798058246,
-   "source": "Yahoo",
-   "headline": "Dan Ives Sees 45% Upside for Anthropic Stock in Bull Case",
-   "url": "https://finnhub.io/api/news?id=e5a6371e4052167d6ebccc7ab79c907443d99a1fb4b1d6e75f1e2d9a4ad3812a",
-   "tag": "ANT +10.9%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46995.01,
-   "day": -1.12,
+   "price": 46965.22,
+   "day": -1.06,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 4.81,
+    "pct": 4.74,
     "since_listing": false
    },
    "1m": {
-    "pct": -21.34,
+    "pct": -21.39,
     "since_listing": false
    },
    "6m": {
-    "pct": -21.31,
+    "pct": -21.36,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.36,
+    "pct": -46.39,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.3,
+    "pct": -46.33,
     "since_listing": false
    }
   },
