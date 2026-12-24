@@ -1,6 +1,13 @@
 {
- "updated": 1798085863,
+ "updated": 1798086050,
  "news": [
+  {
+   "t": 1798084138,
+   "source": "Yahoo",
+   "headline": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
+   "url": "https://finnhub.io/api/news?id=c0f9cca4d437855e7483b47df267e4a16a6dd97fac4222031e27b250b0ab5d80",
+   "tag": "ANT +10.9%"
+  },
   {
    "t": 1798079820,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
    "url": "https://finnhub.io/api/news?id=1d9b6e6f5c66640a20ed4f5114fa67b87a3291e174d1a24cbe0ba048d02250f4",
    "tag": "NVDA +4.4%"
-  },
-  {
-   "t": 1798065121,
-   "source": "Yahoo",
-   "headline": "Why Anthropic Stock Surged Today",
-   "url": "https://finnhub.io/api/news?id=4d2d32b2b9ee85c401c05f4f598d26c61a9e70deec520716a96e1d658bbb0454",
-   "tag": "ANT +10.9%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47225.5,
-   "day": 0.33,
+   "price": 47236.56,
+   "day": 0.42,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 5.32,
+    "pct": 5.34,
     "since_listing": false
    },
    "1m": {
-    "pct": -20.96,
+    "pct": -20.94,
     "since_listing": false
    },
    "6m": {
-    "pct": -20.92,
+    "pct": -20.91,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.1,
+    "pct": -46.08,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.03,
+    "pct": -46.02,
     "since_listing": false
    }
   },
