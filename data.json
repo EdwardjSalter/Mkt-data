@@ -1,5 +1,5 @@
 {
- "updated": 1798118146,
+ "updated": 1798118392,
  "news": [
   {
    "t": 1798114280,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48650.19,
-   "day": 3.01,
+   "price": 48567.51,
+   "day": 2.91,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 8.5,
+    "pct": 8.31,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.57,
+    "pct": -18.71,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.54,
+    "pct": -18.68,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.47,
+    "pct": -44.57,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.41,
+    "pct": -44.5,
     "since_listing": false
    }
   },
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 333.68,
-   "day": 0.72,
+   "price": 333.19,
+   "day": 0.57,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -0.42,
+    "pct": -0.57,
     "since_listing": false
    },
    "1m": {
-    "pct": 0.2,
+    "pct": 0.05,
     "since_listing": false
    },
    "6m": {
-    "pct": -8.81,
+    "pct": -8.94,
     "since_listing": false
    },
    "1y": {
-    "pct": -19.33,
+    "pct": -19.45,
     "since_listing": false
    },
    "ytd": {
-    "pct": -15.8,
+    "pct": -15.93,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 154.89,
-   "day": 1.29,
+   "price": 155.11,
+   "day": 1.44,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 17.88,
+    "pct": 18.04,
     "since_listing": false
    },
    "1m": {
-    "pct": 76.73,
+    "pct": 76.99,
     "since_listing": false
    },
    "6m": {
-    "pct": 59.4,
+    "pct": 59.63,
     "since_listing": true
    },
    "1y": {
-    "pct": 59.4,
+    "pct": 59.63,
     "since_listing": true
    },
    "ytd": {
-    "pct": 59.4,
+    "pct": 59.63,
     "since_listing": true
    }
   },
@@ -656,16 +656,16 @@
    1798118205
   ],
   "ANT": [
-   154.89,
-   1798117676
+   155.11,
+   1798118446
   ],
   "QQQ": [
    679.42,
    1798118154
   ],
   "GLD": [
-   333.68,
-   1798117690
+   333.19,
+   1798118443
   ],
   "SPY": [
    736.5,
@@ -674,8 +674,8 @@
  },
  "ws": {
   "symbols": [
-   "NVDA",
-   "QQQ"
+   "ANT",
+   "GLD"
   ],
   "error": null
  },
