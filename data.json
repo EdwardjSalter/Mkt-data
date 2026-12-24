@@ -1,6 +1,13 @@
 {
- "updated": 1798092824,
+ "updated": 1798093010,
  "news": [
+  {
+   "t": 1798085673,
+   "source": "Yahoo",
+   "headline": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 \u2014 Gene Munster Sees Revenue Growth Beating 75%",
+   "url": "https://finnhub.io/api/news?id=eb58bb7914e8ea9b79231b59956bbb8387acf03d8af71e8f4e9885f0bcb23788",
+   "tag": "NVDA +4.4%"
+  },
   {
    "t": 1798085020,
    "source": "Reuters",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
    "url": "https://finnhub.io/api/news?id=80a39fe61c236bcbb6e7f8c6a177464f44590991c9dc64f1dd20f95a837f0caf",
-   "tag": "NVDA +4.4%"
-  },
-  {
-   "t": 1798067432,
-   "source": "Yahoo",
-   "headline": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
-   "url": "https://finnhub.io/api/news?id=1d9b6e6f5c66640a20ed4f5114fa67b87a3291e174d1a24cbe0ba048d02250f4",
    "tag": "NVDA +4.4%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47818.61,
-   "day": 1.42,
+   "price": 47877.39,
+   "day": 1.53,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 6.64,
+    "pct": 6.77,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.97,
+    "pct": -19.87,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.93,
+    "pct": -19.83,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.42,
+    "pct": -45.35,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.36,
+    "pct": -45.29,
     "since_listing": false
    }
   },
