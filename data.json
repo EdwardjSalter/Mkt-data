@@ -1,5 +1,5 @@
 {
- "updated": 1798103083,
+ "updated": 1798103330,
  "news": [
   {
    "t": 1798097855,
@@ -20,7 +20,7 @@
    "source": "Yahoo",
    "headline": "IBM, PANW And Anthropic\u2019s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching",
    "url": "https://finnhub.io/api/news?id=8af03b0e3992272579e83e794fbe6082a8bc66f1f9be291d532488eaca79abcd",
-   "tag": "ANT +10.9%"
+   "tag": "ANT +2.6%"
   },
   {
    "t": 1798094564,
@@ -41,7 +41,7 @@
    "source": "Yahoo",
    "headline": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
    "url": "https://finnhub.io/api/news?id=c0f9cca4d437855e7483b47df267e4a16a6dd97fac4222031e27b250b0ab5d80",
-   "tag": "ANT +10.9%"
+   "tag": "ANT +2.6%"
   },
   {
    "t": 1798079820,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48085.87,
-   "day": 1.59,
+   "price": 48100.62,
+   "day": 1.49,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.24,
+    "pct": 7.27,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.52,
+    "pct": -19.49,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.48,
+    "pct": -19.46,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.11,
+    "pct": -45.1,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.05,
+    "pct": -45.03,
     "since_listing": false
    }
   },
@@ -562,41 +562,41 @@
   {
    "name": "ANT",
    "note": "Anthropic",
-   "state": "closed",
-   "price": 152.91,
-   "day": null,
+   "state": "pre",
+   "price": 156.95,
+   "day": 2.64,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 17,
+     "days": 18,
      "more": true
     },
     "8_21": {
      "side": "above",
-     "days": 4,
+     "days": 5,
      "more": true
     },
     "20_50": null,
     "50_200": null
    },
    "1w": {
-    "pct": 16.37,
+    "pct": 19.44,
     "since_listing": false
    },
    "1m": {
-    "pct": 74.48,
+    "pct": 79.08,
     "since_listing": false
    },
    "6m": {
-    "pct": 57.36,
+    "pct": 61.52,
     "since_listing": true
    },
    "1y": {
-    "pct": 57.36,
+    "pct": 61.52,
     "since_listing": true
    },
    "ytd": {
-    "pct": 57.36,
+    "pct": 61.52,
     "since_listing": true
    }
   },
@@ -654,11 +654,15 @@
   "NVDA": [
    140.6,
    1798103113
+  ],
+  "ANT": [
+   156.95,
+   1798103382
   ]
  },
  "ws": {
   "symbols": [
-   "NVDA"
+   "ANT"
   ],
   "error": null
  },
