@@ -1,5 +1,5 @@
 {
- "updated": 1798072052,
+ "updated": 1798072238,
  "news": [
   {
    "t": 1798068901,
@@ -14,6 +14,20 @@
    "headline": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
    "url": "https://finnhub.io/api/news?id=1d9b6e6f5c66640a20ed4f5114fa67b87a3291e174d1a24cbe0ba048d02250f4",
    "tag": "NVDA +4.4%"
+  },
+  {
+   "t": 1798065121,
+   "source": "Yahoo",
+   "headline": "Why Anthropic Stock Surged Today",
+   "url": "https://finnhub.io/api/news?id=4d2d32b2b9ee85c401c05f4f598d26c61a9e70deec520716a96e1d658bbb0454",
+   "tag": "ANT +10.9%"
+  },
+  {
+   "t": 1798064800,
+   "source": "Yahoo",
+   "headline": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+   "url": "https://finnhub.io/api/news?id=677bda5a15b03d5cb0154ef71cba7b47d987be99e41b6d678654eb9344c13509",
+   "tag": "ANT +10.9%"
   },
   {
    "t": 1798062602,
@@ -42,20 +56,6 @@
    "headline": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798055402,
-   "source": "Yahoo",
-   "headline": "Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins.",
-   "url": "https://finnhub.io/api/news?id=c3ec8c10b95589d799f4c8f37073eda765b1546236139a3510415e7bd584d633",
-   "tag": "NVDA +4.4%"
-  },
-  {
-   "t": 1798055102,
-   "source": "Yahoo",
-   "headline": "Better AI Stock: Nvidia vs. Anthropic",
-   "url": "https://finnhub.io/api/news?id=60c0e7ad080e63cd622e6725754a05f36429b75a9b3b0afbfba8700ef4932999",
-   "tag": "ANT +10.9%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47157.81,
-   "day": -1.09,
+   "price": 47113.2,
+   "day": -1.06,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 5.17,
+    "pct": 5.07,
     "since_listing": false
    },
    "1m": {
-    "pct": -21.07,
+    "pct": -21.15,
     "since_listing": false
    },
    "6m": {
-    "pct": -21.04,
+    "pct": -21.11,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.17,
+    "pct": -46.23,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.11,
+    "pct": -46.16,
     "since_listing": false
    }
   },
