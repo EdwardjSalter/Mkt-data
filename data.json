@@ -1,6 +1,13 @@
 {
- "updated": 1798090177,
+ "updated": 1798090364,
  "news": [
+  {
+   "t": 1798085020,
+   "source": "Reuters",
+   "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798084138,
    "source": "Yahoo",
@@ -21,13 +28,6 @@
    "headline": "Here's Where Nvidia Will Be by 2030",
    "url": "https://finnhub.io/api/news?id=fc068309971838154b1961a6c51b9af003c6ab1f28d7850403668541194ff6ee",
    "tag": "NVDA +4.4%"
-  },
-  {
-   "t": 1798077167,
-   "source": "Reuters",
-   "headline": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1798072293,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47460.82,
-   "day": 0.93,
+   "price": 47556.18,
+   "day": 1.12,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 5.84,
+    "pct": 6.06,
     "since_listing": false
    },
    "1m": {
-    "pct": -20.57,
+    "pct": -20.41,
     "since_listing": false
    },
    "6m": {
-    "pct": -20.53,
+    "pct": -20.37,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.83,
+    "pct": -45.72,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.76,
+    "pct": -45.66,
     "since_listing": false
    }
   },
