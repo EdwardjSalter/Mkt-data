@@ -1,6 +1,20 @@
 {
- "updated": 1798136948,
+ "updated": 1798137134,
  "news": [
+  {
+   "t": 1798134962,
+   "source": "Yahoo",
+   "headline": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+   "url": "https://finnhub.io/api/news?id=74cc863ce8fd5f5085cbe6f01c7129cdcbee9b9aab987b27b38cac3f27d72112",
+   "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798134414,
+   "source": "Yahoo",
+   "headline": "Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop \u2014 Scale In Above $140, Trim Near $185",
+   "url": "https://finnhub.io/api/news?id=aab8827422281879c6222977dfb2da71dc11cf80f249a094684d690d62ae57d0",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798130265,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
    "url": "https://finnhub.io/api/news?id=7503e08eea6c549440123fc7acfe770ba59fc45814c87122e80e1fe066991ee7",
    "tag": "NVDA +4.4%"
-  },
-  {
-   "t": 1798118086,
-   "source": "Yahoo",
-   "headline": "The Year Of The Biggest IPO Ever: How SpaceX, ANT And Others Look On Stocktwits",
-   "url": "https://finnhub.io/api/news?id=238ba80e73833990177b65e11d9c51ae92c8e3425a45daf9a459686250529a8a",
-   "tag": "ANT +4.5%"
-  },
-  {
-   "t": 1798118061,
-   "source": "Yahoo",
-   "headline": "Anthropic\u2019s Customer Spending Fell 20% Last Christmas: Can It Still Deliver a $22B Quarter?",
-   "url": "https://finnhub.io/api/news?id=33845e3bbb88bc330744b0fa430a87b6d379a9b381ff35dcb1be76e32b38b02a",
-   "tag": "ANT +4.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48869.8,
-   "day": 4.1,
+   "price": 48843.71,
+   "day": 3.92,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 8.99,
+    "pct": 8.93,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.21,
+    "pct": -18.25,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.17,
+    "pct": -18.21,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.22,
+    "pct": -44.25,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.15,
+    "pct": -44.18,
     "since_listing": false
    }
   },
