@@ -1,19 +1,19 @@
 {
- "updated": 1798099225,
+ "updated": 1798099411,
  "news": [
+  {
+   "t": 1798097855,
+   "source": "Reuters",
+   "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798085673,
    "source": "Yahoo",
    "headline": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 \u2014 Gene Munster Sees Revenue Growth Beating 75%",
    "url": "https://finnhub.io/api/news?id=eb58bb7914e8ea9b79231b59956bbb8387acf03d8af71e8f4e9885f0bcb23788",
    "tag": "NVDA +4.4%"
-  },
-  {
-   "t": 1798085020,
-   "source": "Reuters",
-   "headline": "Oil falls on Trump comments ruling out immediate Iran action - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1798084138,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47823.96,
-   "day": 0.76,
+   "price": 47914.89,
+   "day": 0.95,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 6.65,
+    "pct": 6.86,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.96,
+    "pct": -19.81,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.92,
+    "pct": -19.77,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.41,
+    "pct": -45.31,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.35,
+    "pct": -45.25,
     "since_listing": false
    }
   },
