@@ -1,6 +1,20 @@
 {
- "updated": 1798071494,
+ "updated": 1798071680,
  "news": [
+  {
+   "t": 1798068901,
+   "source": "Yahoo",
+   "headline": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+   "url": "https://finnhub.io/api/news?id=80a39fe61c236bcbb6e7f8c6a177464f44590991c9dc64f1dd20f95a837f0caf",
+   "tag": "NVDA +4.4%"
+  },
+  {
+   "t": 1798067432,
+   "source": "Yahoo",
+   "headline": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
+   "url": "https://finnhub.io/api/news?id=1d9b6e6f5c66640a20ed4f5114fa67b87a3291e174d1a24cbe0ba048d02250f4",
+   "tag": "NVDA +4.4%"
+  },
   {
    "t": 1798062602,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Better AI Stock: Nvidia vs. Anthropic",
    "url": "https://finnhub.io/api/news?id=60c0e7ad080e63cd622e6725754a05f36429b75a9b3b0afbfba8700ef4932999",
    "tag": "ANT +10.9%"
-  },
-  {
-   "t": 1798051990,
-   "source": "Yahoo",
-   "headline": "Cathie Wood\u2019s ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck\u2019s Matthew Sigel Ties It to a $5.2 Billion Data Center Lease",
-   "url": "https://finnhub.io/api/news?id=7fc6efaf4793e9981a3456c7a96feae67d6ff34c9594e5f3b4409ef9a480f19b",
-   "tag": "ANT +10.9%"
-  },
-  {
-   "t": 1798049790,
-   "source": "Reuters",
-   "headline": "Wall Street, dollar higher after US inflation report - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47029.34,
-   "day": -1.64,
+   "price": 47077.86,
+   "day": -1.42,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 4.88,
+    "pct": 4.99,
     "since_listing": false
    },
    "1m": {
-    "pct": -21.29,
+    "pct": -21.21,
     "since_listing": false
    },
    "6m": {
-    "pct": -21.25,
+    "pct": -21.17,
     "since_listing": false
    },
    "1y": {
-    "pct": -46.32,
+    "pct": -46.27,
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.26,
+    "pct": -46.2,
     "since_listing": false
    }
   },
