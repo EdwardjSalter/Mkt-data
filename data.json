@@ -1,5 +1,5 @@
 {
- "updated": 1798100364,
+ "updated": 1798100550,
  "news": [
   {
    "t": 1798097855,
@@ -14,6 +14,13 @@
    "headline": "Could Nvidia Stock Really Fall to $62 a Share?",
    "url": "https://finnhub.io/api/news?id=91fcfafb0230713efabcf923225ad5f5c48e453f8340768d1f0b66dd237a76db",
    "tag": "NVDA +4.4%"
+  },
+  {
+   "t": 1798095728,
+   "source": "Yahoo",
+   "headline": "IBM, PANW And Anthropic\u2019s Enterprise Rivals: The 2027 Tech Trades This Strategist Is Watching",
+   "url": "https://finnhub.io/api/news?id=8af03b0e3992272579e83e794fbe6082a8bc66f1f9be291d532488eaca79abcd",
+   "tag": "ANT +10.9%"
   },
   {
    "t": 1798094564,
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Here's Where Nvidia Will Be by 2030",
    "url": "https://finnhub.io/api/news?id=fc068309971838154b1961a6c51b9af003c6ab1f28d7850403668541194ff6ee",
-   "tag": "NVDA +4.4%"
-  },
-  {
-   "t": 1798072293,
-   "source": "Yahoo",
-   "headline": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
-   "url": "https://finnhub.io/api/news?id=598dfe29188a577d232f2995342719c005ac879bc101e5e76186422e685e58e9",
    "tag": "NVDA +4.4%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47979.25,
-   "day": 1.37,
+   "price": 48062.4,
+   "day": 1.74,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.0,
+    "pct": 7.19,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.7,
+    "pct": -19.56,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.66,
+    "pct": -19.52,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.24,
+    "pct": -45.14,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.17,
+    "pct": -45.08,
     "since_listing": false
    }
   },
