@@ -1,8 +1,8 @@
 {
- "updated": 1798117161,
+ "updated": 1798117407,
  "news": [
   {
-   "t": 1798110500,
+   "t": 1798114280,
    "source": "Reuters",
    "headline": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48528.03,
-   "day": 2.68,
+   "price": 48735.37,
+   "day": 3.06,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 8.22,
+    "pct": 8.69,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.78,
+    "pct": -18.43,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.74,
+    "pct": -18.4,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.61,
+    "pct": -44.37,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.55,
+    "pct": -44.31,
     "since_listing": false
    }
   },
@@ -673,10 +673,7 @@
   ]
  },
  "ws": {
-  "symbols": [
-   "NVDA",
-   "QQQ"
-  ],
+  "symbols": [],
   "error": null
  },
  "errors": []
