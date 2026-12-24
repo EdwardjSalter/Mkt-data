@@ -1,5 +1,5 @@
 {
- "updated": 1798102649,
+ "updated": 1798102836,
  "news": [
   {
    "t": 1798097855,
@@ -62,7 +62,7 @@
   "rate": 4.17,
   "date": "2026-12-22"
  },
- "session": "closed",
+ "session": "pre",
  "rows": [
   {
    "name": "Nasdaq 100",
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48111.94,
-   "day": 1.73,
+   "price": 48125.02,
+   "day": 1.78,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.3,
+    "pct": 7.33,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.48,
+    "pct": -19.45,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.44,
+    "pct": -19.42,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.09,
+    "pct": -45.07,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.02,
+    "pct": -45.01,
     "since_listing": false
    }
   },
@@ -603,54 +603,64 @@
   {
    "name": "NVDA",
    "note": "Nvidia",
-   "state": "closed",
-   "price": 140.81,
-   "day": null,
+   "state": "pre",
+   "price": 141,
+   "day": 0.13,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 4,
+     "days": 5,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 48,
+     "days": 49,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 37,
+     "days": 38,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 18,
+     "days": 19,
      "more": false
     }
    },
    "1w": {
-    "pct": 14.22,
+    "pct": 14.37,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.69,
+    "pct": -14.57,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.24,
+    "pct": -29.15,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.58,
+    "pct": -25.48,
     "since_listing": false
    },
    "ytd": {
-    "pct": -24.5,
+    "pct": -24.4,
     "since_listing": false
    }
   }
  ],
- "pre": {},
- "ws": null,
+ "pre": {
+  "NVDA": [
+   141,
+   1798102892
+  ]
+ },
+ "ws": {
+  "symbols": [
+   "NVDA"
+  ],
+  "error": null
+ },
  "errors": []
 }
