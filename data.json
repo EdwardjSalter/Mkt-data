@@ -1,6 +1,20 @@
 {
- "updated": 1798107486,
+ "updated": 1798107732,
  "news": [
+  {
+   "t": 1798104190,
+   "source": "Yahoo",
+   "headline": "US Chip Export Curbs, Anthropic\u2019s Nasdaq-100 Inclusion And OpenAI Agents Going Off-Script Kept Tech Investors Glued In Christmas Week",
+   "url": "https://finnhub.io/api/news?id=05a8d14e04f7e19a3336f326d821a794f3e718305c7b5abe1d2004dba80bb040",
+   "tag": "ANT +2.6%"
+  },
+  {
+   "t": 1798103460,
+   "source": "Yahoo",
+   "headline": "Anthropic\u2019s Claude Opus 5.6 Takes First Place on the DualEntry Accounting AI Benchmark, Overtaking Google\u2019s Gemini Models",
+   "url": "https://finnhub.io/api/news?id=338408b0afc0c732ea1f73a62d780b6a958a9a2357f45f5de54c3ae9da207d1b",
+   "tag": "ANT +2.6%"
+  },
   {
    "t": 1798103310,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
    "url": "https://finnhub.io/api/news?id=c0f9cca4d437855e7483b47df267e4a16a6dd97fac4222031e27b250b0ab5d80",
    "tag": "ANT +2.6%"
-  },
-  {
-   "t": 1798079820,
-   "source": "Yahoo",
-   "headline": "Nvidia stumbled in China; now Intel wants its spot",
-   "url": "https://finnhub.io/api/news?id=8e7fa11771ae95f17df53455f40032df036d2c4d18679e8c5bd6a978525ad5d0",
-   "tag": "NVDA +4.4%"
-  },
-  {
-   "t": 1798079701,
-   "source": "Yahoo",
-   "headline": "Here's Where Nvidia Will Be by 2030",
-   "url": "https://finnhub.io/api/news?id=fc068309971838154b1961a6c51b9af003c6ab1f28d7850403668541194ff6ee",
-   "tag": "NVDA +4.4%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48164.9,
-   "day": 1.81,
+   "price": 48253.47,
+   "day": 2.06,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.41,
+    "pct": 7.61,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.39,
+    "pct": -19.24,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.35,
+    "pct": -19.2,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.02,
+    "pct": -44.92,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.96,
+    "pct": -44.86,
     "since_listing": false
    }
   },
