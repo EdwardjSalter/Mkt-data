@@ -1,5 +1,5 @@
 {
- "updated": 1798135967,
+ "updated": 1798136201,
  "news": [
   {
    "t": 1798130265,
@@ -13,14 +13,14 @@
    "source": "Yahoo",
    "headline": "If You\u2019re a Life-Science Company Paying Anthropic, It\u2019s a \u201cRed Alert,\u201d per Gurley. Its Patent Filings Could Cost It Customers",
    "url": "https://finnhub.io/api/news?id=f57f5ab0ff93c76081259f4edd56c018074ee50678ec52ce534a8663224456eb",
-   "tag": "ANT +2.8%"
+   "tag": "ANT +2.7%"
   },
   {
    "t": 1798126680,
    "source": "Yahoo",
    "headline": "Anthropic's efficiency gains strengthen its competitive advantage, says Jefferies",
    "url": "https://finnhub.io/api/news?id=9d9aa2149dca1d91f375bb79311b7d9acb22295db8bda344ac7e7adad0ecedfb",
-   "tag": "ANT +2.8%"
+   "tag": "ANT +2.7%"
   },
   {
    "t": 1798126286,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49200.37,
-   "day": 4.98,
+   "price": 49171.43,
+   "day": 4.73,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 9.72,
+    "pct": 9.66,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.65,
+    "pct": -17.7,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.62,
+    "pct": -17.67,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.84,
+    "pct": -43.88,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.78,
+    "pct": -43.81,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "open",
-   "price": 157.11,
-   "day": 2.75,
+   "price": 157.08,
+   "day": 2.73,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 14.24,
+    "pct": 14.22,
     "since_listing": false
    },
    "1m": {
-    "pct": 91.81,
+    "pct": 91.77,
     "since_listing": false
    },
    "6m": {
-    "pct": 61.69,
+    "pct": 61.65,
     "since_listing": true
    },
    "1y": {
-    "pct": 61.69,
+    "pct": 61.65,
     "since_listing": true
    },
    "ytd": {
-    "pct": 61.69,
+    "pct": 61.65,
     "since_listing": true
    }
   },
