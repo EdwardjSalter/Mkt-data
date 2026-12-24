@@ -1,5 +1,5 @@
 {
- "updated": 1798072238,
+ "updated": 1798072424,
  "news": [
   {
    "t": 1798068901,
@@ -37,6 +37,13 @@
    "tag": "ANT +10.9%"
   },
   {
+   "t": 1798062218,
+   "source": "Reuters",
+   "headline": "Wall Street gains, oil dips after US inflation report - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+   "tag": "Macro"
+  },
+  {
    "t": 1798060735,
    "source": "Yahoo",
    "headline": "Elon Musk's Massive Chip Spending Puts Nvidia in a Bind",
@@ -49,13 +56,6 @@
    "headline": "Dan Ives Sees 45% Upside for Anthropic Stock in Bull Case",
    "url": "https://finnhub.io/api/news?id=e5a6371e4052167d6ebccc7ab79c907443d99a1fb4b1d6e75f1e2d9a4ad3812a",
    "tag": "ANT +10.9%"
-  },
-  {
-   "t": 1798057257,
-   "source": "Reuters",
-   "headline": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47113.2,
-   "day": -1.06,
+   "price": 47106.43,
+   "day": -0.94,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,15 +338,15 @@
     }
    },
    "1w": {
-    "pct": 5.07,
+    "pct": 5.05,
     "since_listing": false
    },
    "1m": {
-    "pct": -21.15,
+    "pct": -21.16,
     "since_listing": false
    },
    "6m": {
-    "pct": -21.11,
+    "pct": -21.12,
     "since_listing": false
    },
    "1y": {
@@ -354,7 +354,7 @@
     "since_listing": false
    },
    "ytd": {
-    "pct": -46.16,
+    "pct": -46.17,
     "since_listing": false
    }
   },
