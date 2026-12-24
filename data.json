@@ -1,5 +1,5 @@
 {
- "updated": 1798115174,
+ "updated": 1798115421,
  "news": [
   {
    "t": 1798110500,
@@ -116,49 +116,49 @@
   {
    "name": "S&P 500",
    "note": "SPY ETF",
-   "state": "closed",
-   "price": 734.44,
-   "day": null,
+   "state": "pre",
+   "price": 736.5,
+   "day": 0.28,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 3,
+     "days": 4,
      "more": false
     },
     "8_21": {
-     "side": "below",
-     "days": 43,
+     "side": "above",
+     "days": 0,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 33,
+     "days": 34,
      "more": false
     },
     "50_200": {
      "side": "above",
-     "days": 69,
+     "days": 70,
      "more": true
     }
    },
    "1w": {
-    "pct": 5.5,
+    "pct": 5.8,
     "since_listing": false
    },
    "1m": {
-    "pct": 1.68,
+    "pct": 1.97,
     "since_listing": false
    },
    "6m": {
-    "pct": 0.16,
+    "pct": 0.44,
     "since_listing": false
    },
    "1y": {
-    "pct": 6.76,
+    "pct": 7.06,
     "since_listing": false
    },
    "ytd": {
-    "pct": 7.7,
+    "pct": 8.0,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48376.67,
-   "day": 2.1,
+   "price": 48374.27,
+   "day": 2.08,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,11 +338,11 @@
     }
    },
    "1w": {
-    "pct": 7.89,
+    "pct": 7.88,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.03,
+    "pct": -19.04,
     "since_listing": false
    },
    "6m": {
@@ -350,7 +350,7 @@
     "since_listing": false
    },
    "1y": {
-    "pct": -44.78,
+    "pct": -44.79,
     "since_listing": false
    },
    "ytd": {
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 154.74,
-   "day": 1.2,
+   "price": 154.76,
+   "day": 1.21,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 17.76,
+    "pct": 17.78,
     "since_listing": false
    },
    "1m": {
-    "pct": 76.56,
+    "pct": 76.59,
     "since_listing": false
    },
    "6m": {
-    "pct": 59.25,
+    "pct": 59.27,
     "since_listing": true
    },
    "1y": {
-    "pct": 59.25,
+    "pct": 59.27,
     "since_listing": true
    },
    "ytd": {
-    "pct": 59.25,
+    "pct": 59.27,
     "since_listing": true
    }
   },
@@ -656,8 +656,8 @@
    1798114704
   ],
   "ANT": [
-   154.74,
-   1798114988
+   154.76,
+   1798115435
   ],
   "QQQ": [
    679.46,
@@ -666,10 +666,17 @@
   "GLD": [
    333.61,
    1798113687
+  ],
+  "SPY": [
+   736.5,
+   1798115438
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "ANT",
+   "SPY"
+  ],
   "error": null
  },
  "errors": []
