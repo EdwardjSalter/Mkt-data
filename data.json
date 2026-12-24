@@ -1,5 +1,5 @@
 {
- "updated": 1798119879,
+ "updated": 1798120126,
  "news": [
   {
    "t": 1798114280,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48693.94,
-   "day": 3.89,
+   "price": 48623.58,
+   "day": 3.73,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 8.59,
+    "pct": 8.44,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.5,
+    "pct": -18.62,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.47,
+    "pct": -18.58,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.42,
+    "pct": -44.5,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.36,
+    "pct": -44.44,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 154.95,
-   "day": 1.33,
+   "price": 155.2,
+   "day": 1.5,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 17.92,
+    "pct": 18.11,
     "since_listing": false
    },
    "1m": {
-    "pct": 76.8,
+    "pct": 77.09,
     "since_listing": false
    },
    "6m": {
-    "pct": 59.46,
+    "pct": 59.72,
     "since_listing": true
    },
    "1y": {
-    "pct": 59.46,
+    "pct": 59.72,
     "since_listing": true
    },
    "ytd": {
-    "pct": 59.46,
+    "pct": 59.72,
     "since_listing": true
    }
   },
@@ -604,7 +604,7 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 140.015,
+   "price": 140.02,
    "day": -0.56,
    "ma": {
     "3_8": {
@@ -629,7 +629,7 @@
     }
    },
    "1w": {
-    "pct": 13.57,
+    "pct": 13.58,
     "since_listing": false
    },
    "1m": {
@@ -652,12 +652,12 @@
  ],
  "pre": {
   "NVDA": [
-   140.015,
-   1798119927
+   140.02,
+   1798120136
   ],
   "ANT": [
-   154.95,
-   1798119665
+   155.2,
+   1798120173
   ],
   "QQQ": [
    679.59,
@@ -674,8 +674,8 @@
  },
  "ws": {
   "symbols": [
-   "NVDA",
-   "SPY"
+   "ANT",
+   "NVDA"
   ],
   "error": null
  },
