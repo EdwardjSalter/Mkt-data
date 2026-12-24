@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:48:40+00:00",
+ "updated": "2026-12-24T03:21:06+00:00",
  "groups": [
   {
    "title": "Headline inflation (CB target 2%)",
@@ -24,6 +24,7 @@
      "prev": 5.6,
      "period": "Nov 26",
      "flash": false,
+     "stale": true,
      "last": "2026-12-01",
      "next": "2027-01-06"
     },
