@@ -1,6 +1,13 @@
 {
- "updated": 1798198327,
+ "updated": 1798198575,
  "news": [
+  {
+   "t": 1798182727,
+   "source": "Reuters",
+   "headline": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798150206,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "If You\u2019re a Life-Science Company Paying Anthropic, It\u2019s a \u201cRed Alert,\u201d per Gurley. Its Patent Filings Could Cost It Customers",
    "url": "https://finnhub.io/api/news?id=f57f5ab0ff93c76081259f4edd56c018074ee50678ec52ce534a8663224456eb",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798126680,
-   "source": "Yahoo",
-   "headline": "Anthropic's efficiency gains strengthen its competitive advantage, says Jefferies",
-   "url": "https://finnhub.io/api/news?id=9d9aa2149dca1d91f375bb79311b7d9acb22295db8bda344ac7e7adad0ecedfb",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 50234.07,
-   "day": 4.07,
+   "price": 50250,
+   "day": 3.7,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 9.76,
+    "pct": 9.8,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.8,
+    "pct": -16.77,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.3,
+    "pct": -16.27,
     "since_listing": false
    },
    "1y": {
-    "pct": -42.42,
+    "pct": -42.4,
     "since_listing": false
    },
    "ytd": {
-    "pct": -42.6,
+    "pct": -42.58,
     "since_listing": false
    }
   },
