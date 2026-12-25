@@ -1,5 +1,5 @@
 {
- "updated": 1798162236,
+ "updated": 1798162422,
  "news": [
   {
    "t": 1798150206,
@@ -20,6 +20,13 @@
    "source": "Reuters",
    "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1798138585,
+   "source": "Reuters",
+   "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
    "tag": "Macro"
   },
   {
@@ -49,13 +56,6 @@
    "headline": "Anthropic's efficiency gains strengthen its competitive advantage, says Jefferies",
    "url": "https://finnhub.io/api/news?id=9d9aa2149dca1d91f375bb79311b7d9acb22295db8bda344ac7e7adad0ecedfb",
    "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798126286,
-   "source": "Reuters",
-   "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49325.8,
-   "day": 4.82,
+   "price": 49366.92,
+   "day": 4.75,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.78,
+    "pct": 7.87,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.31,
+    "pct": -18.24,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.81,
+    "pct": -17.74,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.46,
+    "pct": -43.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.63,
+    "pct": -43.59,
     "since_listing": false
    }
   },
