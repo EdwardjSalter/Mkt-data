@@ -1,6 +1,13 @@
 {
- "updated": 1798208329,
+ "updated": 1798208577,
  "news": [
+  {
+   "t": 1798207427,
+   "source": "Yahoo",
+   "headline": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+   "url": "https://finnhub.io/api/news?id=96a885973654642808bfcfd90b1239d62677d39cc55e6d1cc279383c482b4eaf",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798196581,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798134962,
-   "source": "Yahoo",
-   "headline": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
-   "url": "https://finnhub.io/api/news?id=74cc863ce8fd5f5085cbe6f01c7129cdcbee9b9aab987b27b38cac3f27d72112",
-   "tag": "ANT +2.7%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49824.11,
-   "day": 2.66,
+   "price": 49621.86,
+   "day": 2.36,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 8.87,
+    "pct": 8.43,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.48,
+    "pct": -17.81,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.98,
+    "pct": -17.32,
     "since_listing": false
    },
    "1y": {
-    "pct": -42.89,
+    "pct": -43.12,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.06,
+    "pct": -43.3,
     "since_listing": false
    }
   },
