@@ -1,6 +1,20 @@
 {
- "updated": 1798158490,
+ "updated": 1798158676,
  "news": [
+  {
+   "t": 1798150206,
+   "source": "Yahoo",
+   "headline": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
+   "url": "https://finnhub.io/api/news?id=2e531877814dc52f5f047640dc91c27c05a853eef80219f4f1104ec95a84d017",
+   "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798150122,
+   "source": "Yahoo",
+   "headline": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+   "url": "https://finnhub.io/api/news?id=2e8dbf2e7a51a77c5f1cebbb3ec3a669f4b019f1fd22c26b27d41a885677742e",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798142513,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798119703,
-   "source": "Yahoo",
-   "headline": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
-   "url": "https://finnhub.io/api/news?id=a20ce8302579f59354198873ff45edd7c6faf35bafdbdcd9e6200278d7ecee28",
-   "tag": "NVDA +4.4%"
-  },
-  {
-   "t": 1798119173,
-   "source": "Yahoo",
-   "headline": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
-   "url": "https://finnhub.io/api/news?id=7503e08eea6c549440123fc7acfe770ba59fc45814c87122e80e1fe066991ee7",
-   "tag": "NVDA +4.4%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49201.46,
-   "day": 4.34,
+   "price": 49174.69,
+   "day": 4.35,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.51,
+    "pct": 7.45,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.51,
+    "pct": -18.56,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.02,
+    "pct": -18.06,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.6,
+    "pct": -43.63,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.78,
+    "pct": -43.81,
     "since_listing": false
    }
   },
