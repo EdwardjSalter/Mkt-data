@@ -1,6 +1,20 @@
 {
- "updated": 1798215523,
+ "updated": 1798215710,
  "news": [
+  {
+   "t": 1798213321,
+   "source": "Yahoo",
+   "headline": "Anthropic\u2019s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
+   "url": "https://finnhub.io/api/news?id=0f1475829551ec6ba88f81994cadd1f98b4cbeb6c87c83e837597ddec877f42c",
+   "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798209439,
+   "source": "Yahoo",
+   "headline": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+   "url": "https://finnhub.io/api/news?id=96d25e8c8e1837791a1f86438e7d3bf7486826f051eeecad79d790c4050735ee",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798207427,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
    "url": "https://finnhub.io/api/news?id=2e8dbf2e7a51a77c5f1cebbb3ec3a669f4b019f1fd22c26b27d41a885677742e",
    "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798142513,
-   "source": "Reuters",
-   "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1798138585,
-   "source": "Reuters",
-   "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49450.51,
-   "day": -0.76,
+   "price": 49389.51,
+   "day": -0.72,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 8.05,
+    "pct": 7.92,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.1,
+    "pct": -18.2,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.6,
+    "pct": -17.71,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.31,
+    "pct": -43.38,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.49,
+    "pct": -43.56,
     "since_listing": false
    }
   },
