@@ -1,6 +1,13 @@
 {
- "updated": 1798222712,
+ "updated": 1798222898,
  "news": [
+  {
+   "t": 1798216585,
+   "source": "Yahoo",
+   "headline": "Investor: Sandisk Is Now His \u201cTop Pick and Largest Position\u201d After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
+   "url": "https://finnhub.io/api/news?id=19a5c145c7e81bef9e5904d64a1b18795c618cc7359123cdc7f50f5a0955f588",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798213321,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798150206,
-   "source": "Yahoo",
-   "headline": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
-   "url": "https://finnhub.io/api/news?id=2e531877814dc52f5f047640dc91c27c05a853eef80219f4f1104ec95a84d017",
-   "tag": "ANT +2.7%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49483.84,
-   "day": 0.98,
+   "price": 49477.19,
+   "day": 0.89,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,15 +338,15 @@
     }
    },
    "1w": {
-    "pct": 8.12,
+    "pct": 8.11,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.04,
+    "pct": -18.05,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.55,
+    "pct": -17.56,
     "since_listing": false
    },
    "1y": {
@@ -354,7 +354,7 @@
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.45,
+    "pct": -43.46,
     "since_listing": false
    }
   },
