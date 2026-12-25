@@ -1,6 +1,20 @@
 {
- "updated": 1798201065,
+ "updated": 1798201312,
  "news": [
+  {
+   "t": 1798196581,
+   "source": "Yahoo",
+   "headline": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+   "url": "https://finnhub.io/api/news?id=93b2425bd7e606feae62f60582cb171d379c2b1129cad56ff03b705bcd187a70",
+   "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798192245,
+   "source": "Yahoo",
+   "headline": "Warning for Anthropic at $2.1 Trillion: It\u2019s \u201cProducing Risk Faster Than We Can Assess It,\u201d per David Sacks",
+   "url": "https://finnhub.io/api/news?id=7df63d68adac082576e894b42aea672db3078d5f75228e7e6cb5f54ec10295a7",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798182727,
    "source": "Reuters",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
    "url": "https://finnhub.io/api/news?id=74cc863ce8fd5f5085cbe6f01c7129cdcbee9b9aab987b27b38cac3f27d72112",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798134414,
-   "source": "Yahoo",
-   "headline": "Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop \u2014 Scale In Above $140, Trim Near $185",
-   "url": "https://finnhub.io/api/news?id=aab8827422281879c6222977dfb2da71dc11cf80f249a094684d690d62ae57d0",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798127590,
-   "source": "Yahoo",
-   "headline": "If You\u2019re a Life-Science Company Paying Anthropic, It\u2019s a \u201cRed Alert,\u201d per Gurley. Its Patent Filings Could Cost It Customers",
-   "url": "https://finnhub.io/api/news?id=f57f5ab0ff93c76081259f4edd56c018074ee50678ec52ce534a8663224456eb",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 50200.01,
-   "day": 4.1,
+   "price": 50242.25,
+   "day": 3.91,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 9.69,
+    "pct": 9.78,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.86,
+    "pct": -16.79,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.36,
+    "pct": -16.29,
     "since_listing": false
    },
    "1y": {
-    "pct": -42.45,
+    "pct": -42.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": -42.63,
+    "pct": -42.59,
     "since_listing": false
    }
   },
