@@ -1,6 +1,20 @@
 {
- "updated": 1798294793,
+ "updated": 1798294980,
  "news": [
+  {
+   "t": 1798290547,
+   "source": "Yahoo",
+   "headline": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI?",
+   "url": "https://finnhub.io/api/news?id=c771e412bb3fcbdb1e2efa70efb1dd2e8c06c8b03f64b9c665a58671070f345e",
+   "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798289402,
+   "source": "Yahoo",
+   "headline": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy",
+   "url": "https://finnhub.io/api/news?id=b49fb35283c49d0cd41c7923ab6814af4163f6661465120a9a6cc1e6e3023506",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798284482,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock",
    "url": "https://finnhub.io/api/news?id=1dc55ee9cfa8a454de3dea1c402a52f943c9ef9de6fa601f657f90fca1da4577",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798216585,
-   "source": "Yahoo",
-   "headline": "Investor: Sandisk Is Now His \u201cTop Pick and Largest Position\u201d After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why",
-   "url": "https://finnhub.io/api/news?id=19a5c145c7e81bef9e5904d64a1b18795c618cc7359123cdc7f50f5a0955f588",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798213321,
-   "source": "Yahoo",
-   "headline": "Anthropic\u2019s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
-   "url": "https://finnhub.io/api/news?id=0f1475829551ec6ba88f81994cadd1f98b4cbeb6c87c83e837597ddec877f42c",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49404.03,
-   "day": -0.84,
+   "price": 49363.52,
+   "day": -0.52,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 4.92,
+    "pct": 4.83,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.33,
+    "pct": -18.4,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.58,
+    "pct": -17.65,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.41,
+    "pct": -43.46,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.54,
+    "pct": -43.59,
     "since_listing": false
    }
   },
