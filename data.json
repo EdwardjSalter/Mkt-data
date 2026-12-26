@@ -1,6 +1,20 @@
 {
- "updated": 1798287047,
+ "updated": 1798287234,
  "news": [
+  {
+   "t": 1798284482,
+   "source": "Yahoo",
+   "headline": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me",
+   "url": "https://finnhub.io/api/news?id=502859f4520f730e3ebfa1d24c9fc6df116ad3f899ceac1a4399a68aa8697408",
+   "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798282081,
+   "source": "Yahoo",
+   "headline": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
+   "url": "https://finnhub.io/api/news?id=03543297e24a50f79e7d402395700ca7d20e8501fa5d466bd8e2c31b39053f59",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798277941,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Anthropic\u2019s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
    "url": "https://finnhub.io/api/news?id=0f1475829551ec6ba88f81994cadd1f98b4cbeb6c87c83e837597ddec877f42c",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798209439,
-   "source": "Yahoo",
-   "headline": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
-   "url": "https://finnhub.io/api/news?id=96d25e8c8e1837791a1f86438e7d3bf7486826f051eeecad79d790c4050735ee",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798207427,
-   "source": "Yahoo",
-   "headline": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
-   "url": "https://finnhub.io/api/news?id=96a885973654642808bfcfd90b1239d62677d39cc55e6d1cc279383c482b4eaf",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,7 +313,7 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49300.65,
+   "price": 49276.66,
    "day": -2.11,
    "ma": {
     "3_8": {
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 4.7,
+    "pct": 4.65,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.5,
+    "pct": -18.54,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.75,
+    "pct": -17.79,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.53,
+    "pct": -43.56,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.66,
+    "pct": -43.69,
     "since_listing": false
    }
   },
