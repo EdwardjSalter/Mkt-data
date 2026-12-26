@@ -1,6 +1,13 @@
 {
- "updated": 1798279098,
+ "updated": 1798279285,
  "news": [
+  {
+   "t": 1798260364,
+   "source": "SeekingAlpha",
+   "headline": "Anthropic: Expensive Isn't Enough Without A Catalyst To Break It",
+   "url": "https://finnhub.io/api/news?id=e1c90fd589da97f890d2e6a05c20d05d07a7e2b8cc555d0489f07f3c7aca83d5",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798221604,
    "source": "Yahoo",
@@ -306,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48825.17,
-   "day": -3.3,
+   "price": 48859.24,
+   "day": -3.01,
    "ma": {
     "3_8": {
      "side": "above",
@@ -331,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.69,
+    "pct": 3.76,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.29,
+    "pct": -19.23,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.54,
+    "pct": -18.49,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.07,
+    "pct": -44.03,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.21,
+    "pct": -44.17,
     "since_listing": false
    }
   },
