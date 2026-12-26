@@ -1,6 +1,20 @@
 {
- "updated": 1798279660,
+ "updated": 1798279861,
  "news": [
+  {
+   "t": 1798277941,
+   "source": "Yahoo",
+   "headline": "Where Will Anthropic Stock Be in 5 Years?",
+   "url": "https://finnhub.io/api/news?id=1e2e5ab018a1b96b09b4bdaaef27bf74e7b6b28434950a0675e6ac0e09f54dfd",
+   "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798276610,
+   "source": "Yahoo",
+   "headline": "Anthropic \u201cHas Never Made a Profit (With Some Asterisks Around Q2)\u201d and Is Worth More Than Meta. Buy Meta?",
+   "url": "https://finnhub.io/api/news?id=6b78d742a65bc298d62c74611f0e032d870ca12a64363d421c61b204e0601fdc",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798260364,
    "source": "SeekingAlpha",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
    "url": "https://finnhub.io/api/news?id=96a885973654642808bfcfd90b1239d62677d39cc55e6d1cc279383c482b4eaf",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798202818,
-   "source": "Reuters",
-   "headline": "UAE markets subdued as US interest rate expectations weigh - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1798196581,
-   "source": "Yahoo",
-   "headline": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
-   "url": "https://finnhub.io/api/news?id=93b2425bd7e606feae62f60582cb171d379c2b1129cad56ff03b705bcd187a70",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,7 +313,7 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48772.69,
+   "price": 48790.98,
    "day": -3.02,
    "ma": {
     "3_8": {
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.58,
+    "pct": 3.62,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.38,
+    "pct": -19.35,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.63,
+    "pct": -18.6,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.13,
+    "pct": -44.11,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.27,
+    "pct": -44.24,
     "since_listing": false
    }
   },
