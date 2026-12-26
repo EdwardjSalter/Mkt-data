@@ -49,8 +49,9 @@ def fred(sid, how):
         d, v = obs[i]
         if how == "level":
             return v
-        if how == "diff":
-            return v - obs[i - 1][1]
+        if how == "diff":  # only against the month before (FRED skips months that were never published)
+            pd_, pv = obs[i - 1]
+            return v - pv if (d.year * 12 + d.month) - (pd_.year * 12 + pd_.month) == 1 else None
         base = by.get(d.replace(year=d.year - 1))
         return None if base is None else (v / base - 1) * 100
 
@@ -287,6 +288,7 @@ def main(path):
                     row.update(fn())
                 except Exception as e:
                     print(f"{name}: {e!r}")
+                    row["err"] = repr(e)[:200]
                     if name in FALLBACK:
                         row.update(fallback_rate(FALLBACK[name]))
                     elif name in old and old[name].get("value") is not None:
