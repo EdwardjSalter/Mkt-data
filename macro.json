@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:10:55+00:00",
+ "updated": "2026-12-26T02:43:03+00:00",
  "groups": [
   {
    "title": "Headline inflation (CB target 2%)",
@@ -178,6 +178,7 @@
      "kind": "rate",
      "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdzid",
      "value": 0.0,
+     "asof": "2026-12-10",
      "last": "2026-12-10",
      "next": "2027-03-18"
     },
