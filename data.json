@@ -1,6 +1,13 @@
 {
- "updated": 1798244370,
+ "updated": 1798244557,
  "news": [
+  {
+   "t": 1798221604,
+   "source": "Yahoo",
+   "headline": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock",
+   "url": "https://finnhub.io/api/news?id=1dc55ee9cfa8a454de3dea1c402a52f943c9ef9de6fa601f657f90fca1da4577",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798216585,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Reuters",
    "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkhheW93cDJ5MEZyRVA2TVRRRndNV2w0emd2UldJdTR2RnZCeXFvZjJ4NHFnMUYwNUd6aHRselhib2VNQjRvX1ZfRFRKeUdmR2w4T3NQZldWVFpjMGNMMUI2dDl6LUM4elRXQUJITy0xNFlNd2VuYW5VNVdiUXB4TUdSY3JCSXh0bnBBZ0NvTzVGeWFIWVFfcUtFeDNfM2hFNFV3bE41MFdkeGYtTDA5Zy1qbw?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1798182727,
-   "source": "Reuters",
-   "headline": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
    "tag": "Macro"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49818.17,
-   "day": 1.04,
+   "price": 49802.78,
+   "day": 1.15,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 5.8,
+    "pct": 5.77,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.65,
+    "pct": -17.67,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.89,
+    "pct": -16.91,
     "since_listing": false
    },
    "1y": {
-    "pct": -42.94,
+    "pct": -42.95,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.07,
+    "pct": -43.09,
     "since_listing": false
    }
   },
