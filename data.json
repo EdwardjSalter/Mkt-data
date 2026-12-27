@@ -1,6 +1,20 @@
 {
- "updated": 1798402792,
+ "updated": 1798402978,
  "news": [
+  {
+   "t": 1798401181,
+   "source": "Yahoo",
+   "headline": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
+   "url": "https://finnhub.io/api/news?id=87145897d52ec37f0f0aa6ed03e9327d9bc65235d2580bda1fd0087c4e5ef446",
+   "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798399622,
+   "source": "Yahoo",
+   "headline": "Is Anthropic Stock a Buy Before 2027?",
+   "url": "https://finnhub.io/api/news?id=9c42856e057391c453f51f36a61fe585928bf93878ab45e23accafa7b2032a03",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798390203,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Barclays Sees Anthropic\u2019s Growth Slowing. That\u2019s Bad News for Broadcom, Which Backstops Its Racks",
    "url": "https://finnhub.io/api/news?id=120bb0dbe6ceb0dfc6c6846727287587e9ed05f486ee63a1eb4dff4d753d148e",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798369924,
-   "source": "Yahoo",
-   "headline": "Barclays Sees Anthropic\u2019s Quarterly Growth Slowing to About 14%: \u201cWe See 4Q as the Trough.\u201d Time to Buy?",
-   "url": "https://finnhub.io/api/news?id=c43eea9b2aa26d25900143f28c4ae04b27c37948115cd06c2f94635a0d1fb973",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798369262,
-   "source": "Yahoo",
-   "headline": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
-   "url": "https://finnhub.io/api/news?id=02c34490b854323510529b350358170841d59d3a29eaaf989adea97ac6a8bc81",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 50144.29,
-   "day": 1.53,
+   "price": 50156.23,
+   "day": 1.56,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.98,
+    "pct": 8.0,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.24,
+    "pct": -16.22,
     "since_listing": false
    },
    "6m": {
-    "pct": -15.77,
+    "pct": -15.75,
     "since_listing": false
    },
    "1y": {
-    "pct": -42.89,
+    "pct": -42.88,
     "since_listing": false
    },
    "ytd": {
-    "pct": -42.7,
+    "pct": -42.68,
     "since_listing": false
    }
   },
