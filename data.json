@@ -1,6 +1,13 @@
 {
- "updated": 1798376297,
+ "updated": 1798376483,
  "news": [
+  {
+   "t": 1798369924,
+   "source": "Yahoo",
+   "headline": "Barclays Sees Anthropic\u2019s Quarterly Growth Slowing to About 14%: \u201cWe See 4Q as the Trough.\u201d Time to Buy?",
+   "url": "https://finnhub.io/api/news?id=c43eea9b2aa26d25900143f28c4ae04b27c37948115cd06c2f94635a0d1fb973",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798369262,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "19% of Anthropic\u2019s Float Is Sold Short, Six Times SpaceX\u2019s",
    "url": "https://finnhub.io/api/news?id=8e98f2a86620b0d3dcd3dab5c44f82fbdb9cd711046c68acbde7be031054c918",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798294946,
-   "source": "Yahoo",
-   "headline": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money",
-   "url": "https://finnhub.io/api/news?id=3c2890d546223d89ec531d5cfd5c3471523c1ad06713096c3de069244f56fd6c",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49807.01,
-   "day": 1.11,
+   "price": 49798.74,
+   "day": 1.04,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.25,
+    "pct": 7.23,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.8,
+    "pct": -16.82,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.34,
+    "pct": -16.35,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.27,
+    "pct": -43.28,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.08,
+    "pct": -43.09,
     "since_listing": false
    }
   },
