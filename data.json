@@ -1,6 +1,13 @@
 {
- "updated": 1798345147,
+ "updated": 1798345334,
  "news": [
+  {
+   "t": 1798338002,
+   "source": "Yahoo",
+   "headline": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027",
+   "url": "https://finnhub.io/api/news?id=033c541f72f2b20e632dab8162ddc5b9e0c37a709837949365661dafd10c45ef",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798332782,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy",
    "url": "https://finnhub.io/api/news?id=b49fb35283c49d0cd41c7923ab6814af4163f6661465120a9a6cc1e6e3023506",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798284482,
-   "source": "Yahoo",
-   "headline": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me",
-   "url": "https://finnhub.io/api/news?id=502859f4520f730e3ebfa1d24c9fc6df116ad3f899ceac1a4399a68aa8697408",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49332.76,
-   "day": 1.02,
+   "price": 49358.36,
+   "day": 1.12,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 6.23,
+    "pct": 6.29,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.59,
+    "pct": -17.55,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.13,
+    "pct": -17.09,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.81,
+    "pct": -43.78,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.63,
+    "pct": -43.6,
     "since_listing": false
    }
   },
