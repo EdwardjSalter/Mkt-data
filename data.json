@@ -1,6 +1,13 @@
 {
- "updated": 1798359528,
+ "updated": 1798359715,
  "news": [
+  {
+   "t": 1798353602,
+   "source": "Yahoo",
+   "headline": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027",
+   "url": "https://finnhub.io/api/news?id=c51d699197da2a54967b5f0cbe6743a5f2f4bfc1200e405811632c4dc14aea4f",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798338002,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI?",
    "url": "https://finnhub.io/api/news?id=c771e412bb3fcbdb1e2efa70efb1dd2e8c06c8b03f64b9c665a58671070f345e",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798289402,
-   "source": "Yahoo",
-   "headline": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy",
-   "url": "https://finnhub.io/api/news?id=b49fb35283c49d0cd41c7923ab6814af4163f6661465120a9a6cc1e6e3023506",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49633.98,
-   "day": 0.89,
+   "price": 49686.57,
+   "day": 1.04,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 6.88,
+    "pct": 6.99,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.09,
+    "pct": -17.0,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.63,
+    "pct": -16.54,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.47,
+    "pct": -43.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.28,
+    "pct": -43.22,
     "since_listing": false
    }
   },
