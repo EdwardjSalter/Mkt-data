@@ -1,6 +1,20 @@
 {
- "updated": 1798409942,
+ "updated": 1798410128,
  "news": [
+  {
+   "t": 1798403837,
+   "source": "Yahoo",
+   "headline": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
+   "url": "https://finnhub.io/api/news?id=1a8864003c0154188f098eb1b3871f148e5600454d3b7348ae1e5f701f668aa2",
+   "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798402839,
+   "source": "Yahoo",
+   "headline": "Anthropic\u2019s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a $9.1 Billion Problem",
+   "url": "https://finnhub.io/api/news?id=37645a48ea0f97eefc9b4e438191bd87c468a8227f49faca649274b652a68774",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798401181,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Anthropic Pays SpaceX Up to 3.6x Cloud Rates, per Citi. Can SpaceX Keep Selling Compute \u201cat a Premium\u201d?",
    "url": "https://finnhub.io/api/news?id=6e88c893eae10b9159babc9831e5a8928189e05729800a073463f8acc53b3ed0",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798379980,
-   "source": "Yahoo",
-   "headline": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns",
-   "url": "https://finnhub.io/api/news?id=e987656e07034e8b85261e0646855ad10c4356ffc9469ac8de2e66caf47d3dff",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798374019,
-   "source": "Yahoo",
-   "headline": "Barclays Sees Anthropic\u2019s Growth Slowing. That\u2019s Bad News for Broadcom, Which Backstops Its Racks",
-   "url": "https://finnhub.io/api/news?id=120bb0dbe6ceb0dfc6c6846727287587e9ed05f486ee63a1eb4dff4d753d148e",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49906.41,
-   "day": 1.3,
+   "price": 49882.36,
+   "day": 1.37,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.47,
+    "pct": 7.41,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.64,
+    "pct": -16.68,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.17,
+    "pct": -16.21,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.16,
+    "pct": -43.19,
     "since_listing": false
    },
    "ytd": {
-    "pct": -42.97,
+    "pct": -43.0,
     "since_listing": false
    }
   },
