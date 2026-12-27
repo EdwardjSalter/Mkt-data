@@ -1,6 +1,13 @@
 {
- "updated": 1798373843,
+ "updated": 1798374029,
  "news": [
+  {
+   "t": 1798369262,
+   "source": "Yahoo",
+   "headline": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
+   "url": "https://finnhub.io/api/news?id=02c34490b854323510529b350358170841d59d3a29eaaf989adea97ac6a8bc81",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798353602,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money",
    "url": "https://finnhub.io/api/news?id=3c2890d546223d89ec531d5cfd5c3471523c1ad06713096c3de069244f56fd6c",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798290547,
-   "source": "Yahoo",
-   "headline": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI?",
-   "url": "https://finnhub.io/api/news?id=c771e412bb3fcbdb1e2efa70efb1dd2e8c06c8b03f64b9c665a58671070f345e",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49902.39,
-   "day": 1.31,
+   "price": 49867.36,
+   "day": 1.26,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.46,
+    "pct": 7.38,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.64,
+    "pct": -16.7,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.18,
+    "pct": -16.23,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.16,
+    "pct": -43.2,
     "since_listing": false
    },
    "ytd": {
-    "pct": -42.97,
+    "pct": -43.01,
     "since_listing": false
    }
   },
