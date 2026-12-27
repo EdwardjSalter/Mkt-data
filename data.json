@@ -1,6 +1,13 @@
 {
- "updated": 1798337393,
+ "updated": 1798337600,
  "news": [
+  {
+   "t": 1798332782,
+   "source": "Yahoo",
+   "headline": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.",
+   "url": "https://finnhub.io/api/news?id=3a0560b9de6b468b8c065990b51abb46d9931cc0900a4659303717e4b8b7868c",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798304788,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
    "url": "https://finnhub.io/api/news?id=03543297e24a50f79e7d402395700ca7d20e8501fa5d466bd8e2c31b39053f59",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798277941,
-   "source": "Yahoo",
-   "headline": "Where Will Anthropic Stock Be in 5 Years?",
-   "url": "https://finnhub.io/api/news?id=1e2e5ab018a1b96b09b4bdaaef27bf74e7b6b28434950a0675e6ac0e09f54dfd",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49272.04,
-   "day": -1.44,
+   "price": 49197.27,
+   "day": -1.53,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 6.1,
+    "pct": 5.94,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.7,
+    "pct": -17.82,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.23,
+    "pct": -17.36,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.88,
+    "pct": -43.97,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.69,
+    "pct": -43.78,
     "since_listing": false
    }
   },
