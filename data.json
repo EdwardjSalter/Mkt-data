@@ -1,6 +1,20 @@
 {
- "updated": 1798381159,
+ "updated": 1798381346,
  "news": [
+  {
+   "t": 1798379980,
+   "source": "Yahoo",
+   "headline": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns",
+   "url": "https://finnhub.io/api/news?id=e987656e07034e8b85261e0646855ad10c4356ffc9469ac8de2e66caf47d3dff",
+   "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798374019,
+   "source": "Yahoo",
+   "headline": "Barclays Sees Anthropic\u2019s Growth Slowing. That\u2019s Bad News for Broadcom, Which Backstops Its Racks",
+   "url": "https://finnhub.io/api/news?id=120bb0dbe6ceb0dfc6c6846727287587e9ed05f486ee63a1eb4dff4d753d148e",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798369924,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Chilean court orders extension of shutdown at Anglo American's copper mine - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798304788,
-   "source": "Yahoo",
-   "headline": "Musk: Grok 4.8 Gets the 1.8T Looped Model That \u201cFar Outperformed\u201d the 1.7T. Anthropic Faces It Sooner Than Planned",
-   "url": "https://finnhub.io/api/news?id=c084b5dba4af1b0cd0895dadb9d0417816c02029d0c0c00a55fcd020db47de6c",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798298611,
-   "source": "Yahoo",
-   "headline": "19% of Anthropic\u2019s Float Is Sold Short, Six Times SpaceX\u2019s",
-   "url": "https://finnhub.io/api/news?id=8e98f2a86620b0d3dcd3dab5c44f82fbdb9cd711046c68acbde7be031054c918",
-   "tag": "ANT +2.7%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49735.97,
-   "day": 0.68,
+   "price": 49774.11,
+   "day": 0.79,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.1,
+    "pct": 7.18,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.92,
+    "pct": -16.86,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.46,
+    "pct": -16.39,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.35,
+    "pct": -43.31,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.16,
+    "pct": -43.12,
     "since_listing": false
    }
   },
