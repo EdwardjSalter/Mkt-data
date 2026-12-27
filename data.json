@@ -1,5 +1,5 @@
 {
- "updated": 1798344198,
+ "updated": 1798344385,
  "news": [
   {
    "t": 1798332782,
@@ -7,6 +7,13 @@
    "headline": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.",
    "url": "https://finnhub.io/api/news?id=3a0560b9de6b468b8c065990b51abb46d9931cc0900a4659303717e4b8b7868c",
    "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798331977,
+   "source": "Reuters",
+   "headline": "Chilean court orders extension of shutdown at Anglo American's copper mine - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
+   "tag": "Macro"
   },
   {
    "t": 1798304788,
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me",
    "url": "https://finnhub.io/api/news?id=502859f4520f730e3ebfa1d24c9fc6df116ad3f899ceac1a4399a68aa8697408",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798282081,
-   "source": "Yahoo",
-   "headline": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.",
-   "url": "https://finnhub.io/api/news?id=03543297e24a50f79e7d402395700ca7d20e8501fa5d466bd8e2c31b39053f59",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49351.06,
-   "day": 0.69,
+   "price": 49412.52,
+   "day": 0.94,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 6.27,
+    "pct": 6.4,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.56,
+    "pct": -17.46,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.1,
+    "pct": -17.0,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.79,
+    "pct": -43.72,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.6,
+    "pct": -43.53,
     "since_listing": false
    }
   },
