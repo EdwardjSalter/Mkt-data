@@ -1,6 +1,13 @@
 {
- "updated": 1798457403,
+ "updated": 1798457649,
  "news": [
+  {
+   "t": 1798456864,
+   "source": "Reuters",
+   "headline": "Oil futures stabilise after spike from US strike on Cuba - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798451822,
    "source": "Yahoo",
@@ -28,13 +35,6 @@
    "headline": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
    "url": "https://finnhub.io/api/news?id=d29ef3ed486934fea9abb14ef155793ba01db31bc543d721fbbb4fe64b4f0fe1",
    "tag": "NVDA -2.6%"
-  },
-  {
-   "t": 1798424640,
-   "source": "Reuters",
-   "headline": "Oil falls as US push for direct talks with Iran reduces Middle East tensions - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1798417216,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48359.08,
-   "day": -2.84,
+   "price": 48355.06,
+   "day": -2.83,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,11 +338,11 @@
     }
    },
    "1w": {
-    "pct": 7.35,
+    "pct": 7.34,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.48,
+    "pct": -18.49,
     "since_listing": false
    },
    "6m": {
@@ -350,7 +350,7 @@
     "since_listing": false
    },
    "1y": {
-    "pct": -44.94,
+    "pct": -44.95,
     "since_listing": false
    },
    "ytd": {
