@@ -1,12 +1,26 @@
 {
- "updated": 1798448268,
+ "updated": 1798448454,
  "news": [
+  {
+   "t": 1798445502,
+   "source": "Yahoo",
+   "headline": "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018Rough\u2019 Patch In Q1 2027 Before The Rebound",
+   "url": "https://finnhub.io/api/news?id=ecc0f1edb556d5197e631e532a1e704ffbfa181ace6a0f7ab17412a2238f0865",
+   "tag": "NVDA -2.7%"
+  },
   {
    "t": 1798441520,
    "source": "Yahoo",
    "headline": "Three New AI Models Were Reportedly Released Every Day In Q4 \u2014 But Anthropic, OpenAI, Google And xAI Weren\u2019t The Biggest Developers",
    "url": "https://finnhub.io/api/news?id=456bfd3125a3f6178ce7fc1c40c1b6ae9c4f27e060301cb8d97043bf72f98e71",
    "tag": "ANT +2.7%"
+  },
+  {
+   "t": 1798434636,
+   "source": "Yahoo",
+   "headline": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+   "url": "https://finnhub.io/api/news?id=d29ef3ed486934fea9abb14ef155793ba01db31bc543d721fbbb4fe64b4f0fe1",
+   "tag": "NVDA -2.7%"
   },
   {
    "t": 1798424640,
@@ -42,27 +56,13 @@
    "headline": "Anthropic\u2019s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a $9.1 Billion Problem",
    "url": "https://finnhub.io/api/news?id=37645a48ea0f97eefc9b4e438191bd87c468a8227f49faca649274b652a68774",
    "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798401181,
-   "source": "Yahoo",
-   "headline": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
-   "url": "https://finnhub.io/api/news?id=87145897d52ec37f0f0aa6ed03e9327d9bc65235d2580bda1fd0087c4e5ef446",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798399622,
-   "source": "Yahoo",
-   "headline": "Is Anthropic Stock a Buy Before 2027?",
-   "url": "https://finnhub.io/api/news?id=9c42856e057391c453f51f36a61fe585928bf93878ab45e23accafa7b2032a03",
-   "tag": "ANT +2.7%"
   }
  ],
  "sofr": {
   "rate": 4.19,
   "date": "2026-12-23"
  },
- "session": "closed",
+ "session": "pre",
  "rows": [
   {
    "name": "Nasdaq 100",
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48211.77,
-   "day": -3.23,
+   "price": 48251.14,
+   "day": -3.06,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.02,
+    "pct": 7.11,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.73,
+    "pct": -18.66,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.83,
+    "pct": -19.77,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.11,
+    "pct": -45.07,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.91,
+    "pct": -44.86,
     "since_listing": false
    }
   },
@@ -603,54 +603,64 @@
   {
    "name": "NVDA",
    "note": "Nvidia",
-   "state": "closed",
-   "price": 141.83,
-   "day": null,
+   "state": "pre",
+   "price": 138.05,
+   "day": -2.67,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 5,
+     "days": 6,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 49,
+     "days": 50,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 38,
+     "days": 39,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 19,
+     "days": 20,
      "more": false
     }
    },
    "1w": {
-    "pct": 2.92,
+    "pct": 0.18,
     "since_listing": false
    },
    "1m": {
-    "pct": -8.72,
+    "pct": -11.15,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.54,
+    "pct": -29.47,
     "since_listing": false
    },
    "1y": {
-    "pct": -24.8,
+    "pct": -26.81,
     "since_listing": false
    },
    "ytd": {
-    "pct": -23.95,
+    "pct": -25.98,
     "since_listing": false
    }
   }
  ],
- "pre": {},
- "ws": null,
+ "pre": {
+  "NVDA": [
+   138.05,
+   1798448496
+  ]
+ },
+ "ws": {
+  "symbols": [
+   "NVDA"
+  ],
+  "error": null
+ },
  "errors": []
 }
