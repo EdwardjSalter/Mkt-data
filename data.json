@@ -1,6 +1,20 @@
 {
- "updated": 1798467570,
+ "updated": 1798467834,
  "news": [
+  {
+   "t": 1798463921,
+   "source": "Yahoo",
+   "headline": "Michael Burry Sees Broadcom Winning From a Weaker Nvidia",
+   "url": "https://finnhub.io/api/news?id=76eedb908b98238eb33851699918f2adb32f55d7d9b63325dadf9e391349f07e",
+   "tag": "NVDA -2.0%"
+  },
+  {
+   "t": 1798463740,
+   "source": "Yahoo",
+   "headline": "Jensen Huang Is Back, BofA Slashed 36%, and I\u2019m Still Buying Nvidia",
+   "url": "https://finnhub.io/api/news?id=57c192fe3625a0dc0089d74ef6257732856bf6cb127528b54c67f69d7f574e89",
+   "tag": "NVDA -2.0%"
+  },
   {
    "t": 1798462841,
    "source": "CNBC",
@@ -42,20 +56,6 @@
    "headline": "Anthropic Is \u201cthe Riskiest Superintelligence Company,\u201d per David Sacks. That\u2019s a Problem for Its Valuation",
    "url": "https://finnhub.io/api/news?id=429a0c227f612ae902501cd1aceed9a84319a15200d60325ae4868932f4af0de",
    "tag": "ANT -2.2%"
-  },
-  {
-   "t": 1798445502,
-   "source": "Yahoo",
-   "headline": "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018Rough\u2019 Patch In Q1 2027 Before The Rebound",
-   "url": "https://finnhub.io/api/news?id=ecc0f1edb556d5197e631e532a1e704ffbfa181ace6a0f7ab17412a2238f0865",
-   "tag": "NVDA -2.6%"
-  },
-  {
-   "t": 1798441520,
-   "source": "Yahoo",
-   "headline": "Three New AI Models Were Reportedly Released Every Day In Q4 \u2014 But Anthropic, OpenAI, Google And xAI Weren\u2019t The Biggest Developers",
-   "url": "https://finnhub.io/api/news?id=456bfd3125a3f6178ce7fc1c40c1b6ae9c4f27e060301cb8d97043bf72f98e71",
-   "tag": "ANT -2.3%"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 676.5,
-   "day": -0.64,
+   "price": 675.99,
+   "day": -0.71,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 1.36,
+    "pct": 1.28,
     "since_listing": false
    },
    "1m": {
-    "pct": 6.02,
+    "pct": 5.94,
     "since_listing": false
    },
    "6m": {
-    "pct": -5.57,
+    "pct": -5.64,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.43,
+    "pct": 8.34,
     "since_listing": false
    },
    "ytd": {
-    "pct": 10.12,
+    "pct": 10.04,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48487.95,
-   "day": -2.57,
+   "price": 48432.64,
+   "day": -2.62,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.63,
+    "pct": 7.51,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.26,
+    "pct": -18.35,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.37,
+    "pct": -19.46,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.8,
+    "pct": -44.86,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.59,
+    "pct": -44.65,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 157.05,
-   "day": 0.0,
+   "price": 156.74,
+   "day": -0.2,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 14.19,
+    "pct": 13.97,
     "since_listing": false
    },
    "1m": {
-    "pct": 91.73,
+    "pct": 91.36,
     "since_listing": false
    },
    "6m": {
-    "pct": 61.62,
+    "pct": 61.3,
     "since_listing": true
    },
    "1y": {
-    "pct": 61.62,
+    "pct": 61.3,
     "since_listing": true
    },
    "ytd": {
-    "pct": 61.62,
+    "pct": 61.3,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 139.08,
-   "day": -1.94,
+   "price": 138.97,
+   "day": -2.02,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,39 +629,39 @@
     }
    },
    "1w": {
-    "pct": 0.93,
+    "pct": 0.85,
     "since_listing": false
    },
    "1m": {
-    "pct": -10.49,
+    "pct": -10.56,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.95,
+    "pct": -29.0,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.26,
+    "pct": -26.32,
     "since_listing": false
    },
    "ytd": {
-    "pct": -25.43,
+    "pct": -25.49,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   139.08,
-   1798467622
+   138.97,
+   1798467872
   ],
   "ANT": [
-   157.05,
-   1798467574
+   156.74,
+   1798467884
   ],
   "QQQ": [
-   676.5,
-   1798467084
+   675.99,
+   1798467885
   ],
   "SMH": [
    439.36,
@@ -675,7 +675,8 @@
  "ws": {
   "symbols": [
    "ANT",
-   "NVDA"
+   "NVDA",
+   "QQQ"
   ],
   "error": null
  },
