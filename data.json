@@ -1,5 +1,5 @@
 {
- "updated": 1798460123,
+ "updated": 1798460389,
  "news": [
   {
    "t": 1798456864,
@@ -7,6 +7,13 @@
    "headline": "Oil futures stabilise after spike from US strike on Cuba - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
    "tag": "Macro"
+  },
+  {
+   "t": 1798456819,
+   "source": "Yahoo",
+   "headline": "AI Is \u201cCheaper to Catch Up and More Expensive to Stay Ahead,\u201d per SemiAnalysis. That\u2019s Anthropic\u2019s Problem",
+   "url": "https://finnhub.io/api/news?id=549474adb8d628c42b0662c1e76a499ec477818d0f5f97a79663975c66ba5ddb",
+   "tag": "ANT -2.3%"
   },
   {
    "t": 1798456769,
@@ -49,13 +56,6 @@
    "headline": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
    "url": "https://finnhub.io/api/news?id=d29ef3ed486934fea9abb14ef155793ba01db31bc543d721fbbb4fe64b4f0fe1",
    "tag": "NVDA -2.6%"
-  },
-  {
-   "t": 1798417216,
-   "source": "Yahoo",
-   "headline": "Five Weeks After Its IPO, Anthropic Still Has No Investment-Grade Credit Rating. That\u2019s a Problem as AI Debt Markets Cool",
-   "url": "https://finnhub.io/api/news?id=3ab6f9ac68e961e908efd4749c01485439aa04bd07b670b3affe0c71bf0a43a9",
-   "tag": "ANT -2.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48177.26,
-   "day": -3.46,
+   "price": 48160.95,
+   "day": -3.42,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 6.94,
+    "pct": 6.91,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.79,
+    "pct": -18.81,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.89,
+    "pct": -19.92,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.15,
+    "pct": -45.17,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.95,
+    "pct": -44.96,
     "since_listing": false
    }
   },
@@ -661,10 +661,7 @@
   ]
  },
  "ws": {
-  "symbols": [
-   "ANT",
-   "NVDA"
-  ],
+  "symbols": [],
   "error": null
  },
  "errors": []
