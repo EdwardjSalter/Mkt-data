@@ -1,5 +1,5 @@
 {
- "updated": 1798461868,
+ "updated": 1798462114,
  "news": [
   {
    "t": 1798456864,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "US Strike On Cuba Weighs On Stocks \u2014 NVDA, SMCI, MSFT, SKHY In Focus",
    "url": "https://finnhub.io/api/news?id=9d5158d3ded022264d4d14c7a73108adcd26b9039872ae18384385409da99b7f",
-   "tag": "NVDA -2.6%"
+   "tag": "NVDA -2.5%"
   },
   {
    "t": 1798453996,
    "source": "Yahoo",
    "headline": "Trump Lets the Chip Bill Pass, Warns China Will \u201cGreatly Accelerate Their Chipmaking.\u201d Nvidia\u2019s China Sales Aren\u2019t Coming Back",
    "url": "https://finnhub.io/api/news?id=548bb4b5bda7747187063b108c1b2191d7bcc67126ff5712bd8509ef56e822df",
-   "tag": "NVDA -2.6%"
+   "tag": "NVDA -2.5%"
   },
   {
    "t": 1798451822,
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 673.18,
-   "day": -1.13,
+   "price": 673.55,
+   "day": -1.07,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": 0.86,
+    "pct": 0.92,
     "since_listing": false
    },
    "1m": {
-    "pct": 5.5,
+    "pct": 5.56,
     "since_listing": false
    },
    "6m": {
-    "pct": -6.03,
+    "pct": -5.98,
     "since_listing": false
    },
    "1y": {
-    "pct": 7.89,
+    "pct": 7.95,
     "since_listing": false
    },
    "ytd": {
-    "pct": 9.58,
+    "pct": 9.64,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48339.01,
-   "day": -3.0,
+   "price": 48299.9,
+   "day": -3.08,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.3,
+    "pct": 7.22,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.51,
+    "pct": -18.58,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.62,
+    "pct": -19.68,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.97,
+    "pct": -45.01,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.76,
+    "pct": -44.81,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 153.98,
-   "day": -1.95,
+   "price": 154.07,
+   "day": -1.9,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 11.96,
+    "pct": 12.03,
     "since_listing": false
    },
    "1m": {
-    "pct": 87.99,
+    "pct": 88.1,
     "since_listing": false
    },
    "6m": {
-    "pct": 58.46,
+    "pct": 58.56,
     "since_listing": true
    },
    "1y": {
-    "pct": 58.46,
+    "pct": 58.56,
     "since_listing": true
    },
    "ytd": {
-    "pct": 58.46,
+    "pct": 58.56,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 138.2,
-   "day": -2.56,
+   "price": 138.31,
+   "day": -2.48,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,44 +629,46 @@
     }
    },
    "1w": {
-    "pct": 0.29,
+    "pct": 0.37,
     "since_listing": false
    },
    "1m": {
-    "pct": -11.06,
+    "pct": -10.99,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.4,
+    "pct": -29.34,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.73,
+    "pct": -26.67,
     "since_listing": false
    },
    "ytd": {
-    "pct": -25.9,
+    "pct": -25.84,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   138.2,
-   1798461876
+   138.31,
+   1798462149
   ],
   "ANT": [
-   153.98,
-   1798461392
+   154.07,
+   1798462138
   ],
   "QQQ": [
-   673.18,
-   1798461680
+   673.55,
+   1798462166
   ]
  },
  "ws": {
   "symbols": [
-   "NVDA"
+   "ANT",
+   "NVDA",
+   "QQQ"
   ],
   "error": null
  },
