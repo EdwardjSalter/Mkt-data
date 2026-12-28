@@ -1,6 +1,13 @@
 {
- "updated": 1798463602,
+ "updated": 1798463848,
  "news": [
+  {
+   "t": 1798462841,
+   "source": "CNBC",
+   "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "tag": "Macro"
+  },
   {
    "t": 1798456864,
    "source": "Reuters",
@@ -49,13 +56,6 @@
    "headline": "Three New AI Models Were Reportedly Released Every Day In Q4 \u2014 But Anthropic, OpenAI, Google And xAI Weren\u2019t The Biggest Developers",
    "url": "https://finnhub.io/api/news?id=456bfd3125a3f6178ce7fc1c40c1b6ae9c4f27e060301cb8d97043bf72f98e71",
    "tag": "ANT -2.3%"
-  },
-  {
-   "t": 1798434636,
-   "source": "Yahoo",
-   "headline": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
-   "url": "https://finnhub.io/api/news?id=d29ef3ed486934fea9abb14ef155793ba01db31bc543d721fbbb4fe64b4f0fe1",
-   "tag": "NVDA -2.6%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48343.61,
-   "day": -3.0,
+   "price": 48325.64,
+   "day": -3.01,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.31,
+    "pct": 7.27,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.51,
+    "pct": -18.54,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.61,
+    "pct": -19.64,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.96,
+    "pct": -44.98,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.76,
+    "pct": -44.78,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 138.98,
-   "day": -2.01,
+   "price": 138.96,
+   "day": -2.02,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,31 +629,31 @@
     }
    },
    "1w": {
-    "pct": 0.86,
+    "pct": 0.84,
     "since_listing": false
    },
    "1m": {
-    "pct": -10.55,
+    "pct": -10.57,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.0,
+    "pct": -29.01,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.31,
+    "pct": -26.32,
     "since_listing": false
    },
    "ytd": {
-    "pct": -25.48,
+    "pct": -25.49,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   138.98,
-   1798463605
+   138.96,
+   1798463907
   ],
   "ANT": [
    154.15,
