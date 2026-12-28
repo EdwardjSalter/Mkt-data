@@ -1,5 +1,5 @@
 {
- "updated": 1798459877,
+ "updated": 1798460123,
  "news": [
   {
    "t": 1798456864,
@@ -9,11 +9,25 @@
    "tag": "Macro"
   },
   {
+   "t": 1798456769,
+   "source": "Yahoo",
+   "headline": "US Strike On Cuba Weighs On Stocks \u2014 NVDA, SMCI, MSFT, SKHY In Focus",
+   "url": "https://finnhub.io/api/news?id=9d5158d3ded022264d4d14c7a73108adcd26b9039872ae18384385409da99b7f",
+   "tag": "NVDA -2.7%"
+  },
+  {
+   "t": 1798453996,
+   "source": "Yahoo",
+   "headline": "Trump Lets the Chip Bill Pass, Warns China Will \u201cGreatly Accelerate Their Chipmaking.\u201d Nvidia\u2019s China Sales Aren\u2019t Coming Back",
+   "url": "https://finnhub.io/api/news?id=548bb4b5bda7747187063b108c1b2191d7bcc67126ff5712bd8509ef56e822df",
+   "tag": "NVDA -2.7%"
+  },
+  {
    "t": 1798451822,
    "source": "Yahoo",
    "headline": "Anthropic Is \u201cthe Riskiest Superintelligence Company,\u201d per David Sacks. That\u2019s a Problem for Its Valuation",
    "url": "https://finnhub.io/api/news?id=429a0c227f612ae902501cd1aceed9a84319a15200d60325ae4868932f4af0de",
-   "tag": "ANT -2.4%"
+   "tag": "ANT -2.3%"
   },
   {
    "t": 1798445502,
@@ -27,7 +41,7 @@
    "source": "Yahoo",
    "headline": "Three New AI Models Were Reportedly Released Every Day In Q4 \u2014 But Anthropic, OpenAI, Google And xAI Weren\u2019t The Biggest Developers",
    "url": "https://finnhub.io/api/news?id=456bfd3125a3f6178ce7fc1c40c1b6ae9c4f27e060301cb8d97043bf72f98e71",
-   "tag": "ANT -2.4%"
+   "tag": "ANT -2.3%"
   },
   {
    "t": 1798434636,
@@ -42,20 +56,6 @@
    "headline": "Five Weeks After Its IPO, Anthropic Still Has No Investment-Grade Credit Rating. That\u2019s a Problem as AI Debt Markets Cool",
    "url": "https://finnhub.io/api/news?id=3ab6f9ac68e961e908efd4749c01485439aa04bd07b670b3affe0c71bf0a43a9",
    "tag": "ANT -2.5%"
-  },
-  {
-   "t": 1798408280,
-   "source": "Yahoo",
-   "headline": "Anthropic Stock Gets a New Claude Story to Watch",
-   "url": "https://finnhub.io/api/news?id=136d7077e186ab7cb087dffeea625e4e2d4a19126a77b50ab5e9b4a9c0f538c5",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798403837,
-   "source": "Yahoo",
-   "headline": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
-   "url": "https://finnhub.io/api/news?id=1a8864003c0154188f098eb1b3871f148e5600454d3b7348ae1e5f701f668aa2",
-   "tag": "ANT +2.7%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48178.81,
-   "day": -3.63,
+   "price": 48177.26,
+   "day": -3.46,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,11 +338,11 @@
     }
    },
    "1w": {
-    "pct": 6.95,
+    "pct": 6.94,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.78,
+    "pct": -18.79,
     "since_listing": false
    },
    "6m": {
@@ -354,7 +354,7 @@
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.94,
+    "pct": -44.95,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 153.25,
-   "day": -2.42,
+   "price": 153.47,
+   "day": -2.28,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 11.43,
+    "pct": 11.59,
     "since_listing": false
    },
    "1m": {
-    "pct": 87.1,
+    "pct": 87.36,
     "since_listing": false
    },
    "6m": {
-    "pct": 57.71,
+    "pct": 57.94,
     "since_listing": true
    },
    "1y": {
-    "pct": 57.71,
+    "pct": 57.94,
     "since_listing": true
    },
    "ytd": {
-    "pct": 57.71,
+    "pct": 57.94,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 138.07,
-   "day": -2.65,
+   "price": 137.97,
+   "day": -2.72,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,39 +629,42 @@
     }
    },
    "1w": {
-    "pct": 0.2,
+    "pct": 0.12,
     "since_listing": false
    },
    "1m": {
-    "pct": -11.14,
+    "pct": -11.2,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.46,
+    "pct": -29.51,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.8,
+    "pct": -26.85,
     "since_listing": false
    },
    "ytd": {
-    "pct": -25.97,
+    "pct": -26.02,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   138.07,
-   1798459655
+   137.97,
+   1798460130
   ],
   "ANT": [
-   153.25,
-   1798459187
+   153.47,
+   1798460131
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "ANT",
+   "NVDA"
+  ],
   "error": null
  },
  "errors": []
