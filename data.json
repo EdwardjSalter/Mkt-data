@@ -1,6 +1,13 @@
 {
- "updated": 1798428826,
+ "updated": 1798429013,
  "news": [
+  {
+   "t": 1798424640,
+   "source": "Reuters",
+   "headline": "Oil falls as US push for direct talks with Iran reduces Middle East tensions - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798417216,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Should You Bet Against Anthropic Stock At $157?",
    "url": "https://finnhub.io/api/news?id=40f56e53d5c58b6e1f3ba5c8b60240d40a0feb21373a14ca69bd19cde3b5ce2a",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798386694,
-   "source": "Yahoo",
-   "headline": "Can Retirees Own Anthropic Without Risking Their Savings?",
-   "url": "https://finnhub.io/api/news?id=edd2928ad09da774f79b0f3571ed261b637b24770cb005a0df9755bee03b3410",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48508.02,
-   "day": -1.55,
+   "price": 48496.5,
+   "day": -1.64,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.68,
+    "pct": 7.65,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.23,
+    "pct": -18.25,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.34,
+    "pct": -19.36,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.77,
+    "pct": -44.79,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.57,
+    "pct": -44.58,
     "since_listing": false
    }
   },
