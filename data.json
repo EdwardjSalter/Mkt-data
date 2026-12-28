@@ -1,6 +1,13 @@
 {
- "updated": 1798455433,
+ "updated": 1798455679,
  "news": [
+  {
+   "t": 1798451822,
+   "source": "Yahoo",
+   "headline": "Anthropic Is \u201cthe Riskiest Superintelligence Company,\u201d per David Sacks. That\u2019s a Problem for Its Valuation",
+   "url": "https://finnhub.io/api/news?id=429a0c227f612ae902501cd1aceed9a84319a15200d60325ae4868932f4af0de",
+   "tag": "ANT -2.5%"
+  },
   {
    "t": 1798445502,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
    "url": "https://finnhub.io/api/news?id=1a8864003c0154188f098eb1b3871f148e5600454d3b7348ae1e5f701f668aa2",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798402839,
-   "source": "Yahoo",
-   "headline": "Anthropic\u2019s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a $9.1 Billion Problem",
-   "url": "https://finnhub.io/api/news?id=37645a48ea0f97eefc9b4e438191bd87c468a8227f49faca649274b652a68774",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48205.39,
-   "day": -3.22,
+   "price": 48215.88,
+   "day": -3.23,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.01,
+    "pct": 7.03,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.74,
+    "pct": -18.72,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.84,
+    "pct": -19.82,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.12,
+    "pct": -45.11,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.91,
+    "pct": -44.9,
     "since_listing": false
    }
   },
@@ -661,9 +661,7 @@
   ]
  },
  "ws": {
-  "symbols": [
-   "NVDA"
-  ],
+  "symbols": [],
   "error": null
  },
  "errors": []
