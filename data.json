@@ -1,5 +1,5 @@
 {
- "updated": 1798462863,
+ "updated": 1798463110,
  "news": [
   {
    "t": 1798456864,
@@ -20,14 +20,14 @@
    "source": "Yahoo",
    "headline": "US Strike On Cuba Weighs On Stocks \u2014 NVDA, SMCI, MSFT, SKHY In Focus",
    "url": "https://finnhub.io/api/news?id=9d5158d3ded022264d4d14c7a73108adcd26b9039872ae18384385409da99b7f",
-   "tag": "NVDA -2.1%"
+   "tag": "NVDA -2.2%"
   },
   {
    "t": 1798453996,
    "source": "Yahoo",
    "headline": "Trump Lets the Chip Bill Pass, Warns China Will \u201cGreatly Accelerate Their Chipmaking.\u201d Nvidia\u2019s China Sales Aren\u2019t Coming Back",
    "url": "https://finnhub.io/api/news?id=548bb4b5bda7747187063b108c1b2191d7bcc67126ff5712bd8509ef56e822df",
-   "tag": "NVDA -2.1%"
+   "tag": "NVDA -2.2%"
   },
   {
    "t": 1798451822,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48319.64,
-   "day": -3.02,
+   "price": 48340.16,
+   "day": -2.93,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.26,
+    "pct": 7.31,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.55,
+    "pct": -18.51,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.65,
+    "pct": -19.62,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.99,
+    "pct": -44.97,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.78,
+    "pct": -44.76,
     "since_listing": false
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 138.8,
-   "day": -2.14,
+   "price": 138.77,
+   "day": -2.16,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,31 +629,31 @@
     }
    },
    "1w": {
-    "pct": 0.73,
+    "pct": 0.7,
     "since_listing": false
    },
    "1m": {
-    "pct": -10.67,
+    "pct": -10.69,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.09,
+    "pct": -29.1,
     "since_listing": false
    },
    "1y": {
-    "pct": -26.41,
+    "pct": -26.42,
     "since_listing": false
    },
    "ytd": {
-    "pct": -25.58,
+    "pct": -25.59,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   138.8,
-   1798462884
+   138.77,
+   1798463142
   ],
   "ANT": [
    154.49,
