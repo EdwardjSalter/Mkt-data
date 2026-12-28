@@ -1,6 +1,13 @@
 {
- "updated": 1798445831,
+ "updated": 1798446018,
  "news": [
+  {
+   "t": 1798441520,
+   "source": "Yahoo",
+   "headline": "Three New AI Models Were Reportedly Released Every Day In Q4 \u2014 But Anthropic, OpenAI, Google And xAI Weren\u2019t The Biggest Developers",
+   "url": "https://finnhub.io/api/news?id=456bfd3125a3f6178ce7fc1c40c1b6ae9c4f27e060301cb8d97043bf72f98e71",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798424640,
    "source": "Reuters",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Is Anthropic Stock a Buy Before 2027?",
    "url": "https://finnhub.io/api/news?id=9c42856e057391c453f51f36a61fe585928bf93878ab45e23accafa7b2032a03",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798390203,
-   "source": "Yahoo",
-   "headline": "Will Anthropic Stock Be Worth More Than Amazon?",
-   "url": "https://finnhub.io/api/news?id=297d1e266605579d4af28fe563f88c4b2bc0621a2f9bba80761f3a014b268be0",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47972.66,
-   "day": -3.37,
+   "price": 48018.77,
+   "day": -3.32,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 6.49,
+    "pct": 6.59,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.13,
+    "pct": -19.05,
     "since_listing": false
    },
    "6m": {
-    "pct": -20.23,
+    "pct": -20.15,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.38,
+    "pct": -45.33,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.18,
+    "pct": -45.13,
     "since_listing": false
    }
   },
