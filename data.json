@@ -1,12 +1,12 @@
 {
- "updated": 1798451191,
+ "updated": 1798451451,
  "news": [
   {
    "t": 1798445502,
    "source": "Yahoo",
    "headline": "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018Rough\u2019 Patch In Q1 2027 Before The Rebound",
    "url": "https://finnhub.io/api/news?id=ecc0f1edb556d5197e631e532a1e704ffbfa181ace6a0f7ab17412a2238f0865",
-   "tag": "NVDA -3.0%"
+   "tag": "NVDA -2.9%"
   },
   {
    "t": 1798441520,
@@ -20,7 +20,7 @@
    "source": "Yahoo",
    "headline": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
    "url": "https://finnhub.io/api/news?id=d29ef3ed486934fea9abb14ef155793ba01db31bc543d721fbbb4fe64b4f0fe1",
-   "tag": "NVDA -3.0%"
+   "tag": "NVDA -2.9%"
   },
   {
    "t": 1798424640,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48373.85,
-   "day": -2.87,
+   "price": 48360.63,
+   "day": -2.79,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.38,
+    "pct": 7.35,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.45,
+    "pct": -18.48,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.56,
+    "pct": -19.58,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.93,
+    "pct": -44.94,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.72,
+    "pct": -44.74,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 153.415,
-   "day": -2.31,
+   "price": 153.5,
+   "day": -2.26,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 11.55,
+    "pct": 11.61,
     "since_listing": false
    },
    "1m": {
-    "pct": 87.3,
+    "pct": 87.4,
     "since_listing": false
    },
    "6m": {
-    "pct": 57.88,
+    "pct": 57.97,
     "since_listing": true
    },
    "1y": {
-    "pct": 57.88,
+    "pct": 57.97,
     "since_listing": true
    },
    "ytd": {
-    "pct": 57.88,
+    "pct": 57.97,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 137.61,
-   "day": -2.98,
+   "price": 137.68,
+   "day": -2.93,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,39 +629,42 @@
     }
    },
    "1w": {
-    "pct": -0.14,
+    "pct": -0.09,
     "since_listing": false
    },
    "1m": {
-    "pct": -11.44,
+    "pct": -11.39,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.7,
+    "pct": -29.66,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.04,
+    "pct": -27.0,
     "since_listing": false
    },
    "ytd": {
-    "pct": -26.21,
+    "pct": -26.18,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   137.61,
-   1798450486
+   137.68,
+   1798451511
   ],
   "ANT": [
-   153.415,
-   1798449491
+   153.5,
+   1798451472
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "ANT",
+   "NVDA"
+  ],
   "error": null
  },
  "errors": []
