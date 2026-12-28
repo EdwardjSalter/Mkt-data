@@ -1,5 +1,5 @@
 {
- "updated": 1798453942,
+ "updated": 1798454188,
  "news": [
   {
    "t": 1798445502,
@@ -13,7 +13,7 @@
    "source": "Yahoo",
    "headline": "Three New AI Models Were Reportedly Released Every Day In Q4 \u2014 But Anthropic, OpenAI, Google And xAI Weren\u2019t The Biggest Developers",
    "url": "https://finnhub.io/api/news?id=456bfd3125a3f6178ce7fc1c40c1b6ae9c4f27e060301cb8d97043bf72f98e71",
-   "tag": "ANT -2.1%"
+   "tag": "ANT -2.5%"
   },
   {
    "t": 1798434636,
@@ -34,7 +34,7 @@
    "source": "Yahoo",
    "headline": "Five Weeks After Its IPO, Anthropic Still Has No Investment-Grade Credit Rating. That\u2019s a Problem as AI Debt Markets Cool",
    "url": "https://finnhub.io/api/news?id=3ab6f9ac68e961e908efd4749c01485439aa04bd07b670b3affe0c71bf0a43a9",
-   "tag": "ANT -2.1%"
+   "tag": "ANT -2.5%"
   },
   {
    "t": 1798408280,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48257.49,
-   "day": -3.15,
+   "price": 48200,
+   "day": -3.22,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 7.12,
+    "pct": 6.99,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.65,
+    "pct": -18.75,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.76,
+    "pct": -19.85,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.06,
+    "pct": -45.13,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.85,
+    "pct": -44.92,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 153.72,
-   "day": -2.12,
+   "price": 153.2,
+   "day": -2.45,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 11.77,
+    "pct": 11.39,
     "since_listing": false
    },
    "1m": {
-    "pct": 87.67,
+    "pct": 87.03,
     "since_listing": false
    },
    "6m": {
-    "pct": 58.2,
+    "pct": 57.66,
     "since_listing": true
    },
    "1y": {
-    "pct": 58.2,
+    "pct": 57.66,
     "since_listing": true
    },
    "ytd": {
-    "pct": 58.2,
+    "pct": 57.66,
     "since_listing": true
    }
   },
@@ -656,13 +656,13 @@
    1798453986
   ],
   "ANT": [
-   153.72,
-   1798452488
+   153.2,
+   1798454194
   ]
  },
  "ws": {
   "symbols": [
-   "NVDA"
+   "ANT"
   ],
   "error": null
  },
