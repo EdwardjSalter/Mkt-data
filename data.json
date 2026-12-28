@@ -1,6 +1,13 @@
 {
- "updated": 1798420148,
+ "updated": 1798420335,
  "news": [
+  {
+   "t": 1798417216,
+   "source": "Yahoo",
+   "headline": "Five Weeks After Its IPO, Anthropic Still Has No Investment-Grade Credit Rating. That\u2019s a Problem as AI Debt Markets Cool",
+   "url": "https://finnhub.io/api/news?id=3ab6f9ac68e961e908efd4749c01485439aa04bd07b670b3affe0c71bf0a43a9",
+   "tag": "ANT +2.7%"
+  },
   {
    "t": 1798403837,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Can Retirees Own Anthropic Without Risking Their Savings?",
    "url": "https://finnhub.io/api/news?id=edd2928ad09da774f79b0f3571ed261b637b24770cb005a0df9755bee03b3410",
-   "tag": "ANT +2.7%"
-  },
-  {
-   "t": 1798380397,
-   "source": "Yahoo",
-   "headline": "Anthropic Pays SpaceX Up to 3.6x Cloud Rates, per Citi. Can SpaceX Keep Selling Compute \u201cat a Premium\u201d?",
-   "url": "https://finnhub.io/api/news?id=6e88c893eae10b9159babc9831e5a8928189e05729800a073463f8acc53b3ed0",
    "tag": "ANT +2.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49344.63,
-   "day": 0.25,
+   "price": 49321.32,
+   "day": 0.21,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 9.54,
+    "pct": 9.48,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.82,
+    "pct": -16.86,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.95,
+    "pct": -17.99,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.82,
+    "pct": -43.85,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.61,
+    "pct": -43.64,
     "since_listing": false
    }
   },
