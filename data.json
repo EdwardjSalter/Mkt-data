@@ -1,10 +1,10 @@
 {
- "updated": 1798547276,
+ "updated": 1798547522,
  "news": [
   {
-   "t": 1798536073,
+   "t": 1798545333,
    "source": "Reuters",
-   "headline": "Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters",
+   "headline": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
    "tag": "Macro"
   },
@@ -306,8 +306,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48398.84,
-   "day": 0.43,
+   "price": 48438.38,
+   "day": 0.46,
    "ma": {
     "3_8": {
      "side": "above",
@@ -331,23 +331,23 @@
     }
    },
    "1w": {
-    "pct": 0.77,
+    "pct": 0.85,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.28,
+    "pct": -19.21,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.35,
+    "pct": -17.28,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.46,
+    "pct": -44.41,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.69,
+    "pct": -44.65,
     "since_listing": false
    }
   },
@@ -556,8 +556,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 154.86,
-   "day": 0.45,
+   "price": 155.23,
+   "day": 0.69,
    "ma": {
     "3_8": {
      "side": "above",
@@ -573,23 +573,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 4.28,
+    "pct": 4.53,
     "since_listing": false
    },
    "1m": {
-    "pct": 68.55,
+    "pct": 68.95,
     "since_listing": false
    },
    "6m": {
-    "pct": 59.37,
+    "pct": 59.75,
     "since_listing": true
    },
    "1y": {
-    "pct": 59.37,
+    "pct": 59.75,
     "since_listing": true
    },
    "ytd": {
-    "pct": 59.37,
+    "pct": 59.75,
     "since_listing": true
    }
   },
@@ -645,8 +645,8 @@
  ],
  "pre": {
   "ANT": [
-   154.86,
-   1798547309
+   155.23,
+   1798547545
   ],
   "QQQ": [
    675.99,
@@ -663,9 +663,7 @@
  },
  "ws": {
   "symbols": [
-   "ANT",
-   "NVDA",
-   "SPY"
+   "ANT"
   ],
   "error": null
  },
