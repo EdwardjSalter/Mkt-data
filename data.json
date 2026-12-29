@@ -1,5 +1,5 @@
 {
- "updated": 1798548758,
+ "updated": 1798549020,
  "news": [
   {
    "t": 1798545333,
@@ -299,8 +299,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48388.01,
-   "day": 0.11,
+   "price": 48372.9,
+   "day": 0.13,
    "ma": {
     "3_8": {
      "side": "above",
@@ -324,23 +324,23 @@
     }
    },
    "1w": {
-    "pct": 0.75,
+    "pct": 0.71,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.3,
+    "pct": -19.32,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.37,
+    "pct": -17.39,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.47,
+    "pct": -44.49,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.71,
+    "pct": -44.72,
     "since_listing": false
    }
   },
@@ -494,49 +494,49 @@
   {
    "name": "SMH",
    "note": "Semis ETF",
-   "state": "closed",
-   "price": 451.88,
-   "day": null,
+   "state": "pre",
+   "price": 448.94,
+   "day": -0.65,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 6,
+     "days": 7,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 51,
+     "days": 52,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 39,
+     "days": 40,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 15,
+     "days": 16,
      "more": false
     }
    },
    "1w": {
-    "pct": -3.02,
+    "pct": -3.65,
     "since_listing": false
    },
    "1m": {
-    "pct": 2.69,
+    "pct": 2.02,
     "since_listing": false
    },
    "6m": {
-    "pct": -28.5,
+    "pct": -28.96,
     "since_listing": false
    },
    "1y": {
-    "pct": 23.51,
+    "pct": 22.71,
     "since_listing": false
    },
    "ytd": {
-    "pct": 25.48,
+    "pct": 24.66,
     "since_listing": false
    }
   },
@@ -656,13 +656,15 @@
   "GLD": [
    328.57,
    1798548309
+  ],
+  "SMH": [
+   448.94,
+   1798549028
   ]
  },
  "ws": {
   "symbols": [
-   "ANT",
-   "NVDA",
-   "QQQ"
+   "SMH"
   ],
   "error": null
  },
