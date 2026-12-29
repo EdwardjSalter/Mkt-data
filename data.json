@@ -1,8 +1,8 @@
 {
- "updated": 1798540308,
+ "updated": 1798540555,
  "news": [
   {
-   "t": 1798529250,
+   "t": 1798536073,
    "source": "Reuters",
    "headline": "Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48546.26,
-   "day": 0.61,
+   "price": 48486.87,
+   "day": 0.6,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 1.07,
+    "pct": 0.95,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.03,
+    "pct": -19.13,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.1,
+    "pct": -17.2,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.29,
+    "pct": -44.36,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.52,
+    "pct": -44.59,
     "since_listing": false
    }
   },
@@ -665,10 +665,7 @@
   ]
  },
  "ws": {
-  "symbols": [
-   "ANT",
-   "NVDA"
-  ],
+  "symbols": [],
   "error": null
  },
  "errors": []
