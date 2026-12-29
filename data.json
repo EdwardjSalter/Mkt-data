@@ -1,6 +1,13 @@
 {
- "updated": 1798587194,
+ "updated": 1798587381,
  "news": [
+  {
+   "t": 1798583599,
+   "source": "Reuters",
+   "headline": "Oil prices dip despite Gulf tanker attacks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798581002,
    "source": "Yahoo",
@@ -21,13 +28,6 @@
    "headline": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals?",
    "url": "https://finnhub.io/api/news?id=93c8eaebd257ad7d0a0624a1ad2fe7c7bfef33748430292bc2194b71e97e9343",
    "tag": "ANT -2.5%"
-  },
-  {
-   "t": 1798574077,
-   "source": "Reuters",
-   "headline": "Oil prices dip despite Gulf tanker attacks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1798571028,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48127.76,
-   "day": -1.95,
+   "price": 48124.78,
+   "day": -1.74,
    "ma": {
     "3_8": {
      "side": "above",
@@ -342,11 +342,11 @@
     "since_listing": false
    },
    "1m": {
-    "pct": -19.73,
+    "pct": -19.74,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.81,
+    "pct": -17.82,
     "since_listing": false
    },
    "1y": {
@@ -354,7 +354,7 @@
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.0,
+    "pct": -45.01,
     "since_listing": false
    }
   },
