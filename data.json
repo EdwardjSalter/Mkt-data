@@ -1,5 +1,5 @@
 {
- "updated": 1798500615,
+ "updated": 1798508826,
  "news": [
   {
    "t": 1798490417,
@@ -313,48 +313,48 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48878.36,
-   "day": -0.44,
+   "price": 49040.67,
+   "day": 0.28,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 6,
+     "days": 7,
      "more": false
     },
     "8_21": {
      "side": "below",
-     "days": 75,
+     "days": 76,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 61,
+     "days": 62,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 24,
+     "days": 25,
      "more": false
     }
    },
    "1w": {
-    "pct": 8.5,
+    "pct": 2.1,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.6,
+    "pct": -18.21,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.72,
+    "pct": -16.25,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.35,
+    "pct": -43.72,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.14,
+    "pct": -43.96,
     "since_listing": false
    }
   },
