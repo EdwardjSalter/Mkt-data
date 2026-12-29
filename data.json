@@ -1,5 +1,5 @@
 {
- "updated": 1798548017,
+ "updated": 1798548264,
  "news": [
   {
    "t": 1798545333,
@@ -41,13 +41,6 @@
    "source": "Yahoo",
    "headline": "Everli Joins Anthropic\u2019s Claude Partner Network to Bring AI to Grocery Retailers",
    "url": "https://finnhub.io/api/news?id=8a19790caa2dddbea03e8c797b2327dc34b6f3c465d4c1222c5d336298e05c86",
-   "tag": "ANT -2.8%"
-  },
-  {
-   "t": 1798461790,
-   "source": "Yahoo",
-   "headline": "Citi Says Anthropic Pays SpaceX Nearly 3 Times the Going Rate for Compute",
-   "url": "https://finnhub.io/api/news?id=a17cc4b10e736c004476eff39dd2b73468f9fed6692c6d1d09bc6ffb0e8f14e5",
    "tag": "ANT -2.8%"
   }
  ],
@@ -306,8 +299,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48329.08,
-   "day": -0.06,
+   "price": 48337.76,
+   "day": -0.0,
    "ma": {
     "3_8": {
      "side": "above",
@@ -331,23 +324,23 @@
     }
    },
    "1w": {
-    "pct": 0.62,
+    "pct": 0.64,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.4,
+    "pct": -19.38,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.47,
+    "pct": -17.45,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.54,
+    "pct": -44.53,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.77,
+    "pct": -44.76,
     "since_listing": false
    }
   },
@@ -404,8 +397,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 328.67,
-   "day": -0.11,
+   "price": 328.57,
+   "day": -0.14,
    "ma": {
     "3_8": {
      "side": "below",
@@ -429,23 +422,23 @@
     }
    },
    "1w": {
-    "pct": -0.79,
+    "pct": -0.82,
     "since_listing": false
    },
    "1m": {
-    "pct": -1.71,
+    "pct": -1.74,
     "since_listing": false
    },
    "6m": {
-    "pct": -10.83,
+    "pct": -10.86,
     "since_listing": false
    },
    "1y": {
-    "pct": -21.13,
+    "pct": -21.16,
     "since_listing": false
    },
    "ytd": {
-    "pct": -17.07,
+    "pct": -17.09,
     "since_listing": false
    }
   },
@@ -597,8 +590,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 141.49,
-   "day": -0.25,
+   "price": 141.56,
+   "day": -0.2,
    "ma": {
     "3_8": {
      "side": "above",
@@ -622,23 +615,23 @@
     }
    },
    "1w": {
-    "pct": 0.04,
+    "pct": 0.08,
     "since_listing": false
    },
    "1m": {
-    "pct": -5.98,
+    "pct": -5.93,
     "since_listing": false
    },
    "6m": {
-    "pct": -27.43,
+    "pct": -27.39,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.74,
+    "pct": -25.7,
     "since_listing": false
    },
    "ytd": {
-    "pct": -24.13,
+    "pct": -24.1,
     "since_listing": false
    }
   }
@@ -653,16 +646,16 @@
    1798547820
   ],
   "NVDA": [
-   141.49,
-   1798548019
+   141.56,
+   1798548312
   ],
   "SPY": [
    737.91,
    1798547278
   ],
   "GLD": [
-   328.67,
-   1798548056
+   328.57,
+   1798548309
   ]
  },
  "ws": {
