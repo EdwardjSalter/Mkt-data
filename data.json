@@ -1,6 +1,13 @@
 {
- "updated": 1798515120,
+ "updated": 1798515307,
  "news": [
+  {
+   "t": 1798508691,
+   "source": "Reuters",
+   "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798490417,
    "source": "Reuters",
@@ -49,13 +56,6 @@
    "headline": "AI Is \u201cCheaper to Catch Up and More Expensive to Stay Ahead,\u201d per SemiAnalysis. That\u2019s Anthropic\u2019s Problem",
    "url": "https://finnhub.io/api/news?id=549474adb8d628c42b0662c1e76a499ec477818d0f5f97a79663975c66ba5ddb",
    "tag": "ANT -2.2%"
-  },
-  {
-   "t": 1798456769,
-   "source": "Yahoo",
-   "headline": "US Strike On Cuba Weighs On Stocks \u2014 NVDA, SMCI, MSFT, SKHY In Focus",
-   "url": "https://finnhub.io/api/news?id=9d5158d3ded022264d4d14c7a73108adcd26b9039872ae18384385409da99b7f",
-   "tag": "NVDA -2.1%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49028.88,
-   "day": 0.94,
+   "price": 49027.21,
+   "day": 1.05,
    "ma": {
     "3_8": {
      "side": "above",
@@ -346,11 +346,11 @@
     "since_listing": false
    },
    "6m": {
-    "pct": -16.27,
+    "pct": -16.28,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.73,
+    "pct": -43.74,
     "since_listing": false
    },
    "ytd": {
