@@ -1,6 +1,20 @@
 {
- "updated": 1798582699,
+ "updated": 1798582886,
  "news": [
+  {
+   "t": 1798581002,
+   "source": "Yahoo",
+   "headline": "Would Warren Buffett Buy Anthropic Right Now?",
+   "url": "https://finnhub.io/api/news?id=8ccfad71fc01df4f5299c5c30e43c550618576d30bb36d2ee126d629abb21fe0",
+   "tag": "ANT -2.5%"
+  },
+  {
+   "t": 1798578162,
+   "source": "Yahoo",
+   "headline": "Anthropic Faces an Unexpected Challenge Heading Into 2027",
+   "url": "https://finnhub.io/api/news?id=35ad8b4b163c7e8538511e055f2b6fc82daf5dc69f21eca97be40d2efcb351ce",
+   "tag": "ANT -2.5%"
+  },
   {
    "t": 1798574342,
    "source": "Yahoo",
@@ -41,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Amazon's Anthropic Stake Could Lose $110 Billion",
    "url": "https://finnhub.io/api/news?id=8a827b4caaa4dbb28e2fea544dca76748ad8b68fc05cbc2132608b9e94993017",
-   "tag": "ANT +2.2%"
-  },
-  {
-   "t": 1798551361,
-   "source": "Yahoo",
-   "headline": "Could Investing $5,000 in Anthropic Help Make You a Millionaire?",
-   "url": "https://finnhub.io/api/news?id=5aa0f079ee719d7e42643fcaeedaa4cd3934e6a365620b41137ce09de6f3c382",
    "tag": "ANT +2.2%"
   }
  ],
@@ -306,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48170,
-   "day": -0.94,
+   "price": 48235.69,
+   "day": -0.71,
    "ma": {
     "3_8": {
      "side": "above",
@@ -331,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 0.29,
+    "pct": 0.43,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.66,
+    "pct": -19.55,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.74,
+    "pct": -17.63,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.72,
+    "pct": -44.64,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.95,
+    "pct": -44.88,
     "since_listing": false
    }
   },
