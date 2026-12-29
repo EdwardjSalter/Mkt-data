@@ -1,5 +1,5 @@
 {
- "updated": 1798543035,
+ "updated": 1798543283,
  "news": [
   {
    "t": 1798536073,
@@ -49,13 +49,6 @@
    "headline": "Citi Says Anthropic Pays SpaceX Nearly 3 Times the Going Rate for Compute",
    "url": "https://finnhub.io/api/news?id=a17cc4b10e736c004476eff39dd2b73468f9fed6692c6d1d09bc6ffb0e8f14e5",
    "tag": "ANT -2.8%"
-  },
-  {
-   "t": 1798456819,
-   "source": "Yahoo",
-   "headline": "AI Is \u201cCheaper to Catch Up and More Expensive to Stay Ahead,\u201d per SemiAnalysis. That\u2019s Anthropic\u2019s Problem",
-   "url": "https://finnhub.io/api/news?id=549474adb8d628c42b0662c1e76a499ec477818d0f5f97a79663975c66ba5ddb",
-   "tag": "ANT -2.2%"
   }
  ],
  "sofr": {
@@ -68,8 +61,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 676.87,
-   "day": -0.27,
+   "price": 676.3,
+   "day": -0.35,
    "ma": {
     "3_8": {
      "side": "above",
@@ -93,23 +86,23 @@
     }
    },
    "1w": {
-    "pct": -0.17,
+    "pct": -0.25,
     "since_listing": false
    },
    "1m": {
-    "pct": 3.98,
+    "pct": 3.89,
     "since_listing": false
    },
    "6m": {
-    "pct": -6.52,
+    "pct": -6.6,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.49,
+    "pct": 8.4,
     "since_listing": false
    },
    "ytd": {
-    "pct": 10.18,
+    "pct": 10.09,
     "since_listing": false
    }
   },
@@ -313,8 +306,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48257.89,
-   "day": -0.2,
+   "price": 48234.99,
+   "day": -0.27,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +331,23 @@
     }
    },
    "1w": {
-    "pct": 0.47,
+    "pct": 0.43,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.52,
+    "pct": -19.55,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.59,
+    "pct": -17.63,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.62,
+    "pct": -44.65,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.85,
+    "pct": -44.88,
     "since_listing": false
    }
   },
@@ -656,8 +649,8 @@
    1798543086
   ],
   "QQQ": [
-   676.87,
-   1798537875
+   676.3,
+   1798543331
   ],
   "NVDA": [
    141.44,
@@ -666,8 +659,7 @@
  },
  "ws": {
   "symbols": [
-   "ANT",
-   "NVDA"
+   "QQQ"
   ],
   "error": null
  },
