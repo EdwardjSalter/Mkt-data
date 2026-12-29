@@ -1,5 +1,5 @@
 {
- "updated": 1798580063,
+ "updated": 1798580263,
  "news": [
   {
    "t": 1798574342,
@@ -7,6 +7,13 @@
    "headline": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals?",
    "url": "https://finnhub.io/api/news?id=93c8eaebd257ad7d0a0624a1ad2fe7c7bfef33748430292bc2194b71e97e9343",
    "tag": "ANT -2.5%"
+  },
+  {
+   "t": 1798574077,
+   "source": "Reuters",
+   "headline": "Oil prices dip despite Gulf tanker attacks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "tag": "Macro"
   },
   {
    "t": 1798571028,
@@ -35,13 +42,6 @@
    "headline": "Amazon's Anthropic Stake Could Lose $110 Billion",
    "url": "https://finnhub.io/api/news?id=8a827b4caaa4dbb28e2fea544dca76748ad8b68fc05cbc2132608b9e94993017",
    "tag": "ANT +2.2%"
-  },
-  {
-   "t": 1798552477,
-   "source": "Reuters",
-   "headline": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1798551361,
@@ -306,8 +306,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48010.01,
-   "day": -1.62,
+   "price": 48023.55,
+   "day": -1.55,
    "ma": {
     "3_8": {
      "side": "above",
@@ -331,23 +331,23 @@
     }
    },
    "1w": {
-    "pct": -0.04,
+    "pct": -0.01,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.93,
+    "pct": -19.91,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.01,
+    "pct": -17.99,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.9,
+    "pct": -44.89,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.14,
+    "pct": -45.12,
     "since_listing": false
    }
   },
