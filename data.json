@@ -1,10 +1,10 @@
 {
- "updated": 1798529762,
+ "updated": 1798536333,
  "news": [
   {
-   "t": 1798522336,
+   "t": 1798529250,
    "source": "Reuters",
-   "headline": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
+   "headline": "Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
    "tag": "Macro"
   },
@@ -62,54 +62,54 @@
   "rate": 4.22,
   "date": "2026-12-24"
  },
- "session": "closed",
+ "session": "pre",
  "rows": [
   {
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
-   "state": "closed",
-   "price": 678.67,
-   "day": null,
+   "state": "pre",
+   "price": 677.8,
+   "day": -0.13,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 6,
+     "days": 7,
      "more": false
     },
     "8_21": {
      "side": "above",
-     "days": 4,
+     "days": 5,
      "more": false
     },
     "20_50": {
      "side": "below",
-     "days": 37,
+     "days": 38,
      "more": false
     },
     "50_200": {
      "side": "below",
-     "days": 8,
+     "days": 9,
      "more": false
     }
    },
    "1w": {
-    "pct": 0.1,
+    "pct": -0.03,
     "since_listing": false
    },
    "1m": {
-    "pct": 4.25,
+    "pct": 4.12,
     "since_listing": false
    },
    "6m": {
-    "pct": -6.27,
+    "pct": -6.39,
     "since_listing": false
    },
    "1y": {
-    "pct": 8.78,
+    "pct": 8.64,
     "since_listing": false
    },
    "ytd": {
-    "pct": 10.48,
+    "pct": 10.34,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48756.2,
-   "day": 1.44,
+   "price": 48770.78,
+   "day": 0.93,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 1.51,
+    "pct": 1.54,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.68,
+    "pct": -18.66,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.74,
+    "pct": -16.72,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.05,
+    "pct": -44.03,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.28,
+    "pct": -44.27,
     "since_listing": false
    }
   },
@@ -562,41 +562,41 @@
   {
    "name": "ANT",
    "note": "Anthropic",
-   "state": "closed",
-   "price": 154.16,
-   "day": null,
+   "state": "pre",
+   "price": 156.02,
+   "day": 1.21,
    "ma": {
     "3_8": {
      "side": "above",
-     "days": 19,
+     "days": 20,
      "more": true
     },
     "8_21": {
      "side": "above",
-     "days": 6,
+     "days": 7,
      "more": true
     },
     "20_50": null,
     "50_200": null
    },
    "1w": {
-    "pct": 3.81,
+    "pct": 5.06,
     "since_listing": false
    },
    "1m": {
-    "pct": 67.78,
+    "pct": 69.81,
     "since_listing": false
    },
    "6m": {
-    "pct": 58.65,
+    "pct": 60.56,
     "since_listing": true
    },
    "1y": {
-    "pct": 58.65,
+    "pct": 60.56,
     "since_listing": true
    },
    "ytd": {
-    "pct": 58.65,
+    "pct": 60.56,
     "since_listing": true
    }
   },
@@ -650,7 +650,22 @@
    }
   }
  ],
- "pre": {},
- "ws": null,
+ "pre": {
+  "ANT": [
+   156.02,
+   1798536361
+  ],
+  "QQQ": [
+   677.8,
+   1798536383
+  ]
+ },
+ "ws": {
+  "symbols": [
+   "ANT",
+   "QQQ"
+  ],
+  "error": null
+ },
  "errors": []
 }
