@@ -1,6 +1,13 @@
 {
- "updated": 1798669130,
+ "updated": 1798669333,
  "news": [
+  {
+   "t": 1798666982,
+   "source": "Yahoo",
+   "headline": "Anthropic Is Betting Nearly $901 Billion On AI Demand. But Its Own Tracking Tool Could Give Banks A Reason To Think Twice.",
+   "url": "https://finnhub.io/api/news?id=e6e667cfc03ec0494ec82a20be3dbdc1e33df99d7d5e58d87257e5bd0a7abc32",
+   "tag": "ANT +2.0%"
+  },
   {
    "t": 1798666501,
    "source": "Yahoo",
@@ -14,6 +21,13 @@
    "headline": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
    "url": "https://finnhub.io/api/news?id=9826779002a1d3eead49748ce218b72157462a8173f749a76e0301522e1c61d9",
    "tag": "NVDA -2.5%"
+  },
+  {
+   "t": 1798663137,
+   "source": "Yahoo",
+   "headline": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over \u2018Tainted Data\u2019",
+   "url": "https://finnhub.io/api/news?id=85c82edb9466948cb2039367ccbfa15bdd29e70b7ad49e796fa338306fb64a9b",
+   "tag": "ANT +2.0%"
   },
   {
    "t": 1798659796,
@@ -42,20 +56,6 @@
    "headline": "Nvidia (NVDA) Rose $39.52 a Share When Jensen Huang Returned as CEO, Then Gave Back $30.12",
    "url": "https://finnhub.io/api/news?id=e1914fb66aef09961889f5067d5ae4bcb4c4f9230547af213c1fe38a22f944f4",
    "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798656915,
-   "source": "Yahoo",
-   "headline": "\u2018To Be Clear, They Did Not Cut Us Off, I Cut Them Off,\u2019 Says Elon Musk. Anthropic Is Up 66% in a Month as Rosenblatt Lifts Its Target",
-   "url": "https://finnhub.io/api/news?id=48a7896d733deff8b8cc66e6a6664dff6bc2f443cea2545f2e57e3b7a5ae98d3",
-   "tag": "ANT +2.0%"
-  },
-  {
-   "t": 1798655712,
-   "source": "Yahoo",
-   "headline": "Update: Market Chatter: SpaceX Covertly Used Anthropic AI Models to Train Grok",
-   "url": "https://finnhub.io/api/news?id=90009896d6321243ad02cf1d5f1298c1ffcbec3d87ccf850da871c547db4850c",
-   "tag": "ANT +2.0%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49771.47,
-   "day": 3.32,
+   "price": 49734.97,
+   "day": 3.08,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 5.78,
+    "pct": 5.7,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.4,
+    "pct": -16.46,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.05,
+    "pct": -17.11,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.72,
+    "pct": -43.76,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.12,
+    "pct": -43.17,
     "since_listing": false
    }
   },
