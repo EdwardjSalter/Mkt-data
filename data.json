@@ -1,6 +1,13 @@
 {
- "updated": 1798673278,
+ "updated": 1798673465,
  "news": [
+  {
+   "t": 1798668296,
+   "source": "Reuters",
+   "headline": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798666982,
    "source": "Yahoo",
@@ -34,13 +41,6 @@
    "source": "Reuters",
    "headline": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength - Reuters",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1798659796,
-   "source": "Reuters",
-   "headline": "World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
    "tag": "Macro"
   },
   {
@@ -313,7 +313,7 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49799.77,
+   "price": 49800.3,
    "day": 3.49,
    "ma": {
     "3_8": {
