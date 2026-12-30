@@ -1,6 +1,13 @@
 {
- "updated": 1798590610,
+ "updated": 1798590797,
  "news": [
+  {
+   "t": 1798584023,
+   "source": "Yahoo",
+   "headline": "Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst",
+   "url": "https://finnhub.io/api/news?id=b6a368977f58f4801660a20afedca67df0d139ddfb1cfe81e55be1a3c3ce4a7a",
+   "tag": "ANT -2.5%"
+  },
   {
    "t": 1798583599,
    "source": "Reuters",
@@ -49,13 +56,6 @@
    "headline": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
    "url": "https://finnhub.io/api/news?id=477e404a765be68f11cfded2e110c9b61816078e5c1383400149587e362dfdf4",
    "tag": "ANT -2.5%"
-  },
-  {
-   "t": 1798552544,
-   "source": "Yahoo",
-   "headline": "Amazon's Anthropic Stake Could Lose $110 Billion",
-   "url": "https://finnhub.io/api/news?id=8a827b4caaa4dbb28e2fea544dca76748ad8b68fc05cbc2132608b9e94993017",
-   "tag": "ANT +2.2%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48099.34,
-   "day": -1.77,
+   "price": 48089.34,
+   "day": -1.94,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 2.23,
+    "pct": 2.21,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.21,
+    "pct": -19.23,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.84,
+    "pct": -19.86,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.61,
+    "pct": -45.62,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.03,
+    "pct": -45.05,
     "since_listing": false
    }
   },
