@@ -1,6 +1,13 @@
 {
- "updated": 1798618711,
+ "updated": 1798618899,
  "news": [
+  {
+   "t": 1798610447,
+   "source": "Yahoo",
+   "headline": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic \u2014 Says Wall Street\u2019s Bearish Mood Is Bullish For 2027",
+   "url": "https://finnhub.io/api/news?id=2b39c05fa7a62131397678676e00e4c45c3da9da1ef34735b4f227df8ed1724a",
+   "tag": "ANT -2.5%"
+  },
   {
    "t": 1798598835,
    "source": "Reuters",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Anthropic Faces an Unexpected Challenge Heading Into 2027",
    "url": "https://finnhub.io/api/news?id=35ad8b4b163c7e8538511e055f2b6fc82daf5dc69f21eca97be40d2efcb351ce",
-   "tag": "ANT -2.5%"
-  },
-  {
-   "t": 1798574342,
-   "source": "Yahoo",
-   "headline": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals?",
-   "url": "https://finnhub.io/api/news?id=93c8eaebd257ad7d0a0624a1ad2fe7c7bfef33748430292bc2194b71e97e9343",
    "tag": "ANT -2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48629.94,
-   "day": 0.17,
+   "price": 48719.93,
+   "day": 0.19,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.35,
+    "pct": 3.55,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.32,
+    "pct": -18.17,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.96,
+    "pct": -18.81,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.01,
+    "pct": -44.91,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.43,
+    "pct": -44.33,
     "since_listing": false
    }
   },
