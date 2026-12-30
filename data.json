@@ -1,5 +1,5 @@
 {
- "updated": 1798619462,
+ "updated": 1798619649,
  "news": [
   {
    "t": 1798610447,
@@ -30,6 +30,13 @@
    "tag": "ANT -2.5%"
   },
   {
+   "t": 1798592861,
+   "source": "Reuters",
+   "headline": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXczcnVJN3B5cjZwa1ZxaXlubUQya25tcFB2cmplV1RIRjFzUUt4ZXZBUXhGVXJpZDdHc0haT2wyQTNYT1Z2Z1Bqc24xZjAxV0kxTkJydXRka04xNC12dUVadmZDYk1acWlyMlptNzBOR1BoRVROUG9zd1hPQmJfaFJvSlFLLURESERaNGduT0huWDRSRnMzeWEtNTBxNVNsVHR5N1Zwdm5ucmIydjZFczZZWlVBT2c3cHRSbkhkeVI?oc=5",
+   "tag": "Macro"
+  },
+  {
    "t": 1798584023,
    "source": "Yahoo",
    "headline": "Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Would Warren Buffett Buy Anthropic Right Now?",
    "url": "https://finnhub.io/api/news?id=8ccfad71fc01df4f5299c5c30e43c550618576d30bb36d2ee126d629abb21fe0",
-   "tag": "ANT -2.5%"
-  },
-  {
-   "t": 1798578162,
-   "source": "Yahoo",
-   "headline": "Anthropic Faces an Unexpected Challenge Heading Into 2027",
-   "url": "https://finnhub.io/api/news?id=35ad8b4b163c7e8538511e055f2b6fc82daf5dc69f21eca97be40d2efcb351ce",
    "tag": "ANT -2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48700,
-   "day": 0.12,
+   "price": 48653.97,
+   "day": 0.02,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.5,
+    "pct": 3.41,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.2,
+    "pct": -18.28,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.84,
+    "pct": -18.92,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.93,
+    "pct": -44.98,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.35,
+    "pct": -44.4,
     "since_listing": false
    }
   },
