@@ -1,6 +1,20 @@
 {
- "updated": 1798668757,
+ "updated": 1798668944,
  "news": [
+  {
+   "t": 1798666501,
+   "source": "Yahoo",
+   "headline": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
+   "url": "https://finnhub.io/api/news?id=2a26c49ad6def50c5912fc77cbb71bf7e6f74711d3485110656719eb42f52b70",
+   "tag": "NVDA -2.5%"
+  },
+  {
+   "t": 1798663802,
+   "source": "Yahoo",
+   "headline": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
+   "url": "https://finnhub.io/api/news?id=9826779002a1d3eead49748ce218b72157462a8173f749a76e0301522e1c61d9",
+   "tag": "NVDA -2.5%"
+  },
   {
    "t": 1798659796,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Update: Market Chatter: SpaceX Covertly Used Anthropic AI Models to Train Grok",
    "url": "https://finnhub.io/api/news?id=90009896d6321243ad02cf1d5f1298c1ffcbec3d87ccf850da871c547db4850c",
    "tag": "ANT +2.0%"
-  },
-  {
-   "t": 1798653152,
-   "source": "Yahoo",
-   "headline": "\u2018We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,\u2019 Says Elon Musk. NVIDIA Is Down 26% This Year. Here\u2019s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
-   "url": "https://finnhub.io/api/news?id=ac96c2c46defb59443adcfa64ed78a1dbd0272ddd3a015c13cc3bbf7248ac627",
-   "tag": "NVDA -2.9%"
-  },
-  {
-   "t": 1798650677,
-   "source": "Yahoo",
-   "headline": "Broadcom-Oracle Chip Financing Deal May Add Pressure on Nvidia, Wedbush Says",
-   "url": "https://finnhub.io/api/news?id=e0d0a20c001052702547c5cb38f8c80973c6f75dd4ec85bf83e28229be7b7cef",
-   "tag": "NVDA -2.9%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49771.78,
-   "day": 3.41,
+   "price": 49731.35,
+   "day": 3.13,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 5.78,
+    "pct": 5.69,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.4,
+    "pct": -16.47,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.05,
+    "pct": -17.12,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.72,
+    "pct": -43.76,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.12,
+    "pct": -43.17,
     "since_listing": false
    }
   },
