@@ -1,5 +1,5 @@
 {
- "updated": 1798671770,
+ "updated": 1798671957,
  "news": [
   {
    "t": 1798666982,
@@ -30,6 +30,13 @@
    "tag": "ANT +2.0%"
   },
   {
+   "t": 1798661026,
+   "source": "Reuters",
+   "headline": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+   "tag": "Macro"
+  },
+  {
    "t": 1798659796,
    "source": "Reuters",
    "headline": "World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters",
@@ -49,13 +56,6 @@
    "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
    "tag": "Macro"
-  },
-  {
-   "t": 1798657236,
-   "source": "Yahoo",
-   "headline": "Nvidia (NVDA) Rose $39.52 a Share When Jensen Huang Returned as CEO, Then Gave Back $30.12",
-   "url": "https://finnhub.io/api/news?id=e1914fb66aef09961889f5067d5ae4bcb4c4f9230547af213c1fe38a22f944f4",
-   "tag": "NVDA -2.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49671.37,
-   "day": 3.14,
+   "price": 49814.78,
+   "day": 3.39,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 5.57,
+    "pct": 5.87,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.57,
+    "pct": -16.33,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.22,
+    "pct": -16.98,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.83,
+    "pct": -43.67,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.24,
+    "pct": -43.07,
     "since_listing": false
    }
   },
