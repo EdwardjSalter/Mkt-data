@@ -1,6 +1,13 @@
 {
- "updated": 1798605136,
+ "updated": 1798605322,
  "news": [
+  {
+   "t": 1798598835,
+   "source": "Reuters",
+   "headline": "Indian shares seen opening higher on easing crude - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798596666,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals?",
    "url": "https://finnhub.io/api/news?id=93c8eaebd257ad7d0a0624a1ad2fe7c7bfef33748430292bc2194b71e97e9343",
-   "tag": "ANT -2.5%"
-  },
-  {
-   "t": 1798571028,
-   "source": "Yahoo",
-   "headline": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.",
-   "url": "https://finnhub.io/api/news?id=11d9067c87bb79b440cd888b6e228a2b72d720e299b85317bb1fe5e92486dbba",
    "tag": "ANT -2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47947.97,
-   "day": -2.67,
+   "price": 47933.43,
+   "day": -2.6,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 1.9,
+    "pct": 1.87,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.46,
+    "pct": -19.49,
     "since_listing": false
    },
    "6m": {
-    "pct": -20.09,
+    "pct": -20.12,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.78,
+    "pct": -45.8,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.21,
+    "pct": -45.22,
     "since_listing": false
    }
   },
