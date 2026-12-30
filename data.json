@@ -1,6 +1,20 @@
 {
- "updated": 1798640136,
+ "updated": 1798640384,
  "news": [
+  {
+   "t": 1798637137,
+   "source": "Yahoo",
+   "headline": "Anthropic stock technical setup heading into 2027",
+   "url": "https://finnhub.io/api/news?id=67ac7a0b3d7f81a605287f38ce6ce17e6caa03437d0497ccfe04aaeb74350fc5",
+   "tag": "ANT +2.4%"
+  },
+  {
+   "t": 1798636017,
+   "source": "Yahoo",
+   "headline": "About 1 Billion Anthropic Shares Unlock by Feb. 2. Who Buys the Unlocked Shares?",
+   "url": "https://finnhub.io/api/news?id=12425feff9fe1c01786e5b15b3871367d1b4d50ff0d6b7800cc5285b9e6cf905",
+   "tag": "ANT +2.4%"
+  },
   {
    "t": 1798631821,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Indian shares seen opening higher on easing crude - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798596666,
-   "source": "Yahoo",
-   "headline": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth",
-   "url": "https://finnhub.io/api/news?id=fbaffe301925a63abaf3c91a9a8364277229640c71752cbcaabeebd5754aeb61",
-   "tag": "ANT -2.5%"
-  },
-  {
-   "t": 1798595681,
-   "source": "Yahoo",
-   "headline": "Arthur Hayes Calls Anthropic and OpenAI \u201cBad Businesses,\u201d But Won\u2019t Bet Against Them",
-   "url": "https://finnhub.io/api/news?id=bdb04213b20bcd48819192013e5c0a7638a849b357081b8bbea78906c334fdfe",
-   "tag": "ANT -2.5%"
   }
  ],
  "sofr": {
@@ -117,8 +117,8 @@
    "name": "S&P 500",
    "note": "SPY ETF",
    "state": "pre",
-   "price": 737.36,
-   "day": 0.15,
+   "price": 737.28,
+   "day": 0.14,
    "ma": {
     "3_8": {
      "side": "above",
@@ -142,23 +142,23 @@
     }
    },
    "1w": {
-    "pct": 1.19,
+    "pct": 1.18,
     "since_listing": false
    },
    "1m": {
-    "pct": 1.24,
+    "pct": 1.23,
     "since_listing": false
    },
    "6m": {
-    "pct": -1.26,
+    "pct": -1.27,
     "since_listing": false
    },
    "1y": {
-    "pct": 7.2,
+    "pct": 7.19,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.13,
+    "pct": 8.12,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49013.73,
-   "day": 1.53,
+   "price": 48979.09,
+   "day": 1.55,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 4.17,
+    "pct": 4.1,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.67,
+    "pct": -17.73,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.32,
+    "pct": -18.37,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.57,
+    "pct": -44.61,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.99,
+    "pct": -44.03,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 153.57,
-   "day": 2.15,
+   "price": 153.9,
+   "day": 2.37,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 11.4,
+    "pct": 11.64,
     "since_listing": false
    },
    "1m": {
-    "pct": 67.14,
+    "pct": 67.5,
     "since_listing": false
    },
    "6m": {
-    "pct": 58.04,
+    "pct": 58.38,
     "since_listing": true
    },
    "1y": {
-    "pct": 58.04,
+    "pct": 58.38,
     "since_listing": true
    },
    "ytd": {
-    "pct": 58.04,
+    "pct": 58.38,
     "since_listing": true
    }
   },
@@ -652,8 +652,8 @@
  ],
  "pre": {
   "ANT": [
-   153.57,
-   1798639914
+   153.9,
+   1798640396
   ],
   "QQQ": [
    678,
@@ -668,14 +668,13 @@
    1798631131
   ],
   "SPY": [
-   737.36,
-   1798640178
+   737.28,
+   1798640386
   ]
  },
  "ws": {
   "symbols": [
-   "NVDA",
-   "QQQ",
+   "ANT",
    "SPY"
   ],
   "error": null
