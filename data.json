@@ -1,6 +1,20 @@
 {
- "updated": 1798604374,
+ "updated": 1798604561,
  "news": [
+  {
+   "t": 1798596666,
+   "source": "Yahoo",
+   "headline": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth",
+   "url": "https://finnhub.io/api/news?id=fbaffe301925a63abaf3c91a9a8364277229640c71752cbcaabeebd5754aeb61",
+   "tag": "ANT -2.5%"
+  },
+  {
+   "t": 1798595681,
+   "source": "Yahoo",
+   "headline": "Arthur Hayes Calls Anthropic and OpenAI \u201cBad Businesses,\u201d But Won\u2019t Bet Against Them",
+   "url": "https://finnhub.io/api/news?id=bdb04213b20bcd48819192013e5c0a7638a849b357081b8bbea78906c334fdfe",
+   "tag": "ANT -2.5%"
+  },
   {
    "t": 1798584023,
    "source": "Yahoo",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.",
    "url": "https://finnhub.io/api/news?id=11d9067c87bb79b440cd888b6e228a2b72d720e299b85317bb1fe5e92486dbba",
-   "tag": "ANT -2.5%"
-  },
-  {
-   "t": 1798567167,
-   "source": "Yahoo",
-   "headline": "Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism",
-   "url": "https://finnhub.io/api/news?id=8ca447cf33f5f3036b564c3ed5811dd8339ced0b3966298d3f0cc8199e07c3b2",
-   "tag": "ANT -2.5%"
-  },
-  {
-   "t": 1798566773,
-   "source": "Yahoo",
-   "headline": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
-   "url": "https://finnhub.io/api/news?id=477e404a765be68f11cfded2e110c9b61816078e5c1383400149587e362dfdf4",
    "tag": "ANT -2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47978.86,
-   "day": -2.55,
+   "price": 48046.15,
+   "day": -2.34,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 1.97,
+    "pct": 2.11,
     "since_listing": false
    },
    "1m": {
-    "pct": -19.41,
+    "pct": -19.3,
     "since_listing": false
    },
    "6m": {
-    "pct": -20.04,
+    "pct": -19.93,
     "since_listing": false
    },
    "1y": {
-    "pct": -45.74,
+    "pct": -45.67,
     "since_listing": false
    },
    "ytd": {
-    "pct": -45.17,
+    "pct": -45.1,
     "since_listing": false
    }
   },
