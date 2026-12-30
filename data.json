@@ -1,6 +1,34 @@
 {
- "updated": 1798631593,
+ "updated": 1798639876,
  "news": [
+  {
+   "t": 1798631821,
+   "source": "Yahoo",
+   "headline": "Should You Buy Anthropic Stock Before Jan. 5?",
+   "url": "https://finnhub.io/api/news?id=37860b3dce725c32e55e227fa40ff879ba6729860e98a66ec525562e18243c32",
+   "tag": "ANT +2.1%"
+  },
+  {
+   "t": 1798626654,
+   "source": "Yahoo",
+   "headline": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park \u2014 But Crypto Is Set For A \u2018Great Comeback\u2019",
+   "url": "https://finnhub.io/api/news?id=87a74e1c5a8b789c33f44ab04424a54ab120a8cf5205f1c016946935a4802990",
+   "tag": "ANT +2.1%"
+  },
+  {
+   "t": 1798626489,
+   "source": "Reuters",
+   "headline": "World stocks, dollar steady ahead of Fed minutes - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1798626414,
+   "source": "Reuters",
+   "headline": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798610447,
    "source": "Yahoo",
@@ -28,39 +56,11 @@
    "headline": "Arthur Hayes Calls Anthropic and OpenAI \u201cBad Businesses,\u201d But Won\u2019t Bet Against Them",
    "url": "https://finnhub.io/api/news?id=bdb04213b20bcd48819192013e5c0a7638a849b357081b8bbea78906c334fdfe",
    "tag": "ANT -2.5%"
-  },
-  {
-   "t": 1798592861,
-   "source": "Reuters",
-   "headline": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXczcnVJN3B5cjZwa1ZxaXlubUQya25tcFB2cmplV1RIRjFzUUt4ZXZBUXhGVXJpZDdHc0haT2wyQTNYT1Z2Z1Bqc24xZjAxV0kxTkJydXRka04xNC12dUVadmZDYk1acWlyMlptNzBOR1BoRVROUG9zd1hPQmJfaFJvSlFLLURESERaNGduT0huWDRSRnMzeWEtNTBxNVNsVHR5N1Zwdm5ucmIydjZFczZZWlVBT2c3cHRSbkhkeVI?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1798584023,
-   "source": "Yahoo",
-   "headline": "Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst",
-   "url": "https://finnhub.io/api/news?id=b6a368977f58f4801660a20afedca67df0d139ddfb1cfe81e55be1a3c3ce4a7a",
-   "tag": "ANT -2.5%"
-  },
-  {
-   "t": 1798583599,
-   "source": "Reuters",
-   "headline": "Oil prices dip despite Gulf tanker attacks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1798581002,
-   "source": "Yahoo",
-   "headline": "Would Warren Buffett Buy Anthropic Right Now?",
-   "url": "https://finnhub.io/api/news?id=8ccfad71fc01df4f5299c5c30e43c550618576d30bb36d2ee126d629abb21fe0",
-   "tag": "ANT -2.5%"
   }
  ],
  "sofr": {
-  "rate": 4.22,
-  "date": "2026-12-28"
+  "rate": 4.21,
+  "date": "2026-12-29"
  },
  "session": "pre",
  "rows": [
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 48700,
-   "day": 0.85,
+   "price": 48815.15,
+   "day": 1.04,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.5,
+    "pct": 3.75,
     "since_listing": false
    },
    "1m": {
-    "pct": -18.2,
+    "pct": -18.01,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.84,
+    "pct": -18.65,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.93,
+    "pct": -44.8,
     "since_listing": false
    },
    "ytd": {
-    "pct": -44.35,
+    "pct": -44.22,
     "since_listing": false
    }
   },
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 153.25,
-   "day": 1.94,
+   "price": 153.57,
+   "day": 2.15,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 11.17,
+    "pct": 11.4,
     "since_listing": false
    },
    "1m": {
-    "pct": 66.79,
+    "pct": 67.14,
     "since_listing": false
    },
    "6m": {
-    "pct": 57.71,
+    "pct": 58.04,
     "since_listing": true
    },
    "1y": {
-    "pct": 57.71,
+    "pct": 58.04,
     "since_listing": true
    },
    "ytd": {
-    "pct": 57.71,
+    "pct": 58.04,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 140.51,
-   "day": 0.29,
+   "price": 141.16,
+   "day": 0.75,
    "ma": {
     "3_8": {
      "side": "above",
@@ -629,39 +629,39 @@
     }
    },
    "1w": {
-    "pct": 4.14,
+    "pct": 4.62,
     "since_listing": false
    },
    "1m": {
-    "pct": -6.63,
+    "pct": -6.2,
     "since_listing": false
    },
    "6m": {
-    "pct": -29.78,
+    "pct": -29.45,
     "since_listing": false
    },
    "1y": {
-    "pct": -25.35,
+    "pct": -25.0,
     "since_listing": false
    },
    "ytd": {
-    "pct": -24.66,
+    "pct": -24.31,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "ANT": [
-   153.25,
-   1798628133
+   153.57,
+   1798639914
   ],
   "QQQ": [
    677.37,
    1798631651
   ],
   "NVDA": [
-   140.51,
-   1798630650
+   141.16,
+   1798639932
   ],
   "GLD": [
    324.06,
@@ -670,7 +670,8 @@
  },
  "ws": {
   "symbols": [
-   "QQQ"
+   "ANT",
+   "NVDA"
   ],
   "error": null
  },
