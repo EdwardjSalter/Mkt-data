@@ -1,6 +1,13 @@
 {
- "updated": 1798691537,
+ "updated": 1798691723,
  "news": [
+  {
+   "t": 1798688635,
+   "source": "Reuters",
+   "headline": "Gold heads for worst year since 2013 as rate hikes dim its shine - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798687202,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
    "url": "https://finnhub.io/api/news?id=228c35944d9fcf22dad109b02b536442768a99832b2a93067b63a6dd86f9fca6",
    "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798677106,
-   "source": "Yahoo",
-   "headline": "Aggressive: Hold AI Labs Liable \u201cfor the Rules They Are Already Breaking,\u201d Demands Bill Gurley. Anthropic Is First Up",
-   "url": "https://finnhub.io/api/news?id=0045515c00b8ec6da83c73b365a78dc49869b2a602440dfe56a99ac167772f85",
-   "tag": "ANT +2.0%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51181.03,
-   "day": 6.74,
+   "price": 51235.28,
+   "day": 6.89,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.87,
+    "pct": 3.98,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.16,
+    "pct": -14.07,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.76,
+    "pct": -16.67,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.51,
+    "pct": -41.45,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.51,
+    "pct": -41.45,
     "since_listing": false
    }
   },
