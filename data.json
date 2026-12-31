@@ -1,6 +1,20 @@
 {
- "updated": 1798697535,
+ "updated": 1798697721,
  "news": [
+  {
+   "t": 1798694988,
+   "source": "Yahoo",
+   "headline": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down \u2014 So Why Are Investors Still Worried?",
+   "url": "https://finnhub.io/api/news?id=abbcca34f88fa82fb4a6a405fbf252a1c76da84d2006201877d2cc0457c8b69e",
+   "tag": "NVDA -2.5%"
+  },
+  {
+   "t": 1798692211,
+   "source": "Yahoo",
+   "headline": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis \u2014 Sees AI\u2019s \u2018Most Underappreciated\u2019 Trade Taking Off",
+   "url": "https://finnhub.io/api/news?id=81cc969f75e9de766e1567c91baea2b5bcb5e2a2c22a345c9b99f940bb970b05",
+   "tag": "NVDA -2.5%"
+  },
   {
    "t": 1798691712,
    "source": "Reuters",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia-linked stock hits 52-week high despite declining revenue",
    "url": "https://finnhub.io/api/news?id=7a6e31575d27b2d6681cc37190fe4c336f4ed22c17bda87c1018000b2d59a7de",
-   "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798680911,
-   "source": "Yahoo",
-   "headline": "Anthropic 'Avoided Being Compromised' This Week, Says CEO Dario Amodei: 'Making Security Its Top Priority in the New Year'",
-   "url": "https://finnhub.io/api/news?id=8799da711585a38584a80e9d87e01905640bd866ddd8c70355f77ff04ea50bc6",
-   "tag": "ANT +2.0%"
-  },
-  {
-   "t": 1798679364,
-   "source": "Yahoo",
-   "headline": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
-   "url": "https://finnhub.io/api/news?id=228c35944d9fcf22dad109b02b536442768a99832b2a93067b63a6dd86f9fca6",
    "tag": "NVDA -2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51286.97,
-   "day": 5.19,
+   "price": 51340.18,
+   "day": 5.4,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 4.08,
+    "pct": 4.19,
     "since_listing": false
    },
    "1m": {
-    "pct": -13.98,
+    "pct": -13.89,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.59,
+    "pct": -16.5,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.39,
+    "pct": -41.33,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.39,
+    "pct": -41.33,
     "since_listing": false
    }
   },
