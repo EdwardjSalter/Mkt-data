@@ -1,5 +1,5 @@
 {
- "updated": 1798751409,
+ "updated": 1798751596,
  "news": [
   {
    "t": 1798747395,
@@ -117,7 +117,7 @@
    "name": "S&P 500",
    "note": "SPY ETF",
    "state": "closed",
-   "price": 723.38,
+   "price": 723.41,
    "day": null,
    "ma": {
     "3_8": {
@@ -142,7 +142,7 @@
     }
    },
    "1w": {
-    "pct": -2.28,
+    "pct": -2.27,
     "since_listing": false
    },
    "1m": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49207.99,
-   "day": 1.92,
+   "price": 49214.88,
+   "day": 1.68,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.14,
+    "pct": -0.12,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.47,
+    "pct": -17.46,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.97,
+    "pct": -19.96,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.77,
+    "pct": -43.76,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.77,
+    "pct": -43.76,
     "since_listing": false
    }
   },
