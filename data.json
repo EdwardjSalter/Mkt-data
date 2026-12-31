@@ -1,6 +1,13 @@
 {
- "updated": 1798723949,
+ "updated": 1798724195,
  "news": [
+  {
+   "t": 1798719391,
+   "source": "Reuters",
+   "headline": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798717054,
    "source": "Reuters",
@@ -9,17 +16,17 @@
    "tag": "Macro"
   },
   {
-   "t": 1798716304,
-   "source": "Reuters",
-   "headline": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-   "tag": "Macro"
-  },
-  {
    "t": 1798715296,
    "source": "Reuters",
    "headline": "Fed tightening sets gold for worst year since 2013 - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1798713248,
+   "source": "Reuters",
+   "headline": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
    "tag": "Macro"
   },
   {
@@ -49,13 +56,6 @@
    "headline": "Nvidia's Business Strength, Trump Support And Mounting Probes \u2014 Wall Street's 2027 Price Targets Show A 167% Chasm",
    "url": "https://finnhub.io/api/news?id=8b35afc3b40509a0601312903a58bc0595aae47c1cc322194c75667144a25ced",
    "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798704791,
-   "source": "Reuters",
-   "headline": "Reaction to US imposing import tariffs on refined copper - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -68,8 +68,8 @@
    "name": "Nasdaq 100",
    "note": "QQQ ETF",
    "state": "pre",
-   "price": 665.66,
-   "day": -0.59,
+   "price": 666.26,
+   "day": -0.5,
    "ma": {
     "3_8": {
      "side": "below",
@@ -93,23 +93,23 @@
     }
    },
    "1w": {
-    "pct": -1.72,
+    "pct": -1.63,
     "since_listing": false
    },
    "1m": {
-    "pct": 1.14,
+    "pct": 1.23,
     "since_listing": false
    },
    "6m": {
-    "pct": -8.21,
+    "pct": -8.12,
     "since_listing": false
    },
    "1y": {
-    "pct": 7.46,
+    "pct": 7.56,
     "since_listing": false
    },
    "ytd": {
-    "pct": 8.36,
+    "pct": 8.46,
     "since_listing": false
    }
   },
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 50886.06,
-   "day": 4.64,
+   "price": 50882.95,
+   "day": 4.61,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,11 +338,11 @@
     }
    },
    "1w": {
-    "pct": 3.27,
+    "pct": 3.26,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.65,
+    "pct": -14.66,
     "since_listing": false
    },
    "6m": {
@@ -656,8 +656,8 @@
    1798724007
   ],
   "QQQ": [
-   665.66,
-   1798723993
+   666.26,
+   1798724211
   ],
   "GLD": [
    325.33,
@@ -678,7 +678,6 @@
  },
  "ws": {
   "symbols": [
-   "NVDA",
    "QQQ"
   ],
   "error": null
