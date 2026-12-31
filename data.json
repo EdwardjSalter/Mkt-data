@@ -1,12 +1,26 @@
 {
- "updated": 1798750848,
+ "updated": 1798751035,
  "news": [
+  {
+   "t": 1798747395,
+   "source": "Reuters",
+   "headline": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798746151,
    "source": "Yahoo",
    "headline": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
    "url": "https://finnhub.io/api/news?id=2eb1a8a97746a7ab4d23cb51691791f986995d90ae3bd759716c66226500d66f",
    "tag": "ANT -5.7%"
+  },
+  {
+   "t": 1798744848,
+   "source": "Reuters",
+   "headline": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+   "tag": "Macro"
   },
   {
    "t": 1798743780,
@@ -37,25 +51,11 @@
    "tag": "Macro"
   },
   {
-   "t": 1798736316,
-   "source": "Reuters",
-   "headline": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-   "tag": "Macro"
-  },
-  {
    "t": 1798736278,
    "source": "Yahoo",
    "headline": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot",
    "url": "https://finnhub.io/api/news?id=bfe29dd508665ed8a59773c69418858c95e88d2974999c6d4e3c774e0f20e8c4",
    "tag": "ANT -6.0%"
-  },
-  {
-   "t": 1798732277,
-   "source": "Yahoo",
-   "headline": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
-   "url": "https://finnhub.io/api/news?id=f3887e8afdcb3d6b299aa146ac5b30f7c13a6968146c3bfcad012d6e28ec8ff3",
-   "tag": "ANT -6.1%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49305.18,
-   "day": 2.2,
+   "price": 49293.58,
+   "day": 2.19,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 0.06,
+    "pct": 0.04,
     "since_listing": false
    },
    "1m": {
-    "pct": -17.3,
+    "pct": -17.32,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.81,
+    "pct": -19.83,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.66,
+    "pct": -43.67,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.66,
+    "pct": -43.67,
     "since_listing": false
    }
   },
