@@ -1,6 +1,13 @@
 {
- "updated": 1798725674,
+ "updated": 1798725920,
  "news": [
+  {
+   "t": 1798720996,
+   "source": "Reuters",
+   "headline": "Fed tightening sets gold for worst year since 2013 - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798719391,
    "source": "Reuters",
@@ -13,13 +20,6 @@
    "source": "Reuters",
    "headline": "Oil prices up 6% after report that US is weighing new Iran strikes - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1798715296,
-   "source": "Reuters",
-   "headline": "Fed tightening sets gold for worst year since 2013 - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
    "tag": "Macro"
   },
   {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51028.11,
-   "day": 4.53,
+   "price": 50933.47,
+   "day": 4.38,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.56,
+    "pct": 3.36,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.41,
+    "pct": -14.57,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.01,
+    "pct": -17.16,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.69,
+    "pct": -41.8,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.69,
+    "pct": -41.8,
     "since_listing": false
    }
   },
@@ -681,11 +681,7 @@
   ]
  },
  "ws": {
-  "symbols": [
-   "ANT",
-   "NVDA",
-   "QQQ"
-  ],
+  "symbols": [],
   "error": null
  },
  "errors": []
