@@ -1,6 +1,20 @@
 {
- "updated": 1798676274,
+ "updated": 1798676461,
  "news": [
+  {
+   "t": 1798672510,
+   "source": "Yahoo",
+   "headline": "Google Could Match Nvidia's AI Chip Production in 2027",
+   "url": "https://finnhub.io/api/news?id=96259c04d275d1b48b344965929e3c1c2f17cd63a65ee6c0cd3e3a0d5507c71e",
+   "tag": "NVDA -2.5%"
+  },
+  {
+   "t": 1798672405,
+   "source": "Yahoo",
+   "headline": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
+   "url": "https://finnhub.io/api/news?id=2b0e6f2d1f5bc863d7f37c6716196b4e9739b0251d2c61e5520089a173d9fd85",
+   "tag": "NVDA -2.5%"
+  },
   {
    "t": 1798668296,
    "source": "Reuters",
@@ -41,20 +55,6 @@
    "source": "Reuters",
    "headline": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength - Reuters",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1798659720,
-   "source": "Yahoo",
-   "headline": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
-   "url": "https://finnhub.io/api/news?id=416d076c88179cc0bcde90d339a0981b4267525fcd4f0d0d45982e084e027d41",
-   "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798658000,
-   "source": "CNBC",
-   "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
    "tag": "Macro"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 50118.37,
-   "day": 4.3,
+   "price": 50208.68,
+   "day": 4.37,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 1.71,
+    "pct": 1.89,
     "since_listing": false
    },
    "1m": {
-    "pct": -15.94,
+    "pct": -15.79,
     "since_listing": false
    },
    "6m": {
-    "pct": -18.49,
+    "pct": -18.34,
     "since_listing": false
    },
    "1y": {
-    "pct": -42.73,
+    "pct": -42.62,
     "since_listing": false
    },
    "ytd": {
-    "pct": -42.73,
+    "pct": -42.62,
     "since_listing": false
    }
   },
