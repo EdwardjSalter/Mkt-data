@@ -1,6 +1,13 @@
 {
- "updated": 1798695102,
+ "updated": 1798695288,
  "news": [
+  {
+   "t": 1798691712,
+   "source": "Reuters",
+   "headline": "Oil prices up nearly 4% following report that US is weighing new Iran strikes - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798688635,
    "source": "Reuters",
@@ -28,13 +35,6 @@
    "headline": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
    "url": "https://finnhub.io/api/news?id=25ec7cd0e5e1db9d604d5ee3c26b402fdc8192acd0203d16c3c784574aea5fc5",
    "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798682723,
-   "source": "Reuters",
-   "headline": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1798681020,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51177.29,
-   "day": 5.14,
+   "price": 51220,
+   "day": 5.41,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.86,
+    "pct": 3.95,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.16,
+    "pct": -14.09,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.76,
+    "pct": -16.7,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.52,
+    "pct": -41.47,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.52,
+    "pct": -41.47,
     "since_listing": false
    }
   },
