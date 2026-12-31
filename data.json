@@ -1,6 +1,13 @@
 {
- "updated": 1798689661,
+ "updated": 1798689847,
  "news": [
+  {
+   "t": 1798682723,
+   "source": "Reuters",
+   "headline": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798681020,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
    "url": "https://finnhub.io/api/news?id=2b0e6f2d1f5bc863d7f37c6716196b4e9739b0251d2c61e5520089a173d9fd85",
    "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798671029,
-   "source": "Yahoo",
-   "headline": "Opinion: Anthropic \u201cIs Going to Be Worth More\u201d Than OpenAI, per Scott Galloway. Microsoft Holds the Weaker Stake",
-   "url": "https://finnhub.io/api/news?id=52fcc83138300bcb616fbbe4db99abdb0fa519901302ac09d167d46c52fa3458",
-   "tag": "ANT +2.0%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51169.1,
-   "day": 6.82,
+   "price": 51247.02,
+   "day": 7.15,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.84,
+    "pct": 4.0,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.18,
+    "pct": -14.05,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.78,
+    "pct": -16.65,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.53,
+    "pct": -41.44,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.53,
+    "pct": -41.44,
     "since_listing": false
    }
   },
