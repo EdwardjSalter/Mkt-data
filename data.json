@@ -1,6 +1,13 @@
 {
- "updated": 1798677592,
+ "updated": 1798677779,
  "news": [
+  {
+   "t": 1798674680,
+   "source": "Yahoo",
+   "headline": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
+   "url": "https://finnhub.io/api/news?id=e1b005e9f058aae1720fd0de3e1f14d597f39e49ebb9eb6efe5fe83996f59be7",
+   "tag": "NVDA -2.5%"
+  },
   {
    "t": 1798672620,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
    "url": "https://finnhub.io/api/news?id=2a26c49ad6def50c5912fc77cbb71bf7e6f74711d3485110656719eb42f52b70",
-   "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798663802,
-   "source": "Yahoo",
-   "headline": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
-   "url": "https://finnhub.io/api/news?id=9826779002a1d3eead49748ce218b72157462a8173f749a76e0301522e1c61d9",
    "tag": "NVDA -2.5%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 50694.1,
-   "day": 5.34,
+   "price": 50889.69,
+   "day": 5.61,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 2.88,
+    "pct": 3.27,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.97,
+    "pct": -14.65,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.55,
+    "pct": -17.23,
     "since_listing": false
    },
    "1y": {
-    "pct": -42.07,
+    "pct": -41.85,
     "since_listing": false
    },
    "ytd": {
-    "pct": -42.07,
+    "pct": -41.85,
     "since_listing": false
    }
   },
