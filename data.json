@@ -1,5 +1,5 @@
 {
- "updated": 1798697921,
+ "updated": 1798698107,
  "news": [
   {
    "t": 1798694988,
@@ -16,11 +16,25 @@
    "tag": "NVDA -2.5%"
   },
   {
+   "t": 1798691779,
+   "source": "Yahoo",
+   "headline": "After Spyware Debacle, Anthropic Makes Security Top Priority For 2027 \u2014 Bats For Legislation",
+   "url": "https://finnhub.io/api/news?id=f35f0dda1ee22c9976c0a5eb7ddb1b862235baa5b413f6097c4cc42e6854d2d3",
+   "tag": "ANT +2.0%"
+  },
+  {
    "t": 1798691712,
    "source": "Reuters",
    "headline": "Oil prices up nearly 4% following report that US is weighing new Iran strikes - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
    "tag": "Macro"
+  },
+  {
+   "t": 1798690624,
+   "source": "Yahoo",
+   "headline": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says \u2018Anthropic Needs SpaceX Right Now\u2019 \u2014 \u2018This Is Like China, US, Rare Earths And Chips\u2019",
+   "url": "https://finnhub.io/api/news?id=2b6f6d4ef19bacd802349afd537375ab0fbf9609436e7a9d4e9de0e07c21a960",
+   "tag": "ANT +2.0%"
   },
   {
    "t": 1798688635,
@@ -42,20 +56,6 @@
    "headline": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
    "url": "https://finnhub.io/api/news?id=44d791c919af3c7106f347b71ac73d5c571881d18c17a8612162ef28b8fe5861",
    "tag": "ANT +2.0%"
-  },
-  {
-   "t": 1798684382,
-   "source": "Yahoo",
-   "headline": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
-   "url": "https://finnhub.io/api/news?id=25ec7cd0e5e1db9d604d5ee3c26b402fdc8192acd0203d16c3c784574aea5fc5",
-   "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798681020,
-   "source": "Yahoo",
-   "headline": "Nvidia-linked stock hits 52-week high despite declining revenue",
-   "url": "https://finnhub.io/api/news?id=7a6e31575d27b2d6681cc37190fe4c336f4ed22c17bda87c1018000b2d59a7de",
-   "tag": "NVDA -2.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51238.01,
-   "day": 5.1,
+   "price": 51172.82,
+   "day": 4.89,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.98,
+    "pct": 3.85,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.06,
+    "pct": -14.17,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.67,
+    "pct": -16.77,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.45,
+    "pct": -41.52,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.45,
+    "pct": -41.52,
     "since_listing": false
    }
   },
