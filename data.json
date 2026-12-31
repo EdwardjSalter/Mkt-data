@@ -1,5 +1,5 @@
 {
- "updated": 1798690792,
+ "updated": 1798690978,
  "news": [
   {
    "t": 1798687202,
@@ -7,6 +7,13 @@
    "headline": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
    "url": "https://finnhub.io/api/news?id=2f8b92fa70dfd4c5c6d4dfdedc8f81c4678a8c8eb5f5bd6e9487e361b43fe233",
    "tag": "NVDA -2.5%"
+  },
+  {
+   "t": 1798685041,
+   "source": "Yahoo",
+   "headline": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
+   "url": "https://finnhub.io/api/news?id=44d791c919af3c7106f347b71ac73d5c571881d18c17a8612162ef28b8fe5861",
+   "tag": "ANT +2.0%"
   },
   {
    "t": 1798684382,
@@ -30,6 +37,13 @@
    "tag": "NVDA -2.5%"
   },
   {
+   "t": 1798680911,
+   "source": "Yahoo",
+   "headline": "Anthropic 'Avoided Being Compromised' This Week, Says CEO Dario Amodei: 'Making Security Its Top Priority in the New Year'",
+   "url": "https://finnhub.io/api/news?id=8799da711585a38584a80e9d87e01905640bd866ddd8c70355f77ff04ea50bc6",
+   "tag": "ANT +2.0%"
+  },
+  {
    "t": 1798679364,
    "source": "Yahoo",
    "headline": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "Aggressive: Hold AI Labs Liable \u201cfor the Rules They Are Already Breaking,\u201d Demands Bill Gurley. Anthropic Is First Up",
    "url": "https://finnhub.io/api/news?id=0045515c00b8ec6da83c73b365a78dc49869b2a602440dfe56a99ac167772f85",
-   "tag": "ANT +2.0%"
-  },
-  {
-   "t": 1798674680,
-   "source": "Yahoo",
-   "headline": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
-   "url": "https://finnhub.io/api/news?id=e1b005e9f058aae1720fd0de3e1f14d597f39e49ebb9eb6efe5fe83996f59be7",
-   "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798672620,
-   "source": "Yahoo",
-   "headline": "Anthropic scrambles to win back trust after Claude app test",
-   "url": "https://finnhub.io/api/news?id=2e0ea9aa51f0c92fdc94522d07cef5d57f2060e27eaeb8d55c8514a7a69335a4",
    "tag": "ANT +2.0%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51311.33,
-   "day": 6.92,
+   "price": 51339.82,
+   "day": 6.86,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 4.13,
+    "pct": 4.19,
     "since_listing": false
    },
    "1m": {
-    "pct": -13.94,
+    "pct": -13.89,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.55,
+    "pct": -16.5,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.36,
+    "pct": -41.33,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.36,
+    "pct": -41.33,
     "since_listing": false
    }
   },
