@@ -1,5 +1,5 @@
 {
- "updated": 1798706009,
+ "updated": 1798706195,
  "news": [
   {
    "t": 1798704128,
@@ -7,6 +7,13 @@
    "headline": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT\u2013 GEV, PANW, PEP Draw Downgrades",
    "url": "https://finnhub.io/api/news?id=29f019ff13bed8ccc0bbc91168e46da94418c3d442551dd07face3a7c6bd9e7c",
    "tag": "ANT +2.0%"
+  },
+  {
+   "t": 1798702923,
+   "source": "Reuters",
+   "headline": "Oil prices up over 4% after report that US is weighing new Iran strikes - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+   "tag": "Macro"
   },
   {
    "t": 1798701967,
@@ -49,13 +56,6 @@
    "headline": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis \u2014 Sees AI\u2019s \u2018Most Underappreciated\u2019 Trade Taking Off",
    "url": "https://finnhub.io/api/news?id=81cc969f75e9de766e1567c91baea2b5bcb5e2a2c22a345c9b99f940bb970b05",
    "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798691779,
-   "source": "Yahoo",
-   "headline": "After Spyware Debacle, Anthropic Makes Security Top Priority For 2027 \u2014 Bats For Legislation",
-   "url": "https://finnhub.io/api/news?id=f35f0dda1ee22c9976c0a5eb7ddb1b862235baa5b413f6097c4cc42e6854d2d3",
-   "tag": "ANT +2.0%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51140.37,
-   "day": 5.11,
+   "price": 51151.69,
+   "day": 4.99,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.78,
+    "pct": 3.81,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.23,
+    "pct": -14.21,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.82,
+    "pct": -16.81,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.56,
+    "pct": -41.55,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.56,
+    "pct": -41.55,
     "since_listing": false
    }
   },
