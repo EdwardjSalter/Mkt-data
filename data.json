@@ -1,6 +1,20 @@
 {
- "updated": 1798690419,
+ "updated": 1798690605,
  "news": [
+  {
+   "t": 1798687202,
+   "source": "Yahoo",
+   "headline": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
+   "url": "https://finnhub.io/api/news?id=2f8b92fa70dfd4c5c6d4dfdedc8f81c4678a8c8eb5f5bd6e9487e361b43fe233",
+   "tag": "NVDA -2.5%"
+  },
+  {
+   "t": 1798684382,
+   "source": "Yahoo",
+   "headline": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+   "url": "https://finnhub.io/api/news?id=25ec7cd0e5e1db9d604d5ee3c26b402fdc8192acd0203d16c3c784574aea5fc5",
+   "tag": "NVDA -2.5%"
+  },
   {
    "t": 1798682723,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Anthropic scrambles to win back trust after Claude app test",
    "url": "https://finnhub.io/api/news?id=2e0ea9aa51f0c92fdc94522d07cef5d57f2060e27eaeb8d55c8514a7a69335a4",
    "tag": "ANT +2.0%"
-  },
-  {
-   "t": 1798672510,
-   "source": "Yahoo",
-   "headline": "Google Could Match Nvidia's AI Chip Production in 2027",
-   "url": "https://finnhub.io/api/news?id=96259c04d275d1b48b344965929e3c1c2f17cd63a65ee6c0cd3e3a0d5507c71e",
-   "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798672405,
-   "source": "Yahoo",
-   "headline": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
-   "url": "https://finnhub.io/api/news?id=2b0e6f2d1f5bc863d7f37c6716196b4e9739b0251d2c61e5520089a173d9fd85",
-   "tag": "NVDA -2.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51234.1,
-   "day": 7.14,
+   "price": 51287.32,
+   "day": 6.92,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.97,
+    "pct": 4.08,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.07,
+    "pct": -13.98,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.67,
+    "pct": -16.59,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.45,
+    "pct": -41.39,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.45,
+    "pct": -41.39,
     "since_listing": false
    }
   },
