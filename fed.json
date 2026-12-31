@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:28:48+00:00",
+ "updated": "2026-12-31T06:00:21+00:00",
  "trade_date": "31 Dec 2026",
  "base": {
   "rate": 4.14,
@@ -55,9 +55,9 @@
   "month": "Mar 28",
   "q": "Mar\u2013Jun 28",
   "price": 95.305,
-  "prior": null,
+  "prior": 95.355,
   "rate": 4.695,
-  "chg": 0.0,
+  "chg": -0.05,
   "traded": true
  },
  "peak": {
