@@ -1,6 +1,20 @@
 {
- "updated": 1798716516,
+ "updated": 1798716762,
  "news": [
+  {
+   "t": 1798715296,
+   "source": "Reuters",
+   "headline": "Fed tightening sets gold for worst year since 2013 - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "tag": "Macro"
+  },
+  {
+   "t": 1798714396,
+   "source": "Reuters",
+   "headline": "Oil prices up 6% after report that US is weighing new Iran strikes - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798709161,
    "source": "Yahoo",
@@ -14,20 +28,6 @@
    "headline": "Market Chatter: Anthropic Targeted in Hacking Attack Similar to Google",
    "url": "https://finnhub.io/api/news?id=95192400975ae35ab393214e1b206a8e8fb295ef51c33a3b66842712b7f72a6d",
    "tag": "ANT +2.0%"
-  },
-  {
-   "t": 1798708935,
-   "source": "Reuters",
-   "headline": "Fed tightening sets gold for worst year since 2013 - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1798707971,
-   "source": "Reuters",
-   "headline": "Oil prices up 5% after report that US is weighing new Iran strikes - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-   "tag": "Macro"
   },
   {
    "t": 1798707482,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51027.05,
-   "day": 4.32,
+   "price": 51082.44,
+   "day": 4.41,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.55,
+    "pct": 3.67,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.42,
+    "pct": -14.32,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.01,
+    "pct": -16.92,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.69,
+    "pct": -41.63,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.69,
+    "pct": -41.63,
     "since_listing": false
    }
   },
