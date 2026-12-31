@@ -1,6 +1,20 @@
 {
- "updated": 1798683243,
+ "updated": 1798683429,
  "news": [
+  {
+   "t": 1798681020,
+   "source": "Yahoo",
+   "headline": "Nvidia-linked stock hits 52-week high despite declining revenue",
+   "url": "https://finnhub.io/api/news?id=7a6e31575d27b2d6681cc37190fe4c336f4ed22c17bda87c1018000b2d59a7de",
+   "tag": "NVDA -2.5%"
+  },
+  {
+   "t": 1798679364,
+   "source": "Yahoo",
+   "headline": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
+   "url": "https://finnhub.io/api/news?id=228c35944d9fcf22dad109b02b536442768a99832b2a93067b63a6dd86f9fca6",
+   "tag": "NVDA -2.5%"
+  },
   {
    "t": 1798674680,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798666982,
-   "source": "Yahoo",
-   "headline": "Anthropic Is Betting Nearly $901 Billion On AI Demand. But Its Own Tracking Tool Could Give Banks A Reason To Think Twice.",
-   "url": "https://finnhub.io/api/news?id=e6e667cfc03ec0494ec82a20be3dbdc1e33df99d7d5e58d87257e5bd0a7abc32",
-   "tag": "ANT +2.0%"
-  },
-  {
-   "t": 1798666501,
-   "source": "Yahoo",
-   "headline": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
-   "url": "https://finnhub.io/api/news?id=2a26c49ad6def50c5912fc77cbb71bf7e6f74711d3485110656719eb42f52b70",
-   "tag": "NVDA -2.5%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 50828.94,
-   "day": 5.44,
+   "price": 50920.61,
+   "day": 5.54,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.15,
+    "pct": 3.34,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.75,
+    "pct": -14.59,
     "since_listing": false
    },
    "6m": {
-    "pct": -17.33,
+    "pct": -17.18,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.92,
+    "pct": -41.81,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.92,
+    "pct": -41.81,
     "since_listing": false
    }
   },
