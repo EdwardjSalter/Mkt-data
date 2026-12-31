@@ -1,5 +1,5 @@
 {
- "updated": 1798704691,
+ "updated": 1798704877,
  "news": [
   {
    "t": 1798701967,
@@ -7,6 +7,20 @@
    "headline": "Gold heads for worst year since 2013 as rate hikes dim shine - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
    "tag": "Macro"
+  },
+  {
+   "t": 1798698181,
+   "source": "Yahoo",
+   "headline": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.",
+   "url": "https://finnhub.io/api/news?id=8eae2eba5aa2857a8590de60c1c0f5b844abd9b2e3aea3ceb884d6f1629c63c3",
+   "tag": "NVDA -2.5%"
+  },
+  {
+   "t": 1798697601,
+   "source": "Yahoo",
+   "headline": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+   "url": "https://finnhub.io/api/news?id=b400f2fb3a1d970f2d7d5623bb2a59a5a7d73d34bd835d9e0d14d899927b1262",
+   "tag": "NVDA -2.5%"
   },
   {
    "t": 1798694988,
@@ -41,20 +55,6 @@
    "source": "Yahoo",
    "headline": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says \u2018Anthropic Needs SpaceX Right Now\u2019 \u2014 \u2018This Is Like China, US, Rare Earths And Chips\u2019",
    "url": "https://finnhub.io/api/news?id=2b6f6d4ef19bacd802349afd537375ab0fbf9609436e7a9d4e9de0e07c21a960",
-   "tag": "ANT +2.0%"
-  },
-  {
-   "t": 1798687202,
-   "source": "Yahoo",
-   "headline": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
-   "url": "https://finnhub.io/api/news?id=2f8b92fa70dfd4c5c6d4dfdedc8f81c4678a8c8eb5f5bd6e9487e361b43fe233",
-   "tag": "NVDA -2.5%"
-  },
-  {
-   "t": 1798685041,
-   "source": "Yahoo",
-   "headline": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
-   "url": "https://finnhub.io/api/news?id=44d791c919af3c7106f347b71ac73d5c571881d18c17a8612162ef28b8fe5861",
    "tag": "ANT +2.0%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51081.01,
-   "day": 5.18,
+   "price": 51073.42,
+   "day": 5.08,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 3.66,
+    "pct": 3.65,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.33,
+    "pct": -14.34,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.92,
+    "pct": -16.93,
     "since_listing": false
    },
    "1y": {
-    "pct": -41.63,
+    "pct": -41.64,
     "since_listing": false
    },
    "ytd": {
-    "pct": -41.63,
+    "pct": -41.64,
     "since_listing": false
    }
   },
