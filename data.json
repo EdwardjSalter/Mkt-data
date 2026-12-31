@@ -1,5 +1,5 @@
 {
- "updated": 1798717748,
+ "updated": 1798717994,
  "news": [
   {
    "t": 1798715296,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51066.24,
-   "day": 4.77,
+   "price": 51069.76,
+   "day": 4.87,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,15 +338,15 @@
     }
    },
    "1w": {
-    "pct": 3.63,
+    "pct": 3.64,
     "since_listing": false
    },
    "1m": {
-    "pct": -14.35,
+    "pct": -14.34,
     "since_listing": false
    },
    "6m": {
-    "pct": -16.95,
+    "pct": -16.94,
     "since_listing": false
    },
    "1y": {
@@ -563,8 +563,8 @@
    "name": "ANT",
    "note": "Anthropic",
    "state": "pre",
-   "price": 153.45,
-   "day": 0.05,
+   "price": 153.04,
+   "day": -0.22,
    "ma": {
     "3_8": {
      "side": "above",
@@ -580,23 +580,23 @@
     "50_200": null
    },
    "1w": {
-    "pct": 0.33,
+    "pct": 0.07,
     "since_listing": false
    },
    "1m": {
-    "pct": 44.15,
+    "pct": 43.77,
     "since_listing": false
    },
    "6m": {
-    "pct": 57.92,
+    "pct": 57.5,
     "since_listing": true
    },
    "1y": {
-    "pct": 57.92,
+    "pct": 57.5,
     "since_listing": true
    },
    "ytd": {
-    "pct": 57.92,
+    "pct": 57.5,
     "since_listing": true
    }
   },
@@ -604,8 +604,8 @@
    "name": "NVDA",
    "note": "Nvidia",
    "state": "pre",
-   "price": 135.64,
-   "day": -0.75,
+   "price": 135.67,
+   "day": -0.73,
    "ma": {
     "3_8": {
      "side": "below",
@@ -629,31 +629,31 @@
     }
    },
    "1w": {
-    "pct": -3.69,
+    "pct": -3.67,
     "since_listing": false
    },
    "1m": {
-    "pct": -11.08,
+    "pct": -11.07,
     "since_listing": false
    },
    "6m": {
-    "pct": -31.35,
+    "pct": -31.33,
     "since_listing": false
    },
    "1y": {
-    "pct": -27.67,
+    "pct": -27.66,
     "since_listing": false
    },
    "ytd": {
-    "pct": -27.27,
+    "pct": -27.25,
     "since_listing": false
    }
   }
  ],
  "pre": {
   "NVDA": [
-   135.64,
-   1798714570
+   135.67,
+   1798718048
   ],
   "QQQ": [
    668.09,
@@ -664,13 +664,14 @@
    1798717040
   ],
   "ANT": [
-   153.45,
-   1798717766
+   153.04,
+   1798718030
   ]
  },
  "ws": {
   "symbols": [
-   "ANT"
+   "ANT",
+   "NVDA"
   ],
   "error": null
  },
