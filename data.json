@@ -1,5 +1,5 @@
 {
- "updated": 1798718995,
+ "updated": 1798719241,
  "news": [
   {
    "t": 1798717054,
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 51025.69,
-   "day": 4.53,
+   "price": 51023.85,
+   "day": 4.78,
    "ma": {
     "3_8": {
      "side": "above",
@@ -411,8 +411,8 @@
    "name": "Gold",
    "note": "GLD ETF",
    "state": "pre",
-   "price": 326.11,
-   "day": 1.2,
+   "price": 325.33,
+   "day": 0.96,
    "ma": {
     "3_8": {
      "side": "below",
@@ -436,23 +436,23 @@
     }
    },
    "1w": {
-    "pct": -1.58,
-    "since_listing": false
-   },
-   "1m": {
     "pct": -1.82,
     "since_listing": false
    },
+   "1m": {
+    "pct": -2.05,
+    "since_listing": false
+   },
    "6m": {
-    "pct": -12.0,
+    "pct": -12.22,
     "since_listing": false
    },
    "1y": {
-    "pct": -18.25,
+    "pct": -18.44,
     "since_listing": false
    },
    "ytd": {
-    "pct": -17.71,
+    "pct": -17.91,
     "since_listing": false
    }
   },
@@ -660,8 +660,8 @@
    1798718494
   ],
   "GLD": [
-   326.11,
-   1798717040
+   325.33,
+   1798719272
   ],
   "ANT": [
    153.04,
@@ -677,7 +677,9 @@
   ]
  },
  "ws": {
-  "symbols": [],
+  "symbols": [
+   "GLD"
+  ],
   "error": null
  },
  "errors": []
