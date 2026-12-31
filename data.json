@@ -1,6 +1,20 @@
 {
- "updated": 1798755564,
+ "updated": 1798755766,
  "news": [
+  {
+   "t": 1798751549,
+   "source": "Yahoo",
+   "headline": "Anthropic ends 2026 with a sell-off but remains the AI company to beat",
+   "url": "https://finnhub.io/api/news?id=df7d4978e785ad9cc2b183b85a785815d7d7de16f7557dacbe78f0658f260a93",
+   "tag": "ANT -5.7%"
+  },
+  {
+   "t": 1798747948,
+   "source": "Yahoo",
+   "headline": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
+   "url": "https://finnhub.io/api/news?id=809b47605768655ee5cb8c699d89d10eaa765d4af95ff88a02fadef38d1e6781",
+   "tag": "ANT -5.7%"
+  },
   {
    "t": 1798747395,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798737283,
-   "source": "Reuters",
-   "headline": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "tag": "Macro"
-  },
-  {
-   "t": 1798736278,
-   "source": "Yahoo",
-   "headline": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot",
-   "url": "https://finnhub.io/api/news?id=bfe29dd508665ed8a59773c69418858c95e88d2974999c6d4e3c774e0f20e8c4",
-   "tag": "ANT -6.0%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49626.66,
-   "day": -0.19,
+   "price": 49660.96,
+   "day": -0.09,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": 0.71,
+    "pct": 0.78,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.76,
+    "pct": -16.71,
     "since_listing": false
    },
    "6m": {
-    "pct": -19.29,
+    "pct": -19.23,
     "since_listing": false
    },
    "1y": {
-    "pct": -43.29,
+    "pct": -43.25,
     "since_listing": false
    },
    "ytd": {
-    "pct": -43.29,
+    "pct": -43.25,
     "since_listing": false
    }
   },
