@@ -1,6 +1,13 @@
 {
- "updated": 1798805717,
+ "updated": 1798805963,
  "news": [
+  {
+   "t": 1798799641,
+   "source": "Yahoo",
+   "headline": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
+   "url": "https://finnhub.io/api/news?id=613d29ba6f5883d7b15dd79438301f5bd4d4ac9eb5ce9e86a0469b66f3add5d3",
+   "tag": "ANT -5.7%"
+  },
   {
    "t": 1798795562,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
    "url": "https://finnhub.io/api/news?id=809b47605768655ee5cb8c699d89d10eaa765d4af95ff88a02fadef38d1e6781",
    "tag": "ANT -5.7%"
-  },
-  {
-   "t": 1798747395,
-   "source": "Reuters",
-   "headline": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49454.07,
-   "day": -3.06,
+   "price": 49414.98,
+   "day": -3.0,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.89,
+    "pct": -0.97,
     "since_listing": false
    },
    "1m": {
-    "pct": -15.99,
+    "pct": -16.06,
     "since_listing": false
    },
    "6m": {
-    "pct": -20.93,
+    "pct": -20.99,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.27,
+    "pct": -44.31,
     "since_listing": false
    },
    "ytd": {
-    "pct": 0.13,
+    "pct": 0.05,
     "since_listing": false
    }
   },
