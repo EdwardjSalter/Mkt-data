@@ -1,6 +1,13 @@
 {
- "updated": 1798834760,
+ "updated": 1798834962,
  "news": [
+  {
+   "t": 1798826784,
+   "source": "Yahoo",
+   "headline": "Memory Makers\u2019 Gains \u201cExceed the Total Market Cap Creation of Anthropic,\u201d per Chamath Palihapitiya. Micron\u2019s Profits Back Him Up",
+   "url": "https://finnhub.io/api/news?id=6f26d19bc2ad7ab91333a5cfefb7c026bba01c0fd5c43716b0f25151186ce6f0",
+   "tag": "ANT -5.6%"
+  },
   {
    "t": 1798817971,
    "source": "Reuters",
@@ -49,13 +56,6 @@
    "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798795562,
-   "source": "Yahoo",
-   "headline": "Is Anthropic Stock a Buy Below 170?",
-   "url": "https://finnhub.io/api/news?id=8d1acb6e54e431ca865a231489eea8677bc1e9c42a4052974ce5140cafa03e7b",
-   "tag": "ANT -5.7%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49053.17,
-   "day": -0.44,
+   "price": 48988.86,
+   "day": -0.62,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.7,
+    "pct": -1.83,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.67,
+    "pct": -16.78,
     "since_listing": false
    },
    "6m": {
-    "pct": -21.57,
+    "pct": -21.67,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.72,
+    "pct": -44.79,
     "since_listing": false
    },
    "ytd": {
-    "pct": -0.68,
+    "pct": -0.81,
     "since_listing": false
    }
   },
