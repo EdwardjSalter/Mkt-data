@@ -1,5 +1,5 @@
 {
- "updated": 1798810179,
+ "updated": 1798810426,
  "news": [
   {
    "t": 1798799641,
@@ -7,6 +7,13 @@
    "headline": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
    "url": "https://finnhub.io/api/news?id=613d29ba6f5883d7b15dd79438301f5bd4d4ac9eb5ce9e86a0469b66f3add5d3",
    "tag": "ANT -5.7%"
+  },
+  {
+   "t": 1798799314,
+   "source": "Reuters",
+   "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+   "tag": "Macro"
   },
   {
    "t": 1798795562,
@@ -49,13 +56,6 @@
    "headline": "Oil top gainer among commodities in 2026, precious metals take a beating - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798747948,
-   "source": "Yahoo",
-   "headline": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
-   "url": "https://finnhub.io/api/news?id=809b47605768655ee5cb8c699d89d10eaa765d4af95ff88a02fadef38d1e6781",
-   "tag": "ANT -5.7%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49524.62,
-   "day": -2.72,
+   "price": 49546.49,
+   "day": -2.58,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.75,
+    "pct": -0.71,
     "since_listing": false
    },
    "1m": {
-    "pct": -15.87,
+    "pct": -15.83,
     "since_listing": false
    },
    "6m": {
-    "pct": -20.82,
+    "pct": -20.78,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.19,
+    "pct": -44.16,
     "since_listing": false
    },
    "ytd": {
-    "pct": 0.27,
+    "pct": 0.32,
     "since_listing": false
    }
   },
