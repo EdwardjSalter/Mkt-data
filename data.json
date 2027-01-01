@@ -1,6 +1,13 @@
 {
- "updated": 1798769975,
+ "updated": 1798770162,
  "news": [
+  {
+   "t": 1798765992,
+   "source": "Yahoo",
+   "headline": "Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security \u201cIts Top Priority\u201d",
+   "url": "https://finnhub.io/api/news?id=847e5a0eb4a6159ccc8850a785b35fa400608165f7c671833c7771c830ed64ef",
+   "tag": "ANT -5.7%"
+  },
   {
    "t": 1798759020,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
    "url": "https://finnhub.io/api/news?id=2eb1a8a97746a7ab4d23cb51691791f986995d90ae3bd759716c66226500d66f",
    "tag": "ANT -5.7%"
-  },
-  {
-   "t": 1798744848,
-   "source": "Reuters",
-   "headline": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49254.08,
-   "day": -3.33,
+   "price": 49300,
+   "day": -3.21,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -1.29,
+    "pct": -1.2,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.33,
+    "pct": -16.25,
     "since_listing": false
    },
    "6m": {
-    "pct": -21.25,
+    "pct": -21.18,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.49,
+    "pct": -44.44,
     "since_listing": false
    },
    "ytd": {
-    "pct": -0.28,
+    "pct": -0.18,
     "since_listing": false
    }
   },
