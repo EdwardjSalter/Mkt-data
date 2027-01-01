@@ -1,6 +1,20 @@
 {
- "updated": 1798810673,
+ "updated": 1798810919,
  "news": [
+  {
+   "t": 1798808400,
+   "source": "Yahoo",
+   "headline": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+   "url": "https://finnhub.io/api/news?id=5839931618c706c1833a59277cff2e9dad46cee761363c8dc5cd869de0f2a393",
+   "tag": "ANT -5.7%"
+  },
+  {
+   "t": 1798808320,
+   "source": "Yahoo",
+   "headline": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
+   "url": "https://finnhub.io/api/news?id=44b31dce19016bc45234e0fccf4e541b7913cc73f19abebf4428550f4fce7fb4",
+   "tag": "ANT -5.7%"
+  },
   {
    "t": 1798799641,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
    "url": "https://finnhub.io/api/news?id=3f775bf2ed34a39130109d4d81111422f1c8ac57e0a37554d35e17c0e6942a4c",
    "tag": "ANT -5.7%"
-  },
-  {
-   "t": 1798751549,
-   "source": "Yahoo",
-   "headline": "Anthropic ends 2026 with a sell-off but remains the AI company to beat",
-   "url": "https://finnhub.io/api/news?id=df7d4978e785ad9cc2b183b85a785815d7d7de16f7557dacbe78f0658f260a93",
-   "tag": "ANT -5.7%"
-  },
-  {
-   "t": 1798748477,
-   "source": "Reuters",
-   "headline": "Oil top gainer among commodities in 2026, precious metals take a beating - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49551.39,
-   "day": -2.56,
+   "price": 49556.1,
+   "day": -2.59,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,11 +338,11 @@
     }
    },
    "1w": {
-    "pct": -0.7,
+    "pct": -0.69,
     "since_listing": false
    },
    "1m": {
-    "pct": -15.83,
+    "pct": -15.82,
     "since_listing": false
    },
    "6m": {
@@ -350,11 +350,11 @@
     "since_listing": false
    },
    "1y": {
-    "pct": -44.16,
+    "pct": -44.15,
     "since_listing": false
    },
    "ytd": {
-    "pct": 0.33,
+    "pct": 0.34,
     "since_listing": false
    }
   },
