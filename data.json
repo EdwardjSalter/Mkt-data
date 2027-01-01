@@ -1,6 +1,20 @@
 {
- "updated": 1798762359,
+ "updated": 1798762557,
  "news": [
+  {
+   "t": 1798759020,
+   "source": "Yahoo",
+   "headline": "Elon Musk has a lot riding on Anthropic, and now it shows",
+   "url": "https://finnhub.io/api/news?id=fdf55399598b14b13828226ae47426bbbf4bfda31b9779add066653feb66887d",
+   "tag": "ANT -5.7%"
+  },
+  {
+   "t": 1798757581,
+   "source": "Yahoo",
+   "headline": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+   "url": "https://finnhub.io/api/news?id=3f775bf2ed34a39130109d4d81111422f1c8ac57e0a37554d35e17c0e6942a4c",
+   "tag": "ANT -5.7%"
+  },
   {
    "t": 1798751549,
    "source": "Yahoo",
@@ -42,20 +56,6 @@
    "headline": "Wall Street veteran warns Anthropic stock investors about Nvidia",
    "url": "https://finnhub.io/api/news?id=bc713da0e9708db770d39ba888fb3f7e69833d923b802974d2206a8077fda961",
    "tag": "ANT -5.7%"
-  },
-  {
-   "t": 1798739648,
-   "source": "Yahoo",
-   "headline": "Cathie Wood\u2019s ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally",
-   "url": "https://finnhub.io/api/news?id=566608008791cd55258b88012c480034e5764fa8f7bc25f541bb0483e202c446",
-   "tag": "ANT -6.0%"
-  },
-  {
-   "t": 1798738699,
-   "source": "Reuters",
-   "headline": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 49410.85,
-   "day": -1.23,
+   "price": 49429.54,
+   "day": -1.25,
    "ma": {
     "3_8": {
      "side": "above",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -0.98,
+    "pct": -0.94,
     "since_listing": false
    },
    "1m": {
-    "pct": -16.07,
+    "pct": -16.03,
     "since_listing": false
    },
    "6m": {
-    "pct": -21.0,
+    "pct": -20.97,
     "since_listing": false
    },
    "1y": {
-    "pct": -44.31,
+    "pct": -44.29,
     "since_listing": false
    },
    "ytd": {
-    "pct": 0.04,
+    "pct": 0.08,
     "since_listing": false
    }
   },
