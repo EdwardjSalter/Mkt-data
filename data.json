@@ -1,6 +1,13 @@
 {
- "updated": 1798898354,
+ "updated": 1798898563,
  "news": [
+  {
+   "t": 1798892555,
+   "source": "Reuters",
+   "headline": "Oil price seen surging towards $100 after US attacks on Iran - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "tag": "Macro"
+  },
   {
    "t": 1798890305,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
    "tag": "Macro"
-  },
-  {
-   "t": 1798812609,
-   "source": "Yahoo",
-   "headline": "Bill Ackman Says Dario Amodei \u201cNeeds to Come Clean.\u201d Banks Could Think Twice About Anthropic\u2019s Tracking Tool",
-   "url": "https://finnhub.io/api/news?id=8eb652755060a264f63e4205d5cc08ac86d4e84e93f166bca5c855ead757bf86",
-   "tag": "ANT -5.7%"
   }
  ],
  "sofr": {
@@ -313,7 +313,7 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46908.58,
+   "price": 46928.54,
    "day": -5.31,
    "ma": {
     "3_8": {
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.87,
+    "pct": -4.83,
     "since_listing": false
    },
    "1m": {
-    "pct": -11.09,
+    "pct": -11.05,
     "since_listing": false
    },
    "6m": {
-    "pct": -25.65,
+    "pct": -25.61,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.85,
+    "pct": -47.83,
     "since_listing": false
    },
    "ytd": {
-    "pct": -5.03,
+    "pct": -4.98,
     "since_listing": false
    }
   },
