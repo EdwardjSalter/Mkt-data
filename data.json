@@ -1,6 +1,20 @@
 {
- "updated": 1798899494,
+ "updated": 1798899683,
  "news": [
+  {
+   "t": 1798898400,
+   "source": "Yahoo",
+   "headline": "Why Anthropic wants AI regulation \u2014 and how California's plan could help its $2 trillion stock: Chart of the Day",
+   "url": "https://finnhub.io/api/news?id=12d3b9404f972d327ce11012cb5f5bd064ea2d2e6846f093859dd4b74fff0c0f",
+   "tag": "ANT -5.7%"
+  },
+  {
+   "t": 1798897979,
+   "source": "Yahoo",
+   "headline": "Anthropic Has $900 Billion of Bills on the Books",
+   "url": "https://finnhub.io/api/news?id=0f99e9ffcf12476c35fd625b6b7a9c0fec7825d17edaea83b071a90797fbcec5",
+   "tag": "ANT -5.7%"
+  },
   {
    "t": 1798892555,
    "source": "Reuters",
@@ -42,20 +56,6 @@
    "headline": "\u201cPeople are Declauding\u201d: TeraWulf Has $19 Billion Riding on Anthropic After Anthropic\u2019s 6% Drop",
    "url": "https://finnhub.io/api/news?id=5e55544fde8f9facefe79149e3b967d9ac0969aebe327db18d0cb21f953a404d",
    "tag": "ANT -5.7%"
-  },
-  {
-   "t": 1798826784,
-   "source": "Yahoo",
-   "headline": "Memory Makers\u2019 Gains \u201cExceed the Total Market Cap Creation of Anthropic,\u201d per Chamath Palihapitiya. Micron\u2019s Profits Back Him Up",
-   "url": "https://finnhub.io/api/news?id=6f26d19bc2ad7ab91333a5cfefb7c026bba01c0fd5c43716b0f25151186ce6f0",
-   "tag": "ANT -5.7%"
-  },
-  {
-   "t": 1798817971,
-   "source": "Reuters",
-   "headline": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
-   "tag": "Macro"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46710.5,
-   "day": -5.4,
+   "price": 46682.66,
+   "day": -5.46,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -5.28,
+    "pct": -5.33,
     "since_listing": false
    },
    "1m": {
-    "pct": -11.47,
+    "pct": -11.52,
     "since_listing": false
    },
    "6m": {
-    "pct": -25.96,
+    "pct": -26.0,
     "since_listing": false
    },
    "1y": {
-    "pct": -48.07,
+    "pct": -48.1,
     "since_listing": false
    },
    "ytd": {
-    "pct": -5.43,
+    "pct": -5.48,
     "since_listing": false
    }
   },
