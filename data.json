@@ -1,6 +1,13 @@
 {
- "updated": 1798895346,
+ "updated": 1798895532,
  "news": [
+  {
+   "t": 1798890305,
+   "source": "Yahoo",
+   "headline": "Open-Source AI Won't Win on Economics but Sets the 'Pace' for Anthropic and OpenAI, Says Daniel Newman, Calls Frontier Labs 'Arsonists' and 'Fire Department'",
+   "url": "https://finnhub.io/api/news?id=63470537b55c422e2a169d91ec3718abf02e7526898731fcd70fbb6a81c6b0b0",
+   "tag": "ANT -5.7%"
+  },
   {
    "t": 1798880702,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Bill Ackman Says Dario Amodei \u201cNeeds to Come Clean.\u201d Banks Could Think Twice About Anthropic\u2019s Tracking Tool",
    "url": "https://finnhub.io/api/news?id=8eb652755060a264f63e4205d5cc08ac86d4e84e93f166bca5c855ead757bf86",
    "tag": "ANT -5.7%"
-  },
-  {
-   "t": 1798810305,
-   "source": "Yahoo",
-   "headline": "Nvidia Or Anthropic? Being Right Can Still Cost You",
-   "url": "https://finnhub.io/api/news?id=432f03523c5fdc66ce3377495e340c222b9a83baa603def35d8676a75df725a4",
-   "tag": "ANT -5.6%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46993.76,
-   "day": -5.02,
+   "price": 46988.25,
+   "day": -5.11,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.7,
+    "pct": -4.71,
     "since_listing": false
    },
    "1m": {
-    "pct": -10.93,
+    "pct": -10.94,
     "since_listing": false
    },
    "6m": {
-    "pct": -25.51,
+    "pct": -25.52,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.75,
+    "pct": -47.76,
     "since_listing": false
    },
    "ytd": {
-    "pct": -4.85,
+    "pct": -4.86,
     "since_listing": false
    }
   },
