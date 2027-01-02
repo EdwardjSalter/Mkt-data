@@ -1,6 +1,13 @@
 {
- "updated": 1798885190,
+ "updated": 1798888909,
  "news": [
+  {
+   "t": 1798880702,
+   "source": "Yahoo",
+   "headline": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
+   "url": "https://finnhub.io/api/news?id=9a1bf33ce6b528ded08f6a6db12aee21467c8ab9e7f8ba78ca3a7150b85ad01b",
+   "tag": "ANT -5.7%"
+  },
   {
    "t": 1798840266,
    "source": "Yahoo",
@@ -49,13 +56,6 @@
    "headline": "Nvidia Or Anthropic? Being Right Can Still Cost You",
    "url": "https://finnhub.io/api/news?id=432f03523c5fdc66ce3377495e340c222b9a83baa603def35d8676a75df725a4",
    "tag": "ANT -5.6%"
-  },
-  {
-   "t": 1798808400,
-   "source": "Yahoo",
-   "headline": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
-   "url": "https://finnhub.io/api/news?id=5839931618c706c1833a59277cff2e9dad46cee761363c8dc5cd869de0f2a393",
-   "tag": "ANT -5.7%"
   }
  ],
  "sofr": {
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 47165.1,
-   "day": -4.85,
+   "price": 47191.34,
+   "day": -4.81,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.35,
+    "pct": -4.3,
     "since_listing": false
    },
    "1m": {
-    "pct": -10.61,
+    "pct": -10.56,
     "since_listing": false
    },
    "6m": {
-    "pct": -25.24,
+    "pct": -25.2,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.56,
+    "pct": -47.53,
     "since_listing": false
    },
    "ytd": {
-    "pct": -4.51,
+    "pct": -4.45,
     "since_listing": false
    }
   },
