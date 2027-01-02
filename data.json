@@ -1,6 +1,13 @@
 {
- "updated": 1798849155,
+ "updated": 1798849342,
  "news": [
+  {
+   "t": 1798840266,
+   "source": "Yahoo",
+   "headline": "Cipher Digital Is the Real Loser in Anthropic\u2019s 6% Slide. Here\u2019s the $5.2 Billion Reason",
+   "url": "https://finnhub.io/api/news?id=c635ad81b9571ba4d69274e626a1fd240bc723b21a13eb3c416cac6c556fe3aa",
+   "tag": "ANT -5.7%"
+  },
   {
    "t": 1798837642,
    "source": "Yahoo",
@@ -48,13 +55,6 @@
    "source": "Yahoo",
    "headline": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
    "url": "https://finnhub.io/api/news?id=5839931618c706c1833a59277cff2e9dad46cee761363c8dc5cd869de0f2a393",
-   "tag": "ANT -5.7%"
-  },
-  {
-   "t": 1798808320,
-   "source": "Yahoo",
-   "headline": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
-   "url": "https://finnhub.io/api/news?id=44b31dce19016bc45234e0fccf4e541b7913cc73f19abebf4428550f4fce7fb4",
    "tag": "ANT -5.7%"
   }
  ],
@@ -313,8 +313,8 @@
    "name": "Bitcoin",
    "note": "USD",
    "state": "open",
-   "price": 46923.44,
-   "day": -5.1,
+   "price": 46898.64,
+   "day": -5.11,
    "ma": {
     "3_8": {
      "side": "below",
@@ -338,23 +338,23 @@
     }
    },
    "1w": {
-    "pct": -4.84,
+    "pct": -4.89,
     "since_listing": false
    },
    "1m": {
-    "pct": -11.06,
+    "pct": -11.11,
     "since_listing": false
    },
    "6m": {
-    "pct": -25.62,
+    "pct": -25.66,
     "since_listing": false
    },
    "1y": {
-    "pct": -47.83,
+    "pct": -47.86,
     "since_listing": false
    },
    "ytd": {
-    "pct": -5.0,
+    "pct": -5.05,
     "since_listing": false
    }
   },
